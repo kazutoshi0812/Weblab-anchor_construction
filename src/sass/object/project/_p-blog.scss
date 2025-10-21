@@ -1,0 +1,38 @@
+@use "global" as *;
+
+.p-mv__blog--contents {
+    width: 100%;
+}
+
+.p-mv__blog--lineup {
+}
+
+.p-mv__blog--list {
+    margin-bottom: 58px;
+}
+
+.p-mv__blog--item {
+}
+
+.p-mv__blog--link {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    line-height: 22px;
+    border-bottom: 1px solid;
+    padding: 28px 0 22px;
+    @media screen and (max-width: 767px) {
+        display: grid;
+    }
+}
+
+.p-mv__bloglink--inner {
+    display: flex;
+    gap: 32px;
+}
+
+.p-mv__blog--inner-title {
+}
+
+.p-mv__blog--inner-text {
+}

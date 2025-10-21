@@ -1,17 +1,28 @@
-@use 'global' as *;
+@use "global" as *;
 
-/*と主な共通部分は*/
 .c-button {
-    font-size: 14px;
-    font-weight: 700;
-    line-height: 1.5;
-    position: relative;
-    display: inline-block;
-    cursor: pointer;
-    transition: all 0.3s;
+    width: 100%;
+    max-width: 250px;
+    height: 65px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    @media screen and (max-width: 767px) {
+        height: 40px;
+    }
+}
+
+.c-more-link__button {
+    display: block;
+    width: 100%;
+    border-radius: 65px;
+    background-color: #95c6ba;
+    color: #ffffff;
+    line-height: 65px;
     text-align: center;
-    text-decoration: none;
-    letter-spacing: 0.1em;
+    @media screen and (max-width: 767px) {
+        line-height: 40px;
+    }
 }
 
 // about button
@@ -22,12 +33,12 @@
     border-radius: 100vh;
     margin: 70px 0 0 auto;
     width: 240px;
-    color: #7BD1D5;
-    border: 1px solid #7BD1D5;
-    transition: all .3s ease-in-out;
+    color: #7bd1d5;
+    border: 1px solid #7bd1d5;
+    transition: all 0.3s ease-in-out;
 }
 .l-about--arrow {
-    border: solid #7BD1D5; /* 矢印の色 */
+    border: solid #7bd1d5; /* 矢印の色 */
     border-width: 0 2px 2px 0; /* 矢印の形状 */
     display: inline-block; /* インラインブロック */
     margin-right: 3px;
@@ -40,8 +51,8 @@
 }
 .l-about--button:hover {
     color: #fff;
-    border: 1px solid #7BD1D5;
-    background-color: #7BD1D5;
+    border: 1px solid #7bd1d5;
+    background-color: #7bd1d5;
     opacity: 1;
 }
 
@@ -56,7 +67,7 @@
     color: $white;
     border: 1px solid $primary;
     background-color: $primary;
-    transition: all .3s ease-in-out;
+    transition: all 0.3s ease-in-out;
 }
 .p-details--arrow {
     border: solid $white; /* 矢印の色 */
@@ -72,18 +83,18 @@
 }
 
 // もっと見るボタン
-.c-more--link {
-    color: #845C95;
-    margin-top: 24px;
-    justify-content: end;
-    position: relative;
-    display: flex;
-    gap: 7px;
-    transition: all .3s ease-in-out;
-}
-.c-more--link > a {
-    font-weight: bold;
-}
+// .c-more--link {
+//     color: #845c95;
+//     margin-top: 24px;
+//     justify-content: end;
+//     position: relative;
+//     display: flex;
+//     gap: 7px;
+//     transition: all 0.3s ease-in-out;
+// }
+// .c-more--link > a {
+//     font-weight: bold;
+// }
 
 .c-arrow--icon {
     background-color: #8e44ad; /* 背景色 (紫) */
@@ -99,7 +110,7 @@
 }
 
 .c-more--link:hover {
-    opacity: .7;
+    opacity: 0.7;
 }
 
 .c-arrow {
@@ -112,7 +123,6 @@
     height: 7px;
     width: 7px;
 }
-
 
 // 診療内容のもっと見るボタン
 .c-more--link.l-details--more-link {
@@ -132,9 +142,9 @@
     margin: 0 auto;
     width: 240px;
     color: $white;
-    border: 1px solid #845C95;
-    background-color: #845C95;
-    transition: all .3s ease-in-out;
+    border: 1px solid #845c95;
+    background-color: #845c95;
+    transition: all 0.3s ease-in-out;
 }
 .p-access--arrow {
     border: solid $white; /* 矢印の色 */
@@ -163,7 +173,7 @@
     color: $white;
     border: 1px solid $primary;
     background-color: $primary;
-    transition: all .3s ease-in-out;
+    transition: all 0.3s ease-in-out;
 }
 .c-contact--arrow {
     border: solid $white; /* 矢印の色 */

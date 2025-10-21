@@ -1,14 +1,12 @@
-@use 'global' as *;
+@use "global" as *;
 
-.c-section--title {
-    color: $text-color;
-    font-size: 32px;
-}
-.c-section--sub-title {
-    color: $primary;
-    margin-bottom: 41px;
-}
-
-.c-section__title--wrapper {
-    text-align: center;
+.p-main--title {
+    font-size: 48px;
+    line-height: 59px;
+    margin-bottom: 28px;
+    @media screen and (max-width: 767px) {
+        text-align: center;
+        font-size: 24px;
+        line-height: 29px;
+    }
 }
