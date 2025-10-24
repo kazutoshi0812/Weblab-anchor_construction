@@ -36,104 +36,65 @@
     <body>
         <!-- Header -->
         <header class="l-header">
-            <div class="l-header__inner">
-                <h1 class="l-header__logo">
-                    <a href="./index.html">
-                        <img src="./images/logo.svg" alt="ロゴ画像" />
-                    </a>
-                </h1>
-                <nav class="l-header__nav">
-                    <ul class="l-header__nav--list">
-                        <li class="l-header__nav--item">
-                            <a href="#">about</a>
-                        </li>
-                        <li class="l-header__nav--item">
-                            <a href="#">blog</a>
-                        </li>
-                        <li class="l-header__nav--item">
-                            <a href="#">works</a>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
+            <h1 class="l-header__logo">
+                <a href="./index.html">
+                    <img src="./images/logo.svg" alt="ロゴ画像" />
+                </a>
+            </h1>
         </header>
 
-        <!-- section main view -->
-        <section class="p-mv">
-            <div class="p-section__wrapper">
-                <div class="p-mv__image">
-                    <img src="./images/about.jpg" alt="メインビジュアル画像" />
+        <!-- section main visual -->
+        <section class="p-main-visual">
+            <div class="p-main-visual__image">
+                <img src="./images/mv.jpg" alt="メインビジュアルの画像" />
+            </div>
+            <nav class="p-main__nav">
+                <ul class="p-main__nav--list">
+                    <li class="p-main__nav--item">
+                        <a href="#">Concept</a>
+                    </li>
+                    <li class="p-main__nav--item">
+                        <a href="#">Blog</a>
+                    </li>
+                    <li class="p-main__nav--item">
+                        <a href="#">Access</a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- section concept -->
+        <section class="p-section__concept">
+            <div class="p-section__concept--wrapper">
+                <div class="p-section__concept--image">
+                    <img src="./images/concept.jpg" alt="メインビジュアル画像" />
                 </div>
-                <div class="p-mv__title">
-                    <h2 class="p-main--title">About</h2>
-                    <p class="p-about__name">YUKINO OHASHI</p>
-                    <p class="p-about__text">
-                        これはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーですこれはダミーです
+                <div class="p-section__concept--inner">
+                    <h2 class="p-section__concept--title p-section--title">Concept</h2>
+                    <p class="p-section__concept--hero">日常にコーヒーを</p>
+                    <p class="p-section__concept--text">コーヒーを飲んで
+                        ほっと一息、
+                        ゆとりのある生活にしませんか？
                     </p>
-                    <ul class="p-mv__sns--list">
-                        <li class="p-mv__sns--item">
-                            <a href="#">
-                                <img src="./images/instagram.png" alt="Instagramのアイコン" />
-                            </a>
-                        </li>
-                        <li class="p-mv__sns--item">
-                            <a href="#">
-                                <img src="./images/x.png" alt="Xのアイコン" />
-                            </a>
-                        </li>
-                    </ul>
                 </div>
             </div>
         </section>
 
         <!-- section blog -->
-        <section class="p-mv__blog">
-            <div class="p-section__wrapper">
-                <div class="p-mv__blog--contents">
-                    <div class="p-mv__blog--contents-title">
-                        <h2 class="p-main--title blog--title">Blog</h2>
-                    </div>
-                    <div class="p-mv__blog--lineup">
-                        <ul class="p-mv__blog--list">
-                            <li class="p-mv__blog--item">
-                                <a class="p-mv__blog--link" href="#">
-                                    <div class="p-mv__bloglink--inner">
-                                        <time datetime="2024.04.27">2024年 12月 22日</time>
-                                        <p class="p-mv__blog--inner--title">New</p>
-                                    </div>
-                                    <p class="p-mv__blog--inner-text">
-                                        これはダミーテキストですこれはダミーテキストですこれはダミーテキストです
-                                    </p>
-                                </a>
-                            </li>
-                            <li class="p-mv__blog--item">
-                                <a class="p-mv__blog--link" href="#">
-                                    <div class="p-mv__bloglink--inner">
-                                        <time datetime="2024.04.27">2024年 12月 22日</time>
-                                        <p class="p-mv__blog--inner--title">New</p>
-                                    </div>
-                                    <p class="p-mv__blog--inner-text">
-                                        これはダミーテキストですこれはダミーテキストですこれはダミーテキストです
-                                    </p>
-                                </a>
-                            </li>
-                            <li class="p-mv__blog--item">
-                                <a class="p-mv__blog--link" href="#">
-                                    <div class="p-mv__bloglink--inner">
-                                        <time datetime="2024.04.27">2024年 12月 22日</time>
-                                        <p class="p-mv__blog--inner--title">New</p>
-                                    </div>
-                                    <p class="p-mv__blog--inner-text">
-                                        これはダミーテキストですこれはダミーテキストですこれはダミーテキストです
-                                    </p>
-                                </a>
-                            </li>
-                        </ul>
-                        <button class="c-button blog__button">
-                            <a href="#" class="c-more-link__button"> more </a>
-                        </button>
-                    </div>
-                </div>
+        <section class="p-section__blog">
+            <h2 class="p-section__blog--title p-section--title">Blog</h2>
+            <div class="p-section__blog--wrapper">
+                <ul class="p-blog__card--list">
+                    <li class="p-blog__card--item">
+                        <div class="p-blog__card--inner">
+                            <img src="./images/blog01.jpg" alt="キッチンカーの画像" />
+                            <div class="p-blog__card--content">
+                                <p class="p-blog__card--text">ここに商品の説明文が入ります。テキストはダミーです。</p>
+                                <time class="p-blog__card--time" datetime="2024.04.27">2024.06.29</time>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
 

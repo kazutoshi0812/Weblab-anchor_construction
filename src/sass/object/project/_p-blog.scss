@@ -1,38 +1,34 @@
 @use "global" as *;
 
-.p-mv__blog--contents {
-    width: 100%;
+.p-section__blog {
+
 }
 
-.p-mv__blog--lineup {
+.p-section__blog--wrapper {
+
 }
 
-.p-mv__blog--list {
-    margin-bottom: 58px;
+.p-blog__card--list {
+
 }
 
-.p-mv__blog--item {
+.p-blog__card--item {
+
 }
 
-.p-mv__blog--link {
-    display: flex;
-    gap: 20px;
-    font-size: 18px;
-    line-height: 22px;
-    border-bottom: 1px solid;
-    padding: 28px 0 22px;
-    @media screen and (max-width: 767px) {
-        display: grid;
-    }
+.p-blog__card--inner {
+
 }
 
-.p-mv__bloglink--inner {
-    display: flex;
-    gap: 32px;
+.p-blog__card--content {
+
 }
 
-.p-mv__blog--inner-title {
+.p-blog__card--text {
+
 }
 
-.p-mv__blog--inner-text {
+.p-blog__card--time {
+
 }
+

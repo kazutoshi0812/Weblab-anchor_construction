@@ -1,0 +1,30 @@
+@use "global" as *;
+
+// main image
+.p-main-visual {
+}
+
+.p-main-visual__image {
+    margin-bottom: 60px;
+}
+
+.p-main-visual__image img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+    object-position: center;
+    display: block;
+}
+
+// navigation list
+.p-main__nav {
+}
+
+.p-main__nav--list {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+}
+
+.p-main__nav--item {
+}

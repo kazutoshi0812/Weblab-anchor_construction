@@ -1,42 +1,10 @@
 @use "global" as *;
 
 .l-header {
-    max-width: myrem(1000);
-    margin: myrem(7) auto myrem(100);
-    @media screen and (max-width: myrem(676)) {
-        margin: myrem(30) 0 myrem(60);
-        flex-direction: column;
-        align-items: center;
-        gap: myrem(16);
-    }
-}
-
-.l-header__inner {
+    padding: 49px 0;
     display: flex;
-    width: 100%;
-    justify-content: space-between;
-    padding: 0 myrem(16);
-    @media screen and (max-width: myrem(676)) {
-        flex-direction: column;
-        align-items: center;
-        gap: myrem(16);
-    }
+    justify-content: center;
 }
 
 .l-header__logo {
-}
-
-.l-header__nav {
-    display: flex;
-    align-items: center;
-}
-
-.l-header__nav--list {
-    display: flex;
-    gap: myrem(44);
-}
-
-.l-header__nav--item {
-    font-size: myrem(18);
-    font-weight: normal;
 }

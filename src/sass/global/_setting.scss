@@ -13,12 +13,12 @@ $font-main: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Goth
 $font-sub: "";
 
 // 色指定
-$black: #333;
+$text-color: #1e1e1e;
+$card_text-color: #000;
 $white: #fff;
-$primary: #7bd1d5;
-$text-color: #484848;
-$border-color: #707070;
-$background-color: #edf5f5;
+$title-color: #247772;
+$sub_title-color: #aac9bd;
+$background-color: #afd5d5;
 
 // ブレイクポイント
 $breakpoints: (
