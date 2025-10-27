@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Compiled CSS
+src/css/styles.css
+src/css/styles.css.map
+
+# macOS
+.DS_Store
+

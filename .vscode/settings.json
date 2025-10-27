@@ -1,0 +1,21 @@
+{
+  "liveSassCompile.settings.formats": [
+    {
+      "format": "expanded",
+      "extensionName": ".css",
+      "savePath": "~/../css/",
+      "savePathSegmentKeys": null
+    }
+  ],
+  "liveSassCompile.settings.generateMap": true,
+  "liveSassCompile.settings.autoprefix": [],
+  "liveSassCompile.settings.excludeGlobPatterns": [
+    "**/node_modules/**",
+    ".vscode/**"
+  ],
+  "liveSassCompile.settings.includeItems": [
+    "src/sass/styles.scss"
+  ],
+  "liveSassCompile.settings.includeItemsFromAll": false
+}
+

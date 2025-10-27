@@ -1,0 +1,46 @@
+@use "global" as *;
+
+.l-header {
+    
+    background-color: #6e73ca;
+    @include mq(md) {
+        display: flex;
+        justify-content: center;
+    }
+    
+}
+
+.l-header__wrapper {
+    @include mq(md) {
+        display: flex;
+        align-items: center;
+        max-width: 1100px;
+        justify-content: space-between;
+        width: 100%;
+        padding: 24px 0;
+    }
+}
+
+.l-header__inner {
+    @include mq(md) {
+    }
+}
+
+.l-header__logo a {
+    @media screen and (max-width: 767px) {
+
+    }
+}
+
+.l-header__nav--list {
+    @include mq(md) {
+        display: flex;
+        gap: 32px;
+    }
+}
+
+.l-header__nav--item {
+    @include mq(md) {
+        font-size: 18px;
+    }
+}
