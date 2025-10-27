@@ -1,13 +1,11 @@
 @use "global" as *;
 
 .p-section--title {
-    font-size: 48px;
-    line-height: 59px;
+    font-size: 32px;
     margin-bottom: 28px;
-    font-family: $font-main;
-    @media screen and (max-width: 767px) {
-        text-align: center;
-        font-size: 24px;
-        line-height: 29px;
-    }
+    font-family: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic",
+        sans-serif;
+    color: $primary-color;
+    justify-content: center;
+    display: flex;
 }

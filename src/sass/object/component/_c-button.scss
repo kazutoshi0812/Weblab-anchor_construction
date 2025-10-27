@@ -2,25 +2,30 @@
 
 .c-button {
     width: 100%;
-    max-width: 250px;
-    height: 65px;
+    max-width: 320px;
+    height: 55px;
     margin: 0 auto;
     display: flex;
     justify-content: center;
+    align-items: center;
     @media screen and (max-width: 767px) {
-        height: 40px;
+        height: 45px;
+        width: 260px;
     }
 }
 
 .c-more-link__button {
-    display: block;
+    display: flex;
     width: 100%;
     border-radius: 65px;
-    background-color: #95c6ba;
-    color: #ffffff;
-    line-height: 65px;
-    text-align: center;
+    border: 1px solid #247772;
+    color: #247772;
+    font-size: 1rem;
+    font-weight: 700;
+    justify-content: center;
+    padding: 16px 0;
+    height: 100%;
+    align-items: center;
     @media screen and (max-width: 767px) {
-        line-height: 40px;
     }
 }
