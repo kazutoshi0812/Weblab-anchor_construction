@@ -3,7 +3,7 @@
     {
       "format": "expanded",
       "extensionName": ".css",
-      "savePath": "~/../css/",
+      "savePath": "/CSS",
       "savePathSegmentKeys": null
     }
   ],
@@ -14,8 +14,9 @@
     ".vscode/**"
   ],
   "liveSassCompile.settings.includeItems": [
-    "src/sass/styles.scss"
+    "CSS/style.scss"
   ],
-  "liveSassCompile.settings.includeItemsFromAll": false
+  "liveSassCompile.settings.includeItemsFromAll": false,
+  "liveSassCompile.settings.forceBaseDirectory": null
 }
 

@@ -1,0 +1,32 @@
+// ============================================
+// Component - Button
+// ============================================
+
+@use "../../global" as *;
+
+
+
+.c-button {
+    width: 100%;
+    max-width: 250px;
+    height: 65px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    @media screen and (max-width: 767px) {
+        height: 40px;
+    }
+}
+
+.c-more-link__button {
+    display: block;
+    width: 100%;
+    border-radius: 65px;
+    background-color: $background-color;
+    color: #fff;
+    line-height: 65px;
+    text-align: center;
+    @media screen and (max-width: 767px) {
+        line-height: 40px;
+    }
+}

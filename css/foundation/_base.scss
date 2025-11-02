@@ -1,0 +1,36 @@
+// ============================================
+// Base（ベース）
+// ============================================
+
+@use "../global" as *;
+
+// ルートフォント設定
+html {
+    // 376px ~ 767px
+    font-size: 100%;
+}
+
+
+// フォント、カラー設定
+body {
+    font-family: $font-main;
+    color: $black;
+}
+
+// ホバー
+a,
+button,
+label,
+input,
+select,
+textarea {
+    transition: .3s;
+    &:hover {
+        opacity: 0.7;
+        cursor: pointer;
+    }
+}
+
+
+
+

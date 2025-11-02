@@ -1,0 +1,26 @@
+// ============================================
+// Setting（設定）
+// ============================================
+
+
+// フォント
+$font-main: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+$font-sub: "";
+
+// 色指定
+$black: #333;
+$white: #fff;
+$primary: #7bd1d5;
+$text-color: #484848;
+$border-color: #707070;
+$background-color: #96C6BA;
+
+// ブレークポイント
+// ブレイクポイント
+$breakpoints: (
+    sm: 600,
+    md: 768,
+    lg: 1024,
+    xl: 1440,
+);
+

@@ -1,0 +1,13 @@
+// ============================================
+// Function（関数・Mixin）
+// ============================================
+
+@use "setting" as *;
+
+// メディアクエリ：モバイル
+@mixin mobile {
+    @media screen and (max-width: $breakpoint-mobile) {
+        @content;
+    }
+}
+

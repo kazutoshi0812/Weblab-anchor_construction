@@ -1,0 +1,41 @@
+// ============================================
+// Project - Works
+// ============================================
+
+@use "../../global" as *;
+
+.p-section__works > .p-section__wrapper {
+    display: block;
+}
+
+.p-section__works--contents-title {
+
+}
+
+.c-main--title {
+
+}
+
+.works--title {
+
+}
+
+.p-section__works--list {
+    display: flex;
+    margin-bottom: 72px;
+    justify-content: space-between;
+    @media screen and (max-width: 767px) {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+.p-section__works--item {
+    width: calc(301 / 968 * 100%);
+    @media screen and (max-width: 767px) {
+        width: 100%;
+    }
+}
+
+
+
