@@ -1,0 +1,30 @@
+// ============================================
+// Component - Card
+// ============================================
+
+@use "../../global" as *;
+
+.c-card__item {
+}
+
+.p-blog__card--item {
+}
+
+.p-blog__card--inner {
+    width: 100%;
+}
+
+.p-blog__card--inner img {
+    width: 100%;
+}
+
+.p-blog__card--content {
+    font-size: 16px;
+}
+
+.p-blog__card--text {
+    margin: 16px 0 11px;
+}
+
+.p-blog__card--time {
+}
