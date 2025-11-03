@@ -1,0 +1,32 @@
+@use "global" as *;
+
+.l-footer {
+    background-color: $background-color;
+    // width: 100%;
+    // margin-bottom: 0;
+}
+
+.p-footer__section--wrapper {
+    padding-top: 32px;
+    @media screen and (max-width: 767px) {
+        padding-top: 30px;
+    }
+}
+
+.p-footer__section--wrapper img {
+    margin: 0 auto;
+    margin-bottom: 32px;
+    display: flex;
+    @media screen and (max-width: 767px) {
+        width: 43%;
+        margin-bottom: 30px;
+    }
+}
+
+.l-footer__copyright {
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+    color: #fff;
+}

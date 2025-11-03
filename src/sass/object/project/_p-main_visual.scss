@@ -1,0 +1,50 @@
+@use "global" as *;
+
+// main image
+.p-main-visual {
+}
+
+.p-main-visual__image {
+    margin-bottom: 60px;
+    @media screen and (max-width: 767px) {
+        margin-bottom: 30px;
+    }
+}
+
+.p-main-visual__image img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+    object-position: center;
+}
+
+.p-main-visual__image--pc {
+    @media screen and (max-width: 767px) {
+        display: none;
+    }
+}
+
+.p-main-visual__image--sp {
+    display: none;
+    @media screen and (max-width: 767px) {
+        display: block;
+    }
+}
+
+
+
+// navigation list
+.p-main__nav {
+}
+
+.p-main__nav--list {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    @media screen and (max-width: 767px) {
+        gap: 40px;
+    }
+}
+
+.p-main__nav--item {
+}

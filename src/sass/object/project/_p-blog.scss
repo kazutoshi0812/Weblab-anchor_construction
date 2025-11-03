@@ -1,0 +1,40 @@
+@use "global" as *;
+
+.p-section__blog {
+    margin-bottom: 100px;
+    @media screen and (max-width: 767px) {
+        margin-bottom: 64px;
+    }
+}
+
+.p-section__blog--wrapper {
+    margin-bottom: 30px;
+}
+
+.p-blog__card--list {
+    max-width: 1110px;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    /* grid-template-rows: repeat(2, 1fr); */
+    grid-gap: 27px 30px;
+}
+
+.p-blog__card--item {
+    display: flex;
+    justify-content: center;
+}
+
+.p-blog__card--inner {
+}
+
+.p-blog__card--content {
+}
+
+.p-blog__card--text {
+}
+
+.p-blog__card--time {
+}
