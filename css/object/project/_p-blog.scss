@@ -4,40 +4,30 @@
 
 @use "../../global" as *;
 
-.p-section__blog--contents {
-    width: 100%;
-}
-
-.p-mv__blog--lineup {
-}
-
-.p-section__blog--list {
-    margin-bottom: 58px;
-}
-
-.p-section__blog--item {
-}
-
-.p-section__blog--link {
-    display: flex;
-    gap: 20px;
-    font-size: 18px;
-    line-height: 22px;
-    border-bottom: 1px solid;
-    padding: 28px 0 22px;
+.p-section__blog {
+    margin-bottom: 6.25rem;
     @media screen and (max-width: 767px) {
-        display: grid;
+        margin-bottom: 4rem;
     }
 }
 
-.p-section__blog-link--inner {
+.p-section__blog--wrapper {
+    margin-bottom: 1.875rem;
+}
+
+.p-blog__card--list {
+    max-width: 1110px;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr));
+    /* grid-template-rows: repeat(2, 1fr); */
+    grid-gap: 1.6875rem 1.875rem;
+}
+
+.p-blog__card--item {
     display: flex;
-    gap: 32px;
-}
-
-.p-section__blog-inner--title {
-}
-
-.p-section__blog-inner-text {
+    justify-content: center;
 }
 

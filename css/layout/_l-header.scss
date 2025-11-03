@@ -2,46 +2,25 @@
 // Layout - Header
 // ============================================
 
-// @use "../global" as *;
+@use '../global' as *;
 
 .l-header {
-    max-width: 1000px;
-    margin: 7px auto 100px;
+    padding: 3.063rem 0;
+    display: flex;
+    justify-content: center;
     @media screen and (max-width: 767px) {
-        margin: 30px 0 60px;
-        flex-direction: column;
-        align-items: center;
-        gap: 30px;
+        height: 5.438rem;
+        padding: 1.875rem 0;
     }
+    
 }
 
-.l-header__inner {
-    display: flex;
-    width: 100%;
-    justify-content: space-between;
-    padding: 0 16px;
+.l-header__logo a {
     @media screen and (max-width: 767px) {
-        flex-direction: column;
-        align-items: center;
-        gap: 16px;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
     }
-}
-
-.l-header__logo {
-}
-
-.l-header__nav {
-    display: flex;
-    align-items: center;
-}
-
-.l-header__nav--list {
-    display: flex;
-    gap: 44px;
-}
-
-.l-header__nav--item {
-    font-size: 18px;
-    font-weight: normal;
 }
 
