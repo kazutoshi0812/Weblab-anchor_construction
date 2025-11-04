@@ -2,7 +2,7 @@
 // Layout - Footer
 // ============================================
 
-@use '../global' as *;
+@use "../global" as *;
 
 .l-footer {
     background-color: $background-color;
@@ -30,6 +30,6 @@
     display: flex;
     justify-content: center;
     padding-bottom: 0.625rem;
-    color: #fff;
+    color: $white;
 }
 
