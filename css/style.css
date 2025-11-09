@@ -118,8 +118,8 @@ html {
 }
 
 body {
-  font-family: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
-  color: #333;
+  font-family: "游明朝体", "Yu Mincho", "游明朝", "YuMincho", serif;
+  color: #000;
 }
 
 a,
@@ -141,57 +141,29 @@ textarea:hover {
 }
 
 .l-header {
-  padding: 3.063rem 0;
   display: flex;
+  padding: 24px 0;
   justify-content: center;
+  margin-bottom: 73px;
 }
-@media screen and (max-width: 767px) {
-  .l-header {
-    height: 5.438rem;
-    padding: 1.875rem 0;
-  }
-}
-
-@media screen and (max-width: 767px) {
-  .l-header__logo a {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-  }
-}
-
-.l-footer {
-  background-color: #AFD5D5;
-}
-
-.p-footer__section--wrapper {
-  padding-top: 2rem;
-}
-@media screen and (max-width: 767px) {
-  .p-footer__section--wrapper {
-    padding-top: 1.875rem;
-  }
-}
-
-.p-footer__section--wrapper img {
-  margin: 0 auto;
-  margin-bottom: 2rem;
+.l-header__wrapper {
   display: flex;
+  align-items: center;
+  max-width: 1100px;
+  width: 100%;
+  justify-content: space-between;
 }
-@media screen and (max-width: 767px) {
-  .p-footer__section--wrapper img {
-    width: 43%;
-    margin-bottom: 1.875rem;
-  }
+.l-header__nav--list {
+  display: flex;
+  gap: 32px;
 }
-
+.l-header__nav--item {
+  font-size: 18px;
+}
 .l-footer__copyright {
-  font-size: 0.875rem;
   display: flex;
   justify-content: center;
-  padding-bottom: 0.625rem;
-  color: #fff;
+  margin-bottom: 22px;
 }
 
 .p-section__wrapper {
@@ -202,8 +174,8 @@ textarea:hover {
 
 .c-button {
   width: 100%;
-  max-width: 20rem;
-  height: 3.4375rem;
+  max-width: 320px;
+  height: 55px;
   margin: 0 auto;
   display: flex;
   justify-content: center;
@@ -211,39 +183,55 @@ textarea:hover {
 }
 @media screen and (max-width: 767px) {
   .c-button {
-    height: 2.8125rem;
-    width: 16.25rem;
+    height: 45px;
+    width: 260px;
   }
 }
 
 .c-more-link__button {
   display: flex;
   width: 100%;
-  border-radius: 4.0625rem;
+  border-radius: 65px;
   border: 1px solid #247772;
   color: #247772;
   font-size: 1rem;
   font-weight: 700;
   justify-content: center;
-  padding: 1rem 0;
+  padding: 16px 0;
   height: 100%;
   align-items: center;
 }
-.p-section--title {
-  font-size: 2rem;
-  margin-bottom: 1.875rem;
-  color: #247772;
-  justify-content: center;
+.submit--button {
+  font-size: 22px;
   display: flex;
-  font-family: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
-  line-height: 100%;
+  padding: 18px 86px 16px;
+  background-color: #D8CDC2;
+  margin: 32px auto 108px;
 }
-@media screen and (max-width: 767px) {
-  .p-section--title {
-    text-align: center;
-    font-size: 1.5rem;
-    line-height: 1.8125rem;
-  }
+
+.c-section--title {
+  font-size: 36px;
+  margin-bottom: 28px;
+  font-family: "游明朝体", "Yu Mincho", "游明朝", "YuMincho", serif;
+  color: #262626;
+  justify-content: start;
+  display: flex;
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+.p-contact__title {
+  margin-bottom: 81px;
+}
+
+.c-section--title::after {
+  content: "";
+  display: inline-block;
+  height: 2px;
+  background-color: #d9c8b4;
+  flex: 1;
+  align-self: center;
+  margin-left: 85px;
 }
 
 .p-blog__card--inner {
@@ -255,27 +243,23 @@ textarea:hover {
 }
 
 .p-blog__card--content {
-  font-size: 1rem;
+  font-size: 16px;
 }
 
 .p-blog__card--text {
-  margin: 1rem 0 0.6875rem;
+  margin: 16px 0 11px;
 }
 
-.p-main-visual__image {
-  margin-bottom: 3.75rem;
-}
-@media screen and (max-width: 767px) {
-  .p-main-visual__image {
-    margin-bottom: 1.875rem;
-  }
+.p-main-visual {
+  margin-bottom: 120px;
 }
 
 .p-main-visual__image img {
+  display: flex;
   width: 100%;
+  max-width: 1440px;
   object-fit: cover;
-  height: auto;
-  object-position: center;
+  margin: 0 auto 18px;
 }
 
 @media screen and (max-width: 767px) {
@@ -293,220 +277,104 @@ textarea:hover {
   }
 }
 
-.p-main__nav--list {
-  display: flex;
-  gap: 5rem;
-  justify-content: center;
-}
-@media screen and (max-width: 767px) {
-  .p-main__nav--list {
-    gap: 2.5rem;
-  }
-}
-
-.p-section__blog {
-  margin-bottom: 6.25rem;
-}
-@media screen and (max-width: 767px) {
-  .p-section__blog {
-    margin-bottom: 4rem;
-  }
-}
-
-.p-section__blog--wrapper {
-  margin-bottom: 1.875rem;
-}
-
-.p-blog__card--list {
-  max-width: 1110px;
-  width: 90%;
+.p-main-visual__catchcopy {
+  text-align: start;
+  max-width: 1100px;
   margin: 0 auto;
-  justify-content: center;
+}
+
+.p-main-visual__catchcopy--text {
+  font-size: 32px;
+  line-height: 51px;
+  letter-spacing: 39px;
+}
+
+.p-gallery__contents {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr));
-  /* grid-template-rows: repeat(2, 1fr); */
-  grid-gap: 1.6875rem 1.875rem;
+  /* 4列レイアウト */
+  grid-template-columns: repeat(4, 1fr);
+  /* gap: 縦 横 */
+  gap: 56px 28px;
+  max-width: 1100px;
+  margin: 48px auto 120px;
 }
 
-.p-blog__card--item {
-  display: flex;
-  justify-content: center;
+.p-gallery__contents--image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
-.p-section__concept--wrapper {
-  display: flex;
-  max-width: 1110px;
-  width: 90%;
-  gap: 2.8125rem;
-  justify-content: center;
-  margin: 4.875rem auto 6.25rem;
-}
-@media screen and (max-width: 767px) {
-  .p-section__concept--wrapper {
-    margin: 1.875rem 0 4rem;
-    display: block;
-    padding: 0 1rem;
-    width: 100%;
-  }
+.p-gallery__contents--image:nth-child(even) {
+  margin-top: 28px;
 }
 
-.p-section__concept--image {
+.p-question__contents {
+  max-width: 1100px;
+  margin: 0 auto 120px;
+  padding: 81px 108px 0;
+}
+
+.p-question__contents--item {
+  font-size: 18px;
+  line-height: 29px;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+.p-question__contents--item:last-child {
+  margin: 0;
+}
+
+.p-question__contents--question,
+.p-question__contents--answer {
+  padding-left: 32px;
+  position: relative;
+}
+
+.p-question__contents--question::before {
+  position: absolute;
+  left: 0;
+  content: "Q.";
+}
+
+.p-question__contents--answer::before {
+  position: absolute;
+  left: 0;
+  content: "A.";
+  color: #ADD0BD;
+}
+
+.form-table {
+  margin: 0 auto;
+  max-width: 993px;
   width: 100%;
 }
 
-.p-section__concept--image img {
+/* .form-table tr {} */
+.form-table th {
+  align-content: flex-start;
+  padding-top: 10px;
+}
+
+.form-table td {
+  padding: 10px;
+}
+
+.input,
+.textarea {
+  color: #CBBDAD;
+  border: 1px solid #CBBDAD;
+  border-radius: 5px;
   width: 100%;
+  min-width: 500px;
+  padding: 10px;
 }
 
-.p-section__concept--inner {
-  align-content: center;
-  width: 100%;
-}
-@media screen and (max-width: 767px) {
-  .p-section__concept--inner {
-    padding-left: 1rem;
-  }
-}
-
-.p-section__concept--title {
-  font-size: 1rem;
-  font-weight: bold;
-  color: #247772;
-  justify-content: start;
-}
-@media screen and (max-width: 767px) {
-  .p-section__concept--title {
-    margin: 1.5rem 0 0;
-  }
-}
-
-.p-section__concept--hero {
-  font-size: 2rem;
-  font-weight: bold;
-  color: #AAC9BD;
-  margin: 1.3125rem 0;
-}
-@media screen and (max-width: 767px) {
-  .p-section__concept--hero {
-    margin: 1rem 0;
-    line-height: 100%;
-  }
-}
-
-.p-section__concept--text {
-  white-space: pre-line;
-  line-height: 1.63;
-  color: #1E1E1E;
-}
-
-.p-section__access--wrapper {
-  display: flex;
-  max-width: 1110px;
-  width: 90%;
-  gap: 2.5rem;
-  justify-content: center;
-  margin: 0 auto 6.25rem;
-}
-@media screen and (max-width: 767px) {
-  .p-section__access--wrapper {
-    margin-bottom: 3.9375rem;
-    padding: 0 1rem;
-    display: block;
+@media screen and (max-width: 768px) {
+  .select, .input, .textarea {
+    min-width: auto;
     width: 100%;
-  }
-}
-
-.p-section__access--map {
-  width: 50%;
-}
-@media screen and (max-width: 767px) {
-  .p-section__access--map {
-    width: 100%;
-    margin-bottom: 2.3125rem;
-  }
-}
-
-.p-section__access--map iframe {
-  width: 100%;
-  height: 100%;
-}
-
-.p-section__access--inner {
-  width: 50%;
-}
-@media screen and (max-width: 767px) {
-  .p-section__access--inner {
-    width: 100%;
-    font-size: 0.875rem;
-    padding-left: 1rem;
-  }
-}
-
-.p-access__information--list {
-  counter-reset: number;
-  list-style: none;
-  margin-bottom: 2.5rem;
-}
-@media screen and (max-width: 767px) {
-  .p-access__information--list {
-    margin-bottom: 1.5rem;
-  }
-}
-
-.p-access__information--text::before {
-  content: counter(number) ".";
-  counter-increment: number;
-  font-weight: normal;
-}
-
-@media screen and (max-width: 767px) {
-  .p-access__information--item {
-    font-size: 0.875rem;
-  }
-}
-
-.p-access__information--text {
-  line-height: 1.63;
-}
-
-.p-access__warning_note--item > p:first-child:before,
-.p-access__warning_note--text--wrapper > p:first-child:before {
-  content: "※";
-}
-
-.p-access__warning_note--item > p:last-child:before,
-.p-access__warning_note--text--wrapper > p:last-child:before {
-  content: "　";
-  display: inline;
-}
-
-.p-access__warning_note--text--wrapper {
-  display: flex;
-  flex-direction: column;
-}
-
-/* SP表示: 一行にまとめて表示（横に並べる） */
-@media screen and (max-width: 767px) {
-  .p-access__warning_note--text--wrapper {
-    display: flex;
-    flex-direction: column;
-  }
-  .p-access__warning_note--list li:nth-child(3) p:first-child {
-    margin: 0;
-    white-space: nowrap;
-  }
-}
-/* PC表示（768px以上）の場合のみ適用 */
-@media screen and (min-width: 1024px) {
-  .p-access__warning_note--list li:nth-child(4) {
-    display: flex;
-    flex-wrap: nowrap;
-  }
-  .p-access__warning_note--list > li:nth-child(4) p:last-child::before {
-    content: none;
-  }
-  .p-access__warning_note--list li:nth-child(4) .p-access__warning_note--text {
-    margin: 0;
-    white-space: nowrap; /* 改行を防ぐ */
   }
 }/*# sourceMappingURL=style.css.map */

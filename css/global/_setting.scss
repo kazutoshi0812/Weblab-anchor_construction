@@ -5,16 +5,18 @@
 
 // フォント
 $font-main: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
-$font-sub: "";
+$font-sub: "游明朝体", "Yu Mincho", "游明朝", "YuMincho", serif;
+
 
 // 色指定
-$black: #333;
+$black: #000;
 $white: #fff;
-$title-color: #247772;
-$subtitle-color: #AAC9BD;
+$title-color: #262626;
+$sub-color: #ADD0BD;
 $text-color: #1E1E1E;
-$border-color: #707070;
-$background-color: #AFD5D5;
+$subtext-color: #CBBDAD;
+$border-color: #CBBDAD;
+$background-color: #D8CDC2;
 
 // ブレークポイント
 // ブレイクポイント

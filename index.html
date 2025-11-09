@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
-    <head>
-        <meta charset="UTF-8" />
+<head>
+    <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="format-detection" content="telephone=no" />
         <!-- meta情報 -->
-        <title>課題② coffee-life</title>
+        <title>課題③ iroha_photo_gallery</title>
         <meta name="description" content="" />
         <meta name="keywords" content="" />
         <!-- ogp -->
@@ -25,213 +25,206 @@
         <!-- Yahooのクローラーにインデックスしないよう指示 -->
         <meta name="slurp" content="noindex, nofollow" />
         <!-- font -->
-
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
         <!-- ファビコン -->
         <link rel="icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="shortcut icon" href="./icons/favicon.ico" type="image/x-icon" />
-        <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180x180.png" />
+        <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180x180-precomposed.png" />
         <!-- css -->
         <link rel="stylesheet" href="./css/style.css" />
-    </head>
-    <body>
-        <!-- Header -->
-        <header class="l-header">
-            <h1 class="l-header__logo">
-                <a href="./index.html">
-                    <img src="./images/logo.svg" alt="ロゴ画像" />
-                </a>
-            </h1>
-        </header>
-
-        <!-- section main visual -->
-        <section class="p-main-visual">
-            <div class="p-main-visual__image">
-                <img class="p-main-visual__image--pc" src="./images/mv.jpg" alt="メインビジュアルの画像" />
-                <img class="p-main-visual__image--sp" src="./images/mv-sp.jpg" alt="メインビジュアルの画像" />
+</head>
+<body>
+    <!-- header section -->
+    <header class="l-header">
+        <div class="l-header__wrapper">
+            <div class="l-header__inner">
+                <h1 class="l-header__logo">
+                    <a href="#">
+                        <img src="./images/header-logo.svg" alt="イロハシャシンカンのロゴ画像">
+                    </a>
+                </h1>
             </div>
-            <nav class="p-main__nav">
-                <ul class="p-main__nav--list">
-                    <li class="p-main__nav--item">
-                        <a href="#">Concept</a>
+            <nav class="l-header__nav">
+                <ul class="l-header__nav--list">
+                    <li class="l-header__nav--item">
+                        <a href="#">
+                            おもひで写真集
+                        </a>
                     </li>
-                    <li class="p-main__nav--item">
-                        <a href="#">Blog</a>
+                    <li class="l-header__nav--item">
+                        <a href="#">
+                            よくある質問
+                        </a>
                     </li>
-                    <li class="p-main__nav--item">
-                        <a href="#">Access</a>
+                    <li class="l-header__nav--item">
+                        <a href="#">
+                            お問い合わせ
+                        </a>
                     </li>
                 </ul>
             </nav>
-        </section>
+        </div>
+    </header>
 
-        <!-- section concept -->
-        <section class="p-section__concept">
-            <div class="p-section__concept--wrapper">
-                <div class="p-section__concept--image">
-                    <img src="./images/concept.jpg" alt="メインビジュアル画像" />
-                </div>
-                <div class="p-section__concept--inner">
-                    <h2 class="p-section__concept--title p-section--title">Concept</h2>
-                    <p class="p-section__concept--hero">日常にコーヒーを</p>
-                    <p class="p-section__concept--text">コーヒーを飲んで
-                        ほっと一息、
-                        ゆとりのある生活にしませんか？</p>
-                </div>
+    <!-- main visual section -->
+    <section class="p-main-visual">
+        <div class="p-main-visual__image">
+            <img class="p-main-visual__image--pc" src="./images/mainvisual.jpg" alt="イロハシャシンカンのメインビジュアル画像">
+        </div>
+        <div class="p-main-visual__image--sp">
+            <img src="./src/images/mainvisual-sp.jpg" alt="イロハシャシンカンのメインビジュアル画像">
+        </div>
+        <div class="p-main-visual__catchcopy">
+            <p class="p-main-visual__catchcopy--text">
+                一瞬を一枚に閉じ込める。
+            </p>
+            <p class="p-main-visual__catchcopy--text">
+                この空間を永遠の想いに変える。
+            </p>
+            <p class="p-main-visual__catchcopy--text">
+                この瞬間を撮っている誰かになる。
+            </p>
+        </div>
+    </section>
+
+    <!-- gallery section -->
+    <section class="p-gallery">
+        <div class="p-gallery__wrapper">
+            <div class="p-section__title--inner">
+                <h2 class="c-section--title p-gallery__title">
+                    おもひで写真集
+                </h2>
             </div>
-        </section>
-
-        <!-- section blog -->
-        <section class="p-section__blog">
-            <h2 class="p-section__blog--title p-section--title">Blog</h2>
-            <div class="p-section__blog--wrapper">
-                <ul class="p-blog__card--list">
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog01.jpg" alt="キッチンカーの画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">キッチンカー始めました。</p>
-                                <time class="p-blog__card--time" datetime="2024.06.29">2024.06.29</time>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog02.jpg" alt="自家製ミルクの画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">自家製ミルクを導入しました。</p>
-                                <time class="p-blog__card--time" datetime="2024.04.10">2024.04.10</time>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog03.jpg" alt="キッチンカー焙煎豆の画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">coffeeLifeオリジナルの焙煎豆が完成！</p>
-                                <time class="p-blog__card--time" datetime="2024.02.16">2024.02.16</time>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog04.jpg" alt="季節のケーキの画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">なくなり次第終了！季節のケーキセット登場！</p>
-                                <time class="p-blog__card--time" datetime="2024.01.01">2024.01.01</time>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog05.jpg" alt="今年の年号の画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">年末年始の営業時間について。</p>
-                                <time class="p-blog__card--time" datetime="2023.12.23">2023.12.23</time>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="c-card__item p-blog__card--item">
-                        <a href="#" class="p-blog__card--inner">
-                            <img src="./images/blog06.jpg" alt="blog開始の画像" />
-                            <div class="p-blog__card--content">
-                                <p class="p-blog__card--text">ブログを始めました。</p>
-                                <time class="p-blog__card--time" datetime="2023.12.01">2023.12.01</time>
-                            </div>
-                        </a>
-                    </li>
-                </ul>
+            <div class="p-gallery__contents">
+                <img class="p-gallery__contents--image" src="./images/img01.jpg" alt="親子がスマホを見ている画像">
+                <img class="p-gallery__contents--image" src="./images/img02.jpg" alt="海辺で遊ぶ男女の画像">
+                <img class="p-gallery__contents--image" src="./images/img03.jpg" alt="窓辺の猫の画像">
+                <img class="p-gallery__contents--image" src="./images/img04.jpg" alt="家族がベッドでくつろいでいる画像">
+                <img class="p-gallery__contents--image" src="./images/img06.jpg" alt="桜並木を歩く袴姿の画像">
+                <img class="p-gallery__contents--image" src="./images/img05.jpg" alt="制服姿の女の子の画像">
+                <img class="p-gallery__contents--image" src="./images/img07.jpg" alt="卒業証書を掲げる小学生の画像">
+                <img class="p-gallery__contents--image" src="./images/img08.jpg" alt="野球部の画像">
+                <img class="p-gallery__contents--image" src="./images/img09.jpg" alt="幼稚園児と先生の画像">
+                <img class="p-gallery__contents--image" src="./images/img10.jpg" alt="おばあちゃんの横顔の画像">
+                <img class="p-gallery__contents--image" src="./images/img11.jpg" alt="カフェで飲み物を飲んでいる女の子の画像">
+                <img class="p-gallery__contents--image" src="./images/img12.jpg" alt="ライブ会場で盛り上がる人々の画像">
             </div>
-            <button class="c-button">
-                <a href="#" class="c-more-link__button">Blog一覧を見る</a>
-            </button>
-        </section>
+        </div>
+    </section>
 
-        <!-- access section -->
-        <section class="p-section__access">
-            <h2 class="p-section__access--title p-section--title">Access</h2>
-            <div class="p-section__access--wrapper">
-                <div class="p-section__access--map">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7701644640742!2d139.69905551121374!3d35.65803387248036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b563b00109f%3A0x337328def1e2ab26!2z5riL6LC36aeF!5e0!3m2!1sja!2sjp!4v1761406600515!5m2!1sja!2sjp"
-                        width="600"
-                        height="450"
-                        style="border: 0"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                    ></iframe>
-                </div>
-                <div class="p-section__access--inner">
-                    <div class="p-section__access--contents">
-                        <ul class="p-access__information--list">
-                            <li class="p-access__information--item">
-                                <p class="p-access__information--text">
-                                    渋谷駅10番出口を出ます。
-                                </p>
-                            </li>
-                            <li class="p-access__information--item">
-                                <p class="p-access__information--text">
-                                    オレンジ通りを西に進むとABCビルがあります。
-                                </p>
-                            </li>
-                            <li class="p-access__information--item">
-                                <p class="p-access__information--text">
-                                    エレベーターで4階に上がっていただくと当店がございます。
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
-                    <ul class="p-access__warning_note--list">
-                        <li class="p-access__warning_note--item">
-                            <p class="p-access__warning_note--text">駐車場はございません。</p>
-                            <p class="p-access__warning_note--text">お近くのコインパーキングをご利用ください。</p>
-                        </li>
-                        <li class="p-access__warning_note--item">
-                            <p class="p-access__warning_note--text">混雑時は時間制でご案内をさせていただきます。</p>
-                            <p class="p-access__warning_note--text">あらかじめご了承ください。</p>
-                        </li>
-                        <li class="p-access__warning_note--item">
-                            <div class="p-access__warning_note--text--wrapper">
-                                <p class="p-access__warning_note--text">ワンオーダー制です。</p>
-                                <p class="p-access__warning_note--text">ご飲食なさらない方とのご来店はお控えください。</p>
-                            </div>
-                        </li>
-                        <li class="p-access__warning_note--item">
-                            <p class="p-access__warning_note--text">予約は受けておりません。</p>
-                            <p class="p-access__warning_note--text">ご来店いただき次第ご案内します。</p>
-                        </li>
-                        <li class="p-access__warning_note--item">
-                            <p class="p-access__warning_note--text">座席はこちらでご案内します。</p>
-                            <p class="p-access__warning_note--text">店員が来るまで入り口でお待ちください。</p>
-                            </li>
-                    </ul>
-                </div>
+    <!-- question section -->
+    <section class="p-question">
+        <div class="p-question__wrapper">
+            <div class="p-section__title--inner">
+                <h2 class="c-section--title p-question__title">
+                    よくある質問
+                </h2>
             </div>
-        </section>
+        </div>
+        <div class="p-question__contents">
+            <ul class="p-question__contents--list">
+                <li class="p-question__contents--item">
+                    <p class="p-question__contents--question">
+                        撮影依頼はどこからできますか。
+                    </p>
+                    <p class="p-question__contents--answer">
+                        お問い合わせよりご依頼内容の送信をお願いいたします。
+                    </p>
+                </li>
+                <li class="p-question__contents--item">
+                    <p class="p-question__contents--question">
+                        写真はどのように共有していただけますか。
+                    </p>
+                    <p class="p-question__contents--answer">
+                        撮影データにzipをかけてご指定のメールアドレスに送らせていただきます。<br/>
+                        ご希望があればご持参いただいたCD-Rへの転送も可能ですのでお問い合わせください。
+                    </p>
+                </li>
+                <li class="p-question__contents--item">
+                    <p class="p-question__contents--question">
+                        写真は何枚いただけますか？
+                    </p>
+                    <p class="p-question__contents--answer">
+                        基本プランは大1枚、中4枚の計5枚になります。<br/>
+                        枚数を指定しての撮影をご希望される場合は撮影当日の3日前までにご相談ください。
+                    </p>
+                </li>
+                <li class="p-question__contents--item">
+                    <p class="p-question__contents--question">
+                        人数に制限はありますか？
+                    </p>
+                    <p class="p-question__contents--answer">
+                        スタジオ撮影の場合は最大人数10名までになります。外での撮影の場合は人数記載の上ご相談ください。
+                    </p>
+                </li>
+                <li class="p-question__contents--item">
+                    <p class="p-question__contents--question">
+                        犬や猫などのペットとの撮影は可能ですか？
+                    </p>
+                    <p class="p-question__contents--answer">
+                        可能でございます。ぜひ大切な家族の一員であるペットちゃんたちも連れてきてくださいね。<br/>
+                        当日に別のお客様が同時に予約入る場合もあるため、アレルギーの関係でペットを連れてこられる場合は予約する際に必ずその旨をお伝えいただくようにだけお願いいたします。
+                    </p>
+                </li>
+            </ul>
+        </div>
+    </section>
 
-        <!-- footer section -->
-        <footer class="l-footer">
-            <div class="p-footer__section--wrapper">
-                <img src="./images/logo-footer.svg" alt="フッターロゴ画像" />
-                <p class="l-footer__copyright">&copy;coffeeLife</p>
+    <!-- contact section -->
+    <section class="p-contact">
+        <div class="p-contact__wrapper">
+            <div class="p-section__title--inner">
+                <h2 class="c-section--title p-contact__title">
+                    お問い合わせ
+                </h2>
             </div>
-        </footer>
+        </div>
+        <div class="p-contact--form__wrapper">
+            <form class="form" action="">
+                <table class="form-table">
+                    <tr>
+                        <th>
+                            <label for="name">お名前</label>
+                        </th>
+                        <td>
+                            <input class="input" type="text" id="name" name placeholder="山田花子">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>
+                            <label for="name">電話番号</label>
+                        </th>
+                        <td>
+                            <input class="input" type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="090-1234-5678">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>
+                            <label for="email">メールアドレス</label>
+                        </th>
+                        <td>
+                            <input class="input" type="email" id="email" name="email" placeholder="sample@gmail.com">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>
+                            <label for="detale">メッセージ</label>
+                        </th>
+                        <td>
+                            <textarea class="textarea" id="detale" cols="30" rows="10" placeholder="撮影人数、希望日時など、ご希望の内容がございましたらご記載ください。"></textarea>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+        <button class="submit--button" type="submit">送信する</button>
+    </section>
 
-        <!-- JavaScript -->
-        <script
-            src="https://code.jquery.com/jquery-3.7.1.min.js"
-            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
-            crossorigin="anonymous"
-        ></script>
-        <!-- jquery & iScroll -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.2.0/iscroll.min.js"></script>
-        <!-- drawer.js -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.2.2/js/drawer.min.js"></script>
-        <script src="./js/swiper-bundle.min.js"></script>
-        <script src="./js/script.min.js"></script>
-    </body>
+    <small class="l-footer__copyright">
+        &copy; iroha photo gallery
+    </small>
+</body>
 </html>
-
-
-
-    

@@ -6,31 +6,38 @@
 
 .c-button {
     width: 100%;
-    max-width: 20rem;
-    height: 3.4375rem;
+    max-width: 320px;
+    height: 55px;
     margin: 0 auto;
     display: flex;
     justify-content: center;
     align-items: center;
     @media screen and (max-width: 767px) {
-        height: 2.8125rem;
-        width: 16.25rem;
+        height: 45px;
+        width: 260px;
     }
 }
 
 .c-more-link__button {
     display: flex;
     width: 100%;
-    border-radius: 4.0625rem;
-    border: 1px solid $title-color;
-    color: $title-color;
+    border-radius: 65px;
+    border: 1px solid #247772;
+    color: #247772;
     font-size: 1rem;
     font-weight: 700;
     justify-content: center;
-    padding: 1rem 0;
+    padding: 16px 0;
     height: 100%;
     align-items: center;
     @media screen and (max-width: 767px) {
     }
 }
 
+.submit--button {
+    font-size: 22px;
+    display: flex;
+    padding: 18px 86px 16px;
+    background-color: $background-color;
+    margin: 32px auto 108px;
+}

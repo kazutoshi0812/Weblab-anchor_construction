@@ -5,22 +5,47 @@
 @use "../global" as *;
 
 .l-header {
-    padding: 3.063rem 0;
+    // background-color: #6e73ca;
     display: flex;
+    padding: 24px 0;
     justify-content: center;
+    margin-bottom: 73px;
     @media screen and (max-width: 767px) {
-        height: 5.438rem;
-        padding: 1.875rem 0;
     }
+}
+
+.l-header__wrapper {
+    display: flex;
+    align-items: center;
+    max-width: 1100px;
+    width: 100%;
+    justify-content: space-between;
+    @media screen and (max-width: 767px) {
+        
+    }
+}
+
+.l-header__inner {
     
 }
 
 .l-header__logo a {
     @media screen and (max-width: 767px) {
-        width: 100%;
-        height: 100%;
-        display: flex;
-        justify-content: center;
+
     }
 }
+
+.l-header__nav--list {
+    display: flex;
+    gap: 32px;
+    @media screen and (max-width: 767px) {
+    }
+}
+
+.l-header__nav--item {
+    font-size: 18px;
+    @media screen and (max-width: 767px) {
+    }
+}
+
 

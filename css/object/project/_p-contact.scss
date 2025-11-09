@@ -1,0 +1,36 @@
+// ============================================
+// Project - contact
+// ============================================
+
+@use "../../global" as *;
+
+.form-table {
+    margin: 0 auto;
+    max-width: 993px;
+    width: 100%;
+}
+/* .form-table tr {} */
+.form-table th {
+    align-content: flex-start;
+    padding-top: 10px;
+}
+.form-table td {
+    padding: 10px;
+}
+
+.input,
+.textarea {
+    color: $subtext-color;
+    border: 1px solid $border-color;
+    border-radius: 5px;
+    width: 100%;
+    min-width: 500px;
+    padding: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .select, .input, .textarea {
+        min-width: auto;
+        width: 100%;
+    }
+}

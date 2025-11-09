@@ -4,32 +4,9 @@
 
 @use "../global" as *;
 
-.l-footer {
-    background-color: $background-color;
-}
-
-.p-footer__section--wrapper {
-    padding-top: 2rem;
-    @media screen and (max-width: 767px) {
-        padding-top: 1.875rem;
-    }
-}
-
-.p-footer__section--wrapper img {
-    margin: 0 auto;
-    margin-bottom: 2rem;
-    display: flex;
-    @media screen and (max-width: 767px) {
-        width: 43%;
-        margin-bottom: 1.875rem;
-    }
-}
-
 .l-footer__copyright {
-    font-size: 0.875rem;
     display: flex;
     justify-content: center;
-    padding-bottom: 0.625rem;
-    color: $white;
+    margin-bottom: 22px;
 }
 

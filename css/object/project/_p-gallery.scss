@@ -1,0 +1,37 @@
+// ============================================
+// Project - gallery
+// ============================================
+
+@use "../../global" as *;
+
+.p-gallery__wrapper {
+
+}
+
+.p-gallery__inner {
+
+}
+
+
+.p-gallery__contents {
+    display: grid;
+    /* 4列レイアウト */
+    grid-template-columns: repeat(4, 1fr);
+    /* gap: 縦 横 */
+    gap: 56px 28px;
+    max-width: 1100px;
+    margin: 48px auto 120px;
+}
+
+.p-gallery__contents--image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.p-gallery__contents--image:nth-child(even) {
+    margin-top: 28px;
+}
+
+
