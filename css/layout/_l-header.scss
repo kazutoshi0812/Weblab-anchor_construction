@@ -5,12 +5,14 @@
 @use "../global" as *;
 
 .l-header {
-    // background-color: #6e73ca;
-    display: flex;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto 73px;
     padding: 24px 0;
-    justify-content: center;
     margin-bottom: 73px;
     @media screen and (max-width: 767px) {
+        padding: 16px 16px 6px;
+        margin: 0;
     }
 }
 
@@ -21,7 +23,10 @@
     width: 100%;
     justify-content: space-between;
     @media screen and (max-width: 767px) {
-        
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: start;
+        gap: 18px;
     }
 }
 
@@ -29,9 +34,9 @@
     
 }
 
-.l-header__logo a {
+.l-header__logo {
     @media screen and (max-width: 767px) {
-
+        width: 48%;
     }
 }
 
@@ -39,12 +44,18 @@
     display: flex;
     gap: 32px;
     @media screen and (max-width: 767px) {
+        width: 100%;
+        min-width: 344px;
+        justify-content: space-between;
     }
 }
 
 .l-header__nav--item {
     font-size: 18px;
     @media screen and (max-width: 767px) {
+        font-size: 14px;
+        gap: 39px;
+        display: flex;
     }
 }
 

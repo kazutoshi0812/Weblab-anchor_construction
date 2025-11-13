@@ -140,12 +140,29 @@ textarea:hover {
   cursor: pointer;
 }
 
+section {
+  margin-bottom: 120px;
+}
+@media screen and (max-width: 767px) {
+  section {
+    margin-bottom: 60px;
+  }
+}
+
 .l-header {
-  display: flex;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto 73px;
   padding: 24px 0;
-  justify-content: center;
   margin-bottom: 73px;
 }
+@media screen and (max-width: 767px) {
+  .l-header {
+    padding: 16px 16px 6px;
+    margin: 0;
+  }
+}
+
 .l-header__wrapper {
   display: flex;
   align-items: center;
@@ -153,17 +170,53 @@ textarea:hover {
   width: 100%;
   justify-content: space-between;
 }
+@media screen and (max-width: 767px) {
+  .l-header__wrapper {
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 18px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .l-header__logo {
+    width: 48%;
+  }
+}
+
 .l-header__nav--list {
   display: flex;
   gap: 32px;
 }
+@media screen and (max-width: 767px) {
+  .l-header__nav--list {
+    width: 100%;
+    min-width: 344px;
+    justify-content: space-between;
+  }
+}
+
 .l-header__nav--item {
   font-size: 18px;
 }
+@media screen and (max-width: 767px) {
+  .l-header__nav--item {
+    font-size: 14px;
+    gap: 39px;
+    display: flex;
+  }
+}
+
 .l-footer__copyright {
   display: flex;
   justify-content: center;
   margin-bottom: 22px;
+}
+@media screen and (max-width: 767px) {
+  .l-footer__copyright {
+    font-size: 12px;
+  }
 }
 
 .p-section__wrapper {
@@ -172,41 +225,18 @@ textarea:hover {
   padding: 0 1.6rem;
 }
 
-.c-button {
-  width: 100%;
-  max-width: 320px;
-  height: 55px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-@media screen and (max-width: 767px) {
-  .c-button {
-    height: 45px;
-    width: 260px;
-  }
-}
-
-.c-more-link__button {
-  display: flex;
-  width: 100%;
-  border-radius: 65px;
-  border: 1px solid #247772;
-  color: #247772;
-  font-size: 1rem;
-  font-weight: 700;
-  justify-content: center;
-  padding: 16px 0;
-  height: 100%;
-  align-items: center;
-}
 .submit--button {
   font-size: 22px;
   display: flex;
   padding: 18px 86px 16px;
   background-color: #D8CDC2;
   margin: 32px auto 108px;
+}
+@media screen and (max-width: 767px) {
+  .submit--button {
+    margin: 0 auto;
+    padding: 14px 98px;
+  }
 }
 
 .c-section--title {
@@ -219,9 +249,27 @@ textarea:hover {
   margin: 0 auto;
   max-width: 1100px;
 }
+@media screen and (max-width: 767px) {
+  .c-section--title {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .p-gallery__title {
+    margin-bottom: 28px;
+  }
+}
 
 .p-contact__title {
   margin-bottom: 81px;
+}
+
+@media screen and (max-width: 767px) {
+  .p-question__title,
+  .p-contact__title {
+    margin-bottom: 34px;
+  }
 }
 
 .c-section--title::after {
@@ -232,6 +280,23 @@ textarea:hover {
   flex: 1;
   align-self: center;
   margin-left: 85px;
+}
+@media screen and (max-width: 767px) {
+  .c-section--title::after {
+    margin-left: 12px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .c-section--title {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .c-section--title.p-question__title::after {
+    margin-left: 12px;
+  }
 }
 
 .p-blog__card--inner {
@@ -250,16 +315,17 @@ textarea:hover {
   margin: 16px 0 11px;
 }
 
-.p-main-visual {
-  margin-bottom: 120px;
-}
-
-.p-main-visual__image img {
-  display: flex;
-  width: 100%;
+.p-main-visual__image {
   max-width: 1440px;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   margin: 0 auto 18px;
+}
+@media screen and (max-width: 767px) {
+  .p-main-visual__image {
+    margin-bottom: 35px;
+  }
 }
 
 @media screen and (max-width: 767px) {
@@ -274,6 +340,7 @@ textarea:hover {
 @media screen and (max-width: 767px) {
   .p-main-visual__image--sp {
     display: block;
+    width: 100%;
   }
 }
 
@@ -282,11 +349,38 @@ textarea:hover {
   max-width: 1100px;
   margin: 0 auto;
 }
+@media screen and (max-width: 767px) {
+  .p-main-visual__catchcopy {
+    display: flex;
+    padding: 0 112px 0 109px;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .p-main-visual__catchcopy--inner {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}
 
 .p-main-visual__catchcopy--text {
   font-size: 32px;
   line-height: 51px;
   letter-spacing: 39px;
+}
+@media screen and (max-width: 767px) {
+  .p-main-visual__catchcopy--text {
+    writing-mode: vertical-rl;
+    font-size: 24px;
+    letter-spacing: 21px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .p-section__title--inner {
+    padding-left: 16px;
+  }
 }
 
 .p-gallery__contents {
@@ -297,6 +391,20 @@ textarea:hover {
   gap: 56px 28px;
   max-width: 1100px;
   margin: 48px auto 120px;
+}
+@media screen and (max-width: 767px) {
+  .p-gallery__contents {
+    grid-template-columns: repeat(2, 1fr);
+    display: grid;
+    margin: 0 auto;
+    gap: 9px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .p-contents--wrapper {
+    padding: 0 14px 0 16px;
+  }
 }
 
 .p-gallery__contents--image {
@@ -315,12 +423,23 @@ textarea:hover {
   margin: 0 auto 120px;
   padding: 81px 108px 0;
 }
+@media screen and (max-width: 767px) {
+  .p-question__contents {
+    padding: 0 13px 0 17px;
+    margin: 0;
+  }
+}
 
 .p-question__contents--item {
   font-size: 18px;
   line-height: 29px;
   margin-bottom: 32px;
   color: #000;
+}
+@media screen and (max-width: 767px) {
+  .p-question__contents--item {
+    font-size: 14px;
+  }
 }
 
 .p-question__contents--item:last-child {
@@ -346,20 +465,49 @@ textarea:hover {
   color: #ADD0BD;
 }
 
+@media screen and (max-width: 767px) {
+  .p-contact {
+    margin-bottom: 71px;
+  }
+}
+
 .form-table {
   margin: 0 auto;
   max-width: 993px;
   width: 100%;
 }
 
-/* .form-table tr {} */
+@media screen and (max-width: 767px) {
+  .form-table tr {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
 .form-table th {
   align-content: flex-start;
   padding-top: 10px;
 }
+@media screen and (max-width: 767px) {
+  .form-table th {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  label {
+    font-size: 14px;
+  }
+}
 
 .form-table td {
   padding: 10px;
+}
+@media screen and (max-width: 767px) {
+  .form-table td {
+    padding: 10px 0 25px;
+  }
 }
 
 .input,
@@ -376,5 +524,6 @@ textarea:hover {
   .select, .input, .textarea {
     min-width: auto;
     width: 100%;
+    font-size: 14px;
   }
 }/*# sourceMappingURL=style.css.map */

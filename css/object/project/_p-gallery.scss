@@ -8,8 +8,10 @@
 
 }
 
-.p-gallery__inner {
-
+.p-section__title--inner {
+    @media screen and (max-width: 767px) {
+        padding-left: 16px;
+    }
 }
 
 
@@ -21,6 +23,19 @@
     gap: 56px 28px;
     max-width: 1100px;
     margin: 48px auto 120px;
+    @media screen and (max-width: 767px) {
+        grid-template-columns: repeat(2, 1fr);
+        display: grid;
+        // margin: 0 auto 60px;
+        margin: 0 auto;
+        gap: 9px;
+    }
+}
+
+.p-contents--wrapper {
+    @media screen and (max-width: 767px) {
+        padding: 0 14px 0 16px;
+    }
 }
 
 .p-gallery__contents--image {
