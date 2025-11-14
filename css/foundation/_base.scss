@@ -13,8 +13,8 @@ html {
 
 // フォント、カラー設定
 body {
-    font-family: $font-sub;
-    color: $black;
+    font-family: $font-text;
+    color: $white;
 }
 
 // ホバー
@@ -31,12 +31,8 @@ textarea {
     }
 }
 
-// margin bottom
-section {
-    margin-bottom: 120px;
-    @media screen and (max-width: 767px) {
-        margin-bottom: 60px;
-    }
+body {
+    background-color: #000;
 }
 
 

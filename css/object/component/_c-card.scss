@@ -4,27 +4,71 @@
 
 @use "../../global" as *;
 
-.c-card__item {
+// bouquet card
+.c-card {
+    display: flex;
+    flex-direction: column;
 }
 
-.p-blog__card--item {
+.c-card__image {
+    aspect-ratio: 375 / 228;
 }
 
-.p-blog__card--inner {
-    width: 100%;
+.c-card__image img {
+    height: 100%;
 }
 
-.p-blog__card--inner img {
-    width: 100%;
+.c-card__bouquet--image {
+
 }
 
-.p-blog__card--content {
-    font-size: 16px;
+.c-card__content {
+    padding: 22px 16px 50px;
 }
 
-.p-blog__card--text {
-    margin: 16px 0 11px;
+.c-card__bouquet--content {
+
 }
 
-.p-blog__card--time {
+.c-card__title {
+    font-size: 20px;
+    padding-bottom: 24px;
+}
+
+.c-card__bouquet--title span {
+
+}
+
+.c-card__text {
+
+}
+
+.c-card__bouquet--text {
+
+}
+
+// shop card
+.c-card__shop--wrapper {
+    width: 70%;
+    text-align: center;
+}
+
+.c-card__shop--image {
+    aspect-ratio: 260 / 174;
+}
+
+.c-card__shop--title {
+    padding-bottom: 20px;
+}
+
+// .c-card__shop--image {
+//     width: 70%;
+// }
+
+.c-card__shop--content {
+    padding-bottom: 24px;
+}
+
+.c-card__shop--text {
+    font-size: 14px;
 }

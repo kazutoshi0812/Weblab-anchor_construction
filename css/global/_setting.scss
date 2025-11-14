@@ -4,19 +4,15 @@
 
 
 // フォント
-$font-main: "游ゴシック体", "YuGothic", "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
-$font-sub: "游明朝体", "Yu Mincho", "游明朝", "YuMincho", serif;
+$font-title: "Montserrat", sans-serif, serif;
+$font-text: "Noto Serif JP";
 
 
 // 色指定
 $black: #000;
 $white: #fff;
-$title-color: #262626;
-$sub-color: #ADD0BD;
-$text-color: #1E1E1E;
-$subtext-color: #CBBDAD;
-$border-color: #CBBDAD;
-$background-color: #D8CDC2;
+$title-color: #222222;
+
 
 // ブレークポイント
 // ブレイクポイント
@@ -27,3 +23,24 @@ $breakpoints: (
     xl: 1440,
 );
 
+// line-height
+@mixin l_height($pixels, $height) {
+  font-size: $pixels * 1px;
+  line-height: $height / $pixels;
+}
+
+@mixin f_around($pixels, $height: false, $weight: false, $spacing: false) {
+    font-size: $pixels * 1px;
+
+    @if $weight {
+        font-weight: $weight;
+    }
+
+    @if $height {
+        line-height: $height / $pixels;
+    }
+
+    @if $spacing {
+        letter-spacing: ($spacing / 1000) * 1em;
+    }
+}

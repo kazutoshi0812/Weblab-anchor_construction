@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="format-detection" content="telephone=no" />
         <!-- meta情報 -->
-        <title>ウェブラボ　課題①</title>
+        <title>flower shop Blume</title>
         <meta name="description" content="" />
         <meta name="keywords" content="" />
         <!-- ogp -->
@@ -28,15 +28,61 @@
         <link rel="icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="shortcut icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180x180.png" />
+        <!-- font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
         <!-- css -->
-        <link rel="stylesheet" href="./css/styles.min.css" />
+        <link rel="stylesheet" href="./css/style.css" />
     </head>
     <body>
+        <h1>パーツページ</h1>
         <!-- button -->
-        <button class="c-button">
-            <a href="#" class="c-more-link__button"> more </a>
-        </button>
+        <div class="c-button">
+            <a href="#" class="c-more-link__button"> VIEW MORE </a>
+        </div>
 
-        <button class="submit--button" type="submit">送信する</button>
+        <!-- section title -->
+        <div class="c-section__title--wrapper">
+            <h2 class="c-section__title">
+                CONCEPT
+            </h2>
+        </div>
+
+        <!-- card -->
+        <div class="c-card c-card__bouquet--wrapper">
+            <div class="c-card__image c-card__bouquet--image">
+                <img src="./images/bouquet01.jpg" alt="ブーケイメージ">
+            </div>
+            <div class="c-card__content c-card__bouquet--content">
+                <h2 class="c-card__title c-card__bouquet--title">
+                    季節の花　ブーケ
+                </h2>
+                <p class="c-card__text c-card__bouquet--text">
+                    季節のお花を使い、お客様の門出や何気ないプレゼントに向いているブーケです。
+                </p>
+            </div>
+            <div class="c-button c-card__bouquet--button">
+                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+            </div>
+        </div>
+
+        <!-- shop card -->
+        <div class="c-card c-card__shop--wrapper">
+            <div class="c-card__image c-card__shop--image">
+                <img src="./images/direct-shop01.jpg" alt="ショップイメージ">
+            </div>
+            <div class="c-card__content c-card__shop--content">
+                <h2 class="c-card__title c-card__shop--title">
+                    新宿店
+                </h2>
+                <p class="c-card__text c-card__shop--text">
+                    観葉植物も取り揃えております。
+                </p>
+            </div>
+            <div class="c-button c-card__shop--button">
+                <a href="#" class="c-more-link__button c-card__shop--button"> VIEW MORE </a>
+            </div>
+        </div>
     </body>
 </html>
