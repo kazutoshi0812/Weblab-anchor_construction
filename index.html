@@ -32,198 +32,284 @@
         <link rel="icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="shortcut icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180x180-precomposed.png" />
+        <!-- swiper -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
         <!-- css -->
         <link rel="stylesheet" href="./css/style.css" />
     </head>
     <body>
         <!-- header section -->
         <header class="l-header">
-            <div class="l-header__wrapper">
-                <div class="l-header__inner">
-                    <h1 class="l-header__logo">
-                        <a href="#">
-                            <img src="./images/header-logo.svg" alt="イロハシャシンカンのロゴ画像">
-                        </a>
-                    </h1>
-                </div>
-                <nav class="l-header__nav">
-                    <ul class="l-header__nav--list">
-                        <li class="l-header__nav--item">
-                            <a href="#">
-                                おもひで写真集
-                            </a>
-                        </li>
-                        <li class="l-header__nav--item">
-                            <a href="#">
-                                よくある質問
-                            </a>
-                        </li>
-                        <li class="l-header__nav--item">
-                            <a href="#">
-                                お問い合わせ
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
+            <h1 class="l-header__logo">
+                <a href="#">
+                    <img src="./images/logo.svg" alt="flower shop Blumeのロゴ画像">
+                </a>
+            </h1>
         </header>
 
         <!-- main visual section -->
         <section class="p-main-visual">
-            <div class="p-main-visual__image">
-                <img class="p-main-visual__image--pc" src="./images/mainvisual.jpg" alt="イロハシャシンカンのメインビジュアル画像">
-                <img class="p-main-visual__image--sp" src="./images/mainvisual-sp.jpg" alt="イロハシャシンカンのメインビジュアル画像">
-            </div>
-            <div class="p-main-visual__catchcopy">
-                <div class="p-main-visual__catchcopy--inner">
-                    <p class="p-main-visual__catchcopy--text">
-                        一瞬を一枚に閉じ込める。
-                    </p>
-                    <p class="p-main-visual__catchcopy--text">
-                        この空間を永遠の想いに変える。
-                    </p>
-                    <p class="p-main-visual__catchcopy--text">
-                        この瞬間を撮っている誰かになる。
-                    </p>
+            <div class="p-main-visual__image p-main-visual__image--swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img class="p-main-visual__image" src="./images/kv01.jpg" alt="白い紫陽花の画像">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="p-main-visual__image" src="./images/kv02.jpg" alt="オステオスペルマムの画像">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="p-main-visual__image" src="./images/kv03.jpg" alt="ガーベラの画像">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="p-main-visual__image" src="./images/kv04.jpg" alt="マーガレットの画像">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="p-main-visual__image" src="./images/kv05.jpg" alt="向日葵の画像">
+                    </div>
                 </div>
+            </div>
+            <nav class="p-main-visual__nav">
+                <ul class="p-main-visual__nav--list">
+                    <li class="p-main-visual__nav--item">
+                        <a href="#">
+                            CONCEPT
+                        </a>
+                    </li>
+                    <li class="p-main-visual__nav--item">
+                        <a href="#">
+                            BOUQUET
+                        </a>
+                    </li>
+                    <li class="p-main-visual__nav--item">
+                        <a href="#">
+                            DIRECT SHOP
+                        </a>
+                    </li>
+                    <li class="p-main-visual__nav--item">
+                        <a href="#">
+                            ONLINE SHOP
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- concept section -->
+        <section class="p-concept">
+            <div class="c-section__title--wrapper p-concept__title--wrapper">
+                <h2 class="c-section__title">
+                    CONCEPT
+                </h2>
+            </div>
+            <div class="p-concept__text--content">
+                <div class="p-concept__catchcopy--content">
+                    <h3 class="p-concept__catchcopy">
+                        「よろこび」の色で染める。
+                    </h3>
+                    <h3 class="p-concept__catchcopy">
+                        「あいさつ」をいろどる。
+                    </h3>
+                </div>
+                <p class="p-concept__text">
+                    花を通じて、感謝や喜びを表現することが私たちの使命です。<br>
+                    季節ごとの美しい花々は、心を込めた贈り物として、大切な人に笑顔を届けるために選ばれています。<br>
+                    挨拶や感謝の気持ちを、色鮮やかなお花で彩り、心と心をつなぐ温かい瞬間をサポートします。<br>
+                    お花を通じて日常に「よろこび」と「彩り」を届け、特別な瞬間をさらに輝かせます。
+                </p>
+            </div>
+            <img class="p-concept__flower--image" src="./images/flower.png" alt="フラワーイメージ">
+            <div class="p-concept__image--content">
+                <img class="p-concept__image--item" src="./images/concept01.png" alt="フラワーイメージ">
+                <img class="p-concept__image--item" src="./images/concept02.png" alt="フラワーイメージ">
+                <img class="p-concept__image--item" src="./images/concept03.png" alt="フラワーイメージ">
+                <img class="p-concept__image--item" src="./images/concept04.png" alt="フラワーイメージ">
             </div>
         </section>
 
-        <!-- gallery section -->
-        <section class="p-gallery">
-            <div class="p-gallery__wrapper">
-                <div class="p-section__title--inner p-gallery__inner">
-                    <h2 class="c-section--title p-gallery__title">
-                        おもひで写真集
-                    </h2>
-                </div>
-                <div class="p-gallery__contents p-contents--wrapper">
-                    <img class="p-gallery__contents--image" src="./images/img01.jpg" alt="親子がスマホを見ている画像">
-                    <img class="p-gallery__contents--image" src="./images/img02.jpg" alt="海辺で遊ぶ男女の画像">
-                    <img class="p-gallery__contents--image" src="./images/img03.jpg" alt="窓辺の猫の画像">
-                    <img class="p-gallery__contents--image" src="./images/img04.jpg" alt="家族がベッドでくつろいでいる画像">
-                    <img class="p-gallery__contents--image" src="./images/img06.jpg" alt="桜並木を歩く袴姿の画像">
-                    <img class="p-gallery__contents--image" src="./images/img05.jpg" alt="制服姿の女の子の画像">
-                    <img class="p-gallery__contents--image" src="./images/img07.jpg" alt="卒業証書を掲げる小学生の画像">
-                    <img class="p-gallery__contents--image" src="./images/img08.jpg" alt="野球部の画像">
-                    <img class="p-gallery__contents--image" src="./images/img09.jpg" alt="幼稚園児と先生の画像">
-                    <img class="p-gallery__contents--image" src="./images/img10.jpg" alt="おばあちゃんの横顔の画像">
-                    <img class="p-gallery__contents--image" src="./images/img11.jpg" alt="カフェで飲み物を飲んでいる女の子の画像">
-                    <img class="p-gallery__contents--image" src="./images/img12.jpg" alt="ライブ会場で盛り上がる人々の画像">
-                </div>
+        <!-- bouquet section -->
+        <section class="p-bouquet">
+            <div class="c-section__title--wrapper p-bouquet__title--wrapper">
+                <h2 class="c-section__title p-bouquet__title">
+                    BOUQUET
+                </h2>
             </div>
-        </section>
-
-        <!-- question section -->
-        <section class="p-question">
-            <div class="p-question__wrapper">
-                <div class="p-section__title--inner">
-                    <h2 class="c-section--title p-question__title">
-                        よくある質問
-                    </h2>
-                </div>
-            </div>
-            <div class="p-question__contents p-contents--wrapper">
-                <ul class="p-question__contents--list">
-                    <li class="p-question__contents--item">
-                        <p class="p-question__contents--question">
-                            撮影依頼はどこからできますか。
-                        </p>
-                        <p class="p-question__contents--answer">
-                            お問い合わせよりご依頼内容の送信をお願いいたします。
-                        </p>
+            <div class="c-card c-card__bouquet--wrapper">
+                <ul class="c-card__bouquet--list">
+                    <li class="c-card__bouquet--item">
+                        <div class="c-card__image c-card__bouquet--image">
+                            <img src="./images/bouquet01.jpg" alt="ブーケイメージ">
+                        </div>
+                        <div class="c-card__bouquet__content--wrapper">
+                            <div class="c-card__content c-card__bouquet--content">
+                                <h2 class="c-card__title c-card__bouquet--title">
+                                    季節の花　ブーケ
+                                </h2>
+                                <p class="c-card__text c-card__bouquet--text">
+                                    季節のお花を使い、お客様の門出や何気ないプレゼントに向いているブーケです。
+                                </p>
+                            </div>
+                            <div class="c-button c-card__bouquet--button">
+                                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+                            </div>
+                        </div>
                     </li>
-                    <li class="p-question__contents--item">
-                        <p class="p-question__contents--question">
-                            写真はどのように共有していただけますか。
-                        </p>
-                        <p class="p-question__contents--answer">
-                            撮影データにzipをかけてご指定のメールアドレスに送らせていただきます。<br/>
-                            ご希望があればご持参いただいたCD-Rへの転送も可能ですのでお問い合わせください。
-                        </p>
+                    <li class="c-card__bouquet--item">
+                        <div class="c-card__image c-card__bouquet--image">
+                            <img src="./images/bouquet02.jpg" alt="ブーケイメージ">
+                        </div>
+                        <div class="c-card__bouquet__content--wrapper">
+                            <div class="c-card__content c-card__bouquet--content">
+                                <h2 class="c-card__title c-card__bouquet--title">
+                                    誕生日　ブーケ
+                                </h2>
+                                <p class="c-card__text c-card__bouquet--text">
+                                    好きな色やお人柄のイメージを下さればそれに合ったブーケをおつくりいたします。
+                                </p>
+                            </div>
+                            <div class="c-button c-card__bouquet--button">
+                                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+                            </div>
+                        </div>
                     </li>
-                    <li class="p-question__contents--item">
-                        <p class="p-question__contents--question">
-                            写真は何枚いただけますか？
-                        </p>
-                        <p class="p-question__contents--answer">
-                            基本プランは大1枚、中4枚の計5枚になります。<br/>
-                            枚数を指定しての撮影をご希望される場合は撮影当日の3日前までにご相談ください。
-                        </p>
+                    <li class="c-card__bouquet--item">
+                        <div class="c-card__image c-card__bouquet--image">
+                            <img src="./images/bouquet03.jpg" alt="ブーケイメージ">
+                        </div>
+                        <div class="c-card__bouquet__content--wrapper">
+                            <div class="c-card__content c-card__bouquet--content">
+                                <h2 class="c-card__title c-card__bouquet--title">
+                                    結婚式　ブーケ
+                                </h2>
+                                <p class="c-card__text c-card__bouquet--text">
+                                    お客様の門出にふさわしい華やかなブーケです。お好みのお花や誕生花を入れることも可能です。
+                                </p>
+                            </div>
+                            <div class="c-button c-card__bouquet--button">
+                                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+                            </div>
+                        </div>
                     </li>
-                    <li class="p-question__contents--item">
-                        <p class="p-question__contents--question">
-                            人数に制限はありますか？
-                        </p>
-                        <p class="p-question__contents--answer">
-                            スタジオ撮影の場合は最大人数10名までになります。外での撮影の場合は人数記載の上ご相談ください。
-                        </p>
-                    </li>
-                    <li class="p-question__contents--item">
-                        <p class="p-question__contents--question">
-                            犬や猫などのペットとの撮影は可能ですか？
-                        </p>
-                        <p class="p-question__contents--answer">
-                            可能でございます。ぜひ大切な家族の一員であるペットちゃんたちも連れてきてくださいね。<br/>
-                            当日に別のお客様が同時に予約入る場合もあるため、アレルギーの関係でペットを連れてこられる場合は予約する際に必ずその旨をお伝えいただくようにだけお願いいたします。
-                        </p>
+                    <li class="c-card__bouquet--item">
+                        <div class="c-card__image c-card__bouquet--image">
+                            <img src="./images/bouquet04.jpg" alt="ブーケイメージ">
+                        </div>
+                        <div class="c-card__bouquet__content--wrapper">
+                            <div class="c-card__content c-card__bouquet--content">
+                                <h2 class="c-card__title c-card__bouquet--title">
+                                    お祝い　ブーケ
+                                </h2>
+                                <p class="c-card__text c-card__bouquet--text">
+                                    シックだけれども華やかさもあるドライフラワーならではのブーケです。日持ちもします。
+                                </p>
+                            </div>
+                            <div class="c-button c-card__bouquet--button">
+                                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+                            </div>
+                        </div>
                     </li>
                 </ul>
             </div>
-        </section>
-
-        <!-- contact section -->
-        <section class="p-contact">
-            <div class="p-contact__wrapper">
-                <div class="p-section__title--inner">
-                    <h2 class="c-section--title p-contact__title">
-                        お問い合わせ
-                    </h2>
+            <div class="p-bouquet__instagram--wrapper">
+                <div class="p-bouquet__instagram--link">
+                    <p class="p-bouquet__instagram--text">
+                        インスタグラムでも<br>
+                        商品の紹介をしています。
+                    </p>
+                    <div class="c-button p-bouquet__instagram--button">
+                        <a href="#" class="c-more-link__button"> VIEW INSTAGRAM </a>
+                    </div>
                 </div>
             </div>
-            <div class="p-contact--form__wrapper p-contents--wrapper">
-                <form class="form" action="#">
-                    <table class="form-table">
-                        <tr>
-                            <th>
-                                <label for="name">お名前</label>
-                            </th>
-                            <td>
-                                <input class="input" type="text" id="name" name="name" placeholder="山田花子">
-                            </td>
-                        </tr>
-                        <tr>
-                            <th>
-                                <label for="name">電話番号</label>
-                            </th>
-                            <td>
-                                <input class="input" type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="090-1234-5678">
-                            </td>
-                        </tr>
-                        <tr>
-                            <th>
-                                <label for="email">メールアドレス</label>
-                            </th>
-                            <td>
-                                <input class="input" type="email" id="email" name="email" placeholder="sample@gmail.com">
-                            </td>
-                        </tr>
-                        <tr>
-                            <th>
-                                <label for="detale">メッセージ</label>
-                            </th>
-                            <td>
-                                <textarea class="textarea" id="detale" cols="30" rows="10" placeholder="撮影人数、希望日時など、ご希望の内容がございましたらご記載ください。"></textarea>
-                            </td>
-                        </tr>
-                    </table>
-                </form>
+        </section>
+
+        <!-- direct shop section -->
+        <section class="p-direct-shop">
+            <div class="p-direct-shop__wrapper">
+                <div class="c-section__title--wrapper p-direct-shop__title--wrapper">
+                    <h2 class="c-section__title p-direct-shop__title">
+                        DIRECT SHOP
+                    </h2>
+                </div>
+                <div class="swiper p-direct-shop__swiper">
+                    <ul class="swiper-wrapper p-direct-shop__card--list">
+                        <li class="swiper-slide p-direct-shop__card--item">
+                            <div class="c-card p-direct-shop__card--wrapper">
+                                <div class="c-card__image p-direct-shop__card--image">
+                                    <img src="./images/direct-shop01.jpg" alt="ショップイメージ">
+                                </div>
+                            </div>
+                            <div class="c-card__content p-direct-shop__card--content">
+                                <h2 class="c-card__title p-direct-shop__card--title">
+                                    新宿店
+                                </h2>
+                                <p class="c-card__text p-direct-shop__card--text">
+                                    観葉植物も取り揃えております。
+                                </p>
+                            </div>
+                            <div class="c-button p-direct-shop__card--button">
+                                <a href="#" class="c-more-link__button p-direct-shop__card--button"> VIEW MORE </a>
+                            </div>
+                        </li>
+                        <li class="swiper-slide p-direct-shop__card--item">
+                            <div class="c-card p-direct-shop__card--wrapper">
+                                <div class="c-card__image p-direct-shop__card--image">
+                                    <img src="./images/direct-shop02.jpg" alt="ショップイメージ">
+                                </div>
+                            </div>
+                            <div class="c-card__content p-direct-shop__card--content">
+                                <h2 class="c-card__title p-direct-shop__card--title">
+                                    渋谷店
+                                </h2>
+                                <p class="c-card__text p-direct-shop__card--text">
+                                    季節のお花を多く取り揃えております。
+                                </p>
+                            </div>
+                            <div class="c-button p-direct-shop__card--button">
+                                <a href="#" class="c-more-link__button p-direct-shop__card--button"> VIEW MORE </a>
+                            </div>
+                        </li>
+                        <li class="swiper-slide p-direct-shop__card--item">
+                            <div class="c-card p-direct-shop__card--wrapper">
+                                <div class="c-card__image p-direct-shop__card--image">
+                                    <img src="./images/direct-shop01.jpg" alt="ショップイメージ">
+                                </div>
+                            </div>
+                            <div class="c-card__content p-direct-shop__card--content">
+                                <h2 class="c-card__title p-direct-shop__card--title">
+                                    銀座店
+                                </h2>
+                                <p class="c-card__text p-direct-shop__card--text">
+                                    胡蝶蘭大輪も受け付けております。
+                                </p>
+                            </div>
+                            <div class="c-button p-direct-shop__card--button">
+                                <a href="#" class="c-more-link__button p-direct-shop__card--button"> VIEW MORE </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <button class="submit--button" type="submit">送信する</button>
+        </section>
+
+        <!-- online shop section -->
+        <section class="p-online-shop">
+            <div class="c-section__title--wrapper p-online-shop__title--wrapper">
+                <h2 class="c-section__title p-online-shop__title">
+                    ONLINE SHOP
+                </h2>
+            </div>
+            <div class="c-button p-online-shop__button">
+                <a href="#" class="c-more-link__button"> VIEW MORE </a>
+            </div>
         </section>
 
         <small class="l-footer__copyright">
             &copy; iroha photo gallery
         </small>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="./js/script.js"></script>
     </body>
+
 </html>

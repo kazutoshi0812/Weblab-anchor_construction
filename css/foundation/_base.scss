@@ -15,6 +15,7 @@ html {
 body {
     font-family: $font-text;
     color: $white;
+    // background-color: $black;
 }
 
 // ホバー
@@ -23,7 +24,8 @@ button,
 label,
 input,
 select,
-textarea {
+textarea,
+.c-button {
     transition: .3s;
     &:hover {
         opacity: 0.7;

@@ -8,6 +8,39 @@
 .c-card {
     display: flex;
     flex-direction: column;
+    @media screen and (min-width: 767px) {
+        flex-direction: row;
+    }
+}
+
+.c-card__bouquet--wrapper {
+    @media screen and (min-width: 767px) {
+        max-width: 920px;
+        margin: 0 auto;
+    }
+}
+
+.c-card__bouquet--list {
+    @media screen and (min-width: 767px) {
+        max-width: 920px;
+    }
+}
+
+.c-card__bouquet--item {
+    margin-bottom: 40px;
+    @media screen and (min-width: 767px) {
+        display: flex;
+    }
+}
+
+.c-card__bouquet__content--wrapper {
+    display: flex;
+    flex-direction: column;
+    @media screen and (min-width: 767px) {
+        flex-direction: column;
+        max-width: 412px;
+        padding: 72px 0 58px 24px;
+    }
 }
 
 .c-card__image {
@@ -27,13 +60,17 @@
 }
 
 .c-card__bouquet--content {
-
+    @media screen and (min-width: 767px) {
+        padding: 0 0 24px 0;
+    }
 }
 
 .c-card__title {
     font-size: 20px;
     padding-bottom: 24px;
 }
+
+
 
 .c-card__bouquet--title span {
 
@@ -48,27 +85,18 @@
 }
 
 // shop card
-.c-card__shop--wrapper {
-    width: 70%;
-    text-align: center;
-}
 
-.c-card__shop--image {
+.p-direct-shop__card--image {
     aspect-ratio: 260 / 174;
 }
 
-.c-card__shop--title {
+.p-direct-shop__card--title {
     padding-bottom: 20px;
 }
 
-// .c-card__shop--image {
-//     width: 70%;
-// }
 
-.c-card__shop--content {
-    padding-bottom: 24px;
-}
-
-.c-card__shop--text {
+.p-direct-shop__card--text {
     font-size: 14px;
+    line-height: 14px;
+    // @include figma-letter-spacing(3);
 }

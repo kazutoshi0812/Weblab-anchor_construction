@@ -4,59 +4,15 @@
 
 @use "../global" as *;
 
-.l-header {
-    max-width: 1100px;
-    width: 100%;
-    margin: 0 auto 73px;
-    padding: 24px 0;
-    margin-bottom: 73px;
-    @media screen and (max-width: 767px) {
-        padding: 16px 16px 6px;
-        margin: 0;
-    }
-}
-
-.l-header__wrapper {
-    display: flex;
-    align-items: center;
-    max-width: 1100px;
-    width: 100%;
-    justify-content: space-between;
-    @media screen and (max-width: 767px) {
-        flex-direction: column;
-        flex-wrap: wrap;
-        align-items: start;
-        gap: 18px;
-    }
-}
-
-.l-header__inner {
-    
-}
-
 .l-header__logo {
-    @media screen and (max-width: 767px) {
-        width: 48%;
+    padding: 20px 0 29px;
+    width: 23%;
+    margin: 0 auto;
+    @media screen and (min-width: 768px) {
+        padding: 32px 0 52px;
+        width: 10%;
     }
 }
 
-.l-header__nav--list {
-    display: flex;
-    gap: 32px;
-    @media screen and (max-width: 767px) {
-        width: 100%;
-        min-width: 344px;
-        justify-content: space-between;
-    }
-}
-
-.l-header__nav--item {
-    font-size: 18px;
-    @media screen and (max-width: 767px) {
-        font-size: 14px;
-        gap: 39px;
-        display: flex;
-    }
-}
 
 

@@ -1,0 +1,68 @@
+// ============================================
+// Project - concept
+// ============================================
+
+@use "../../global" as *;
+
+.p-bouquet__title--wrapper {
+    margin: 0;
+    padding: 43px 0 40px;
+    color: $white;
+}
+
+
+// instagram link
+.p-bouquet__instagram--wrapper {
+    padding: 0 16px 65px;
+    max-width: 920px;
+    @media screen and (min-width: 767px) {
+        padding: 0 0 65px;
+        margin: 0 auto;
+    }
+}
+.p-bouquet__instagram--link {
+    padding: 59px 0 58px;
+    background-color: $white;
+    display: flex;flex-direction: column;
+    @media screen and (min-width: 767px) {
+        flex-direction: row;
+        padding: 93px 70px 103px 118px;
+        justify-content: space-between;
+    }
+}
+
+.p-bouquet__instagram--text {
+    color: $title-color;
+    padding-bottom: 32px;
+    text-align: center;
+    line-height: 19px;
+    @include figma-letter-spacing(11);
+    @media screen and (min-width: 767px) {
+        padding: 0;
+    }
+}
+
+// .p-bouquet__instagram--text br {
+//     display: block;
+//     margin-bottom: 8px;
+// }
+
+.p-bouquet__instagram--button {
+    background-color: $background-color;
+    @media screen and (min-width: 767px) {
+        margin: 0;
+    }
+}
+
+.c-button {
+
+}
+
+.c-instagram-link--button {
+
+}
+
+.c-more-link__button {
+
+}
+

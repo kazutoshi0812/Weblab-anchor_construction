@@ -4,77 +4,94 @@
 
 @use "../../global" as *;
 
-// main image
-// section {
-//     margin-bottom: 120px;
-// }
-
-.p-main-visual__image {
-    
-    @media screen and (max-width: 767px) {
-        
-    }
-}
-
-.p-main-visual__image {
-    max-width: 1440px;
+.p-main-visual {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    margin: 0 auto 18px;
-    @media screen and (max-width: 767px) {
-        margin-bottom: 35px;
-    }
-    
-}
-
-.p-main-visual__image--pc {
-    @media screen and (max-width: 767px) {
-        display: none;
-    }
-}
-
-.p-main-visual__image--sp {
-    display: none;
-    @media screen and (max-width: 767px) {
-        display: block;
-        width: 100%;
-    }
-}
-
-.p-main-visual__catchcopy {
-    text-align: start;
-    max-width: 1100px;
+    max-width: 375px;
     margin: 0 auto;
-    @media screen and (max-width: 767px) {
-        display: flex;
-        padding: 0 112px 0 109px;
+    position: relative;
+    @media screen and (min-width: 767px) {
+        max-width: 100%;
+        overflow: hidden;
+    }
+    @media screen and (min-width: 768px) {
+        max-width: 100%;
+        overflow: hidden; // 画面幅からはみ出る分を隠す
+    }
+}
+
+// グローバルな.p-main-visual__imageスタイル（Swiper外で使用する場合）
+.p-main-visual__image:not(.p-main-visual__image--swiper) {
+    display: flex;
+    overflow: hidden;
+}
+
+.p-main-visual__image--swiper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    @media screen and (min-width: 768px) {
+        // PC表示：画像サイズ360/500
+        overflow: hidden; // 画面幅からはみ出る分を隠す
+    }
+}
+
+// Swiper wrapper
+.p-main-visual__image--swiper .swiper-wrapper {
+    display: flex;
+    transition-property: transform;
+    transition-timing-function: ease-out;
+    will-change: transform;
+    box-sizing: border-box;
+    @media screen and (min-width: 768px) {
+        // Swiper wrapperを中央揃え
         justify-content: center;
     }
-    
 }
 
-.p-main-visual__catchcopy--inner {
-    @media screen and (max-width: 767px) {
-        // width: 40%;
-        display: flex;
-        flex-direction: row-reverse;
-        // justify-content: center;
+// 各スライド
+.p-main-visual__image--swiper .swiper-slide {
+    flex-shrink: 0;
+    width: 100%;
+    box-sizing: border-box;
+    @media screen and (min-width: 768px) {
+        width: 360px;
     }
-    
 }
 
-.p-main-visual__catchcopy--text {
-    font-size: 32px;
-    line-height: 51px;
-    letter-spacing: 39px;
-    @media screen and (max-width: 767px) {
-        writing-mode: vertical-rl;
-        font-size: 24px;
-        letter-spacing: 21px;
+// 各画像のスタイル
+.p-main-visual__image--swiper .p-main-visual__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    @media screen and (min-width: 768px) {
+        width: 360px;
+        height: 500px;
+        object-fit: cover;
     }
-    
 }
 
+// nav
+.p-main-visual__nav {
+    padding: 32px 0;
+}
 
+.p-main-visual__nav--list {
+    display: flex;
+    max-width: 66%;
+    margin: 0 auto;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-family: Montserrat;
+    font-size: 14px;
+    @media screen and (min-width: 767px) {
+        font-size: 20px;
+        gap: 142px;
+    }
+}
+
+.p-main-visual__nav--item {
+
+}
 

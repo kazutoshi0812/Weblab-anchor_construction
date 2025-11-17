@@ -12,6 +12,7 @@ $font-text: "Noto Serif JP";
 $black: #000;
 $white: #fff;
 $title-color: #222222;
+$background-color: #050507;
 
 
 // ブレークポイント
@@ -29,6 +30,7 @@ $breakpoints: (
   line-height: $height / $pixels;
 }
 
+// Figma (%) 対応版 f_around
 @mixin f_around($pixels, $height: false, $weight: false, $spacing: false) {
     font-size: $pixels * 1px;
 
@@ -40,7 +42,9 @@ $breakpoints: (
         line-height: $height / $pixels;
     }
 
+    // Figma → CSS letter-spacing（% → em）
     @if $spacing {
-        letter-spacing: ($spacing / 1000) * 1em;
+        // Figma 25% → 0.25em
+        letter-spacing: ($spacing / 100) * 1em;
     }
 }
