@@ -5,7 +5,7 @@
 @use "../../global" as *;
 
 .p-bouquet__title--wrapper {
-    margin: 0;
+    margin: 0 auto;
     padding: 43px 0 40px;
     color: $white;
 }
@@ -31,6 +31,11 @@
     }
 }
 
+.p-bouquet__instagram--text--content {
+    display: flex;
+    flex-direction: column;
+}
+
 .p-bouquet__instagram--text {
     color: $title-color;
     padding-bottom: 32px;
@@ -38,31 +43,20 @@
     line-height: 19px;
     @include figma-letter-spacing(11);
     @media screen and (min-width: 767px) {
-        padding: 0;
+        
     }
 }
 
-// .p-bouquet__instagram--text br {
-//     display: block;
-//     margin-bottom: 8px;
-// }
+.p-bouquet__instagram--text:first-child {
+    padding: 0 0 18px;
+}
 
 .p-bouquet__instagram--button {
     background-color: $background-color;
     @media screen and (min-width: 767px) {
         margin: 0;
+        height: 55px;
+        width: 320px;
     }
-}
-
-.c-button {
-
-}
-
-.c-instagram-link--button {
-
-}
-
-.c-more-link__button {
-
 }
 

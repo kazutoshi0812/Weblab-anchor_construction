@@ -51,10 +51,6 @@
     height: 100%;
 }
 
-.c-card__bouquet--image {
-
-}
-
 .c-card__content {
     padding: 22px 16px 50px;
 }
@@ -71,21 +67,7 @@
 }
 
 
-
-.c-card__bouquet--title span {
-
-}
-
-.c-card__text {
-
-}
-
-.c-card__bouquet--text {
-
-}
-
 // shop card
-
 .p-direct-shop__card--image {
     aspect-ratio: 260 / 174;
 }
@@ -98,5 +80,4 @@
 .p-direct-shop__card--text {
     font-size: 14px;
     line-height: 14px;
-    // @include figma-letter-spacing(3);
 }

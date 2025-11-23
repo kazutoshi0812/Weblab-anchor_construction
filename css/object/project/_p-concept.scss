@@ -27,15 +27,16 @@
 .p-concept__catchcopy--content {
     display: flex;
     flex-direction: column;
+    margin-bottom: 45px;
     @media screen and (min-width: 767px) {
         flex-direction: row;
         justify-content: center;
+        margin-bottom: 53px;
     }
 }
 
 .p-concept__catchcopy {
     font-size: clamp(24px, 4vw, 30px);
-    margin-bottom: 45px;
 }
 
 .p-concept__catchcopy:first-child {
@@ -45,10 +46,19 @@
 .p-concept__text {
     font-size: 14px;
     @media screen and (min-width: 767px) {
+        display: inline-block;
         max-width: 53%;
-        margin: 0 auto;
         font-size: 1rem;
         line-height: 51px;
+        margin-top: calc((16px - 51px) / 2);
+        margin-bottom: calc((16px - 51px) / 2);
+    }
+}
+
+.p-concept__text > br {
+    display: none;
+    @media screen and (min-width: 767px) {
+        display: block;
     }
 }
 
@@ -75,6 +85,7 @@
     @media screen and (min-width: 767px) {
         display: flex;
         width: 75%;
+        padding-top: 70px;
         justify-content: space-between;
     }
 }

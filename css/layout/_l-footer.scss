@@ -5,11 +5,14 @@
 @use "../global" as *;
 
 .l-footer__copyright {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 22px;
+    font-size: 12px;
+    text-align: center;
+    display: block;
+    padding: 24px 0;
+    line-height: 16px;
     @media screen and (max-width: 767px) {
-        font-size: 12px;
+        font-size: 14px;
+        @include figma-letter-spacing(11);
     }
 }
 
