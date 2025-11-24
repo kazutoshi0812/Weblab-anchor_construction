@@ -5,16 +5,16 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="format-detection" content="telephone=no" />
         <!-- meta情報 -->
-        <title>flower shop Blume</title>
-        <meta name="description" content="" />
-        <meta name="keywords" content="" />
+        <title>株式会社アンカー建設</title>
+        <meta name="description" content="株式会社アンカー建設は、安心・安全・高品質な施工をお届けする建設会社です。住宅、商業施設、公共施設まで幅広く対応。未来を築く建設をお任せください。" />
+        <meta name="keywords" content="建設会社, 建設, 施工, 高品質, 安全, 住宅建設, 商業施設, 公共施設, アンカー建設, 工事, 建設プロジェクト" />
         <!-- ogp -->
-        <meta property="og:title" content="" />
+        <meta property="og:title" content="株式会社アンカー建設" />
         <meta property="og:type" content="" />
         <meta property="og:url" content="" />
-        <meta property="og:image" content="" />
-        <meta property="og:site_name" content="" />
-        <meta property="og:description" content="" />
+        <meta property="og:image" content="ogp/ogp.png" />
+        <meta property="og:site_name" content="株式会社アンカー建設k" />
+        <meta property="og:description" content="株式会社アンカー建設は、安心・安全・高品質な施工をお届けする建設会社です。住宅、商業施設、公共施設まで幅広く対応。未来を築く建設をお任せください。" />
 
         <!-- 検索エンジンにインデックスしないよう指示 -->
         <meta name="robots" content="noindex, nofollow" />
@@ -36,10 +36,15 @@
         <link rel="stylesheet" href="./css/style.css" />
     </head>
     <body>
-        <h1>パーツページ</h1>
+        <h1 class="p-parts__title">パーツページ</h1>
         <!-- button -->
-        <div class="c-button">
-            <a href="#" class="c-more-link__button"> VIEW MORE </a>
+        <button class="c-button">
+            <a href="#" class="c-more-link__button"> 事業紹介へ <span class="triangle"></span></a>
+        </button>
+
+        <!-- about us button -->
+        <div class="p-about-us__button">
+            <a href="#" class="c-about-us__link__button">働きがいも経済成長も<span class="arrow"></span></a>
         </div>
 
         <!-- section title -->
@@ -50,27 +55,18 @@
         </div>
 
         <!-- card -->
-        <div class="c-card c-card__bouquet--wrapper">
-            <div class="c-card__image c-card__bouquet--image">
-                <img src="./images/bouquet01.jpg" alt="ブーケイメージ">
+        <div class="c-card p-service__card--wrapper">
+            <div class="c-card__image p-service__card--image--inner">
+                <img class="p-service__card--image" src="./images/service-page01.jpg" alt="">
             </div>
-            <div class="c-card__bouquet__content--wrapper">
-                <div class="c-card__content c-card__bouquet--content">
-                    <h2 class="c-card__title c-card__bouquet--title">
-                        季節の花　ブーケ
-                    </h2>
-                    <p class="c-card__text c-card__bouquet--text">
-                        季節のお花を使い、お客様の門出や何気ないプレゼントに向いているブーケです。
-                    </p>
-                </div>
-                <div class="c-button c-card__bouquet--button">
-                    <a href="#" class="c-more-link__button"> VIEW MORE </a>
-                </div>
+            <div class="p-service__card--content">
+                <p class="p-service__card--title">建築事業</p>
+                <p class="p-service__card--text">Architecture</p>
             </div>
         </div>
 
         <!-- shop card -->
-        <div class="c-card p-direct-shop__card--wrapper">
+        <!-- <div class="c-card p-direct-shop__card--wrapper">
             <div class="c-card__image p-direct-shop__card--image">
                 <img src="./images/direct-shop01.jpg" alt="ショップイメージ">
             </div>
@@ -85,6 +81,6 @@
             <div class="c-button p-direct-shop__card--button">
                 <a href="#" class="c-more-link__button p-direct-shop__card--button"> VIEW MORE </a>
             </div>
-        </div>
+        </div> -->
     </body>
 </html>

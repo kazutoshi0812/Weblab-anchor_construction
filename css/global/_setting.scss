@@ -6,13 +6,21 @@
 // フォント
 $font-title: "Montserrat", sans-serif, serif;
 $font-text: "Noto Serif JP";
+$font-subtext: "Padyakke Expanded One";
 
 
 // 色指定
 $black: #000;
 $white: #fff;
-$title-color: #222222;
-$background-color: #050507;
+$title-color: #64A2B3;
+$title-secondly-color: #68B0C4;
+$text-color: #262626;
+$background-color: #364E55;
+$background-secondly-color: #4D6A72;
+$border-color: #64A2B3;
+$background-news-color: #64A2B3;
+$background-info-color: #B2E063;
+$background-other-color: #A0A0A0;
 
 
 // ブレークポイント
@@ -26,8 +34,8 @@ $breakpoints: (
 
 // line-height
 @mixin l_height($pixels, $height) {
-  font-size: $pixels * 1px;
-  line-height: $height / $pixels;
+    font-size: $pixels * 1px;
+    line-height: $height / $pixels;
 }
 
 // Figma (%) 対応版 f_around

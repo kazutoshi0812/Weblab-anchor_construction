@@ -4,15 +4,253 @@
 
 @use "../global" as *;
 
+// SPファースト（基本スタイル）
 .l-header__logo {
     padding: 20px 0 29px;
     width: 23%;
     margin: 0 auto;
-    @media screen and (min-width: 768px) {
+}
+
+// ハンバーガーメニュー（SP用の基本スタイル）
+// メニューコンテナ
+.l-header__nav {
+    position: fixed;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    height: 50vh;
+    background-color: $white;
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.l-header__nav.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+// メニューコンテンツ（白い背景のボックス）
+.l-header__nav--list {
+    position: fixed;
+    width: 100%;
+    background-color: #fff;
+    border: 2px solid #64A2B3;
+    border-radius: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 143px 137px 143px;
+}
+
+.l-header__nav--list.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+// メニュー項目
+.l-header__nav--item {
+    width: 100%;
+    
+}
+
+.l-header__nav--item a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: $black;
+    font-family: $font-text;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.l-header__nav--item a:hover {
+    background-color: rgba($border-color, 0.1);
+}
+
+// ハンバーガーボタンの表示（SP用）
+.js-hamburger {
+    opacity: 1;
+    display: block;
+}
+
+// PC用スタイル（768px以上）
+@media screen and (min-width: 768px) {
+    .l-header__logo {
         padding: 32px 0 52px;
         width: 10%;
     }
 }
 
+// PC用スタイル（1024px以上）
+@media screen and (min-width: 1024px) {
+    .l-header__nav {
+        position: static;
+        width: auto;
+        height: auto;
+        background-color: transparent;
+        opacity: 1;
+        visibility: visible;
+        display: block;
+    }
 
+    .l-header__nav.open {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .l-header__nav--list {
+        position: static;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: auto;
+        max-width: none;
+        background-color: transparent;
+        border: none;
+        padding: 0;
+        margin: 0;
+        opacity: 1;
+        visibility: visible;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        list-style: none;
+        min-height: auto;
+    }
 
+    .l-header__nav--list.open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .l-header__nav--list::before {
+        display: none;
+    }
+    
+    .l-header__nav--item {
+        width: auto;
+        margin: 0;
+        border: none;
+    }
+    
+    .l-header__nav--item a {
+        padding: 0;
+        text-decoration: none;
+        color: $black;
+        font-family: $font-text;
+    }
+
+    .l-header__nav--item a:hover {
+        background-color: transparent;
+    }
+    
+    .js-hamburger {
+        opacity: 0;
+        display: none;
+    }
+}
+
+// ハンバーガーボタンのスタイル
+.js-hamburger {
+    cursor: pointer;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $border-color;
+    border: none;
+    padding: 0;
+}
+
+// ハンバーガーアイコン（3本線）
+.js-hamburger span {
+    background-color: $white;
+    border-radius: 2px;
+    display: block;
+    height: 3px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.4s ease;
+    width: 30px;
+}
+
+.js-hamburger span::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 0;
+    background-color: $white;
+    border-radius: 2px;
+    display: block;
+    height: 3px;
+    width: 30px;
+    transition: all 0.4s ease;
+}
+
+.js-hamburger span::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background-color: $white;
+    border-radius: 2px;
+    display: block;
+    height: 3px;
+    width: 30px;
+    transition: all 0.4s ease;
+}
+
+// 閉じるボタン（X）のスタイル（メニュー内の右上）
+// メニューが開いている時、右上に閉じるボタンを表示
+// .js-hamburger.is-active::after {
+//     content: "×";
+//     position: fixed;
+//     top: 20px;
+//     right: 20px;
+//     width: 40px;
+//     height: 40px;
+//     background-color: $border-color;
+//     color: $white;
+//     font-size: 24px;
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//     z-index: 10001;
+//     border-radius: 0;
+//     cursor: pointer;
+//     font-weight: bold;
+// }
+
+// ×に変化（ハンバーガーアイコンがXになる）
+.js-hamburger.is-active span {
+    background-color: transparent;
+}
+
+.js-hamburger.is-active span::before {
+    top: 0;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    left: 50%;
+}
+
+.js-hamburger.is-active span::after {
+    top: 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+    left: 50%;
+}

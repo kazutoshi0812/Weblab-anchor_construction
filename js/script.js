@@ -28,3 +28,12 @@ $(function() {
         },
     });
 });
+
+// ハンバーガーメニュー
+$(function(){
+    $('.js-hamburger').click(function(){
+        $(".js-hamburger").toggleClass("is-active");
+        $(".l-header__nav").toggleClass("open");
+        $(".l-header__nav--list").toggleClass("open");
+    });
+});

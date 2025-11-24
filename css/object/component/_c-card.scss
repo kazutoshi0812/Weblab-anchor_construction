@@ -5,79 +5,54 @@
 @use "../../global" as *;
 
 // bouquet card
-.c-card {
-    display: flex;
-    flex-direction: column;
+.c-card.p-service__card--wrapper {
+    width: 91.5%;
     @media screen and (min-width: 767px) {
-        flex-direction: row;
+        
     }
 }
 
-.c-card__bouquet--wrapper {
-    @media screen and (min-width: 767px) {
-        max-width: 920px;
-        margin: 0 auto;
-    }
-}
-
-.c-card__bouquet--list {
-    @media screen and (min-width: 767px) {
-        max-width: 920px;
-    }
-}
-
-.c-card__bouquet--item {
-    margin-bottom: 40px;
-    @media screen and (min-width: 767px) {
-        display: flex;
-    }
-}
-
-.c-card__bouquet__content--wrapper {
-    display: flex;
-    flex-direction: column;
-    @media screen and (min-width: 767px) {
-        flex-direction: column;
-        max-width: 412px;
-        padding: 72px 0 58px 24px;
-    }
-}
-
-.c-card__image {
-    aspect-ratio: 375 / 228;
-}
-
-.c-card__image img {
+.c-card__image.p-service__card--image--inner {
+    aspect-ratio: 343 / 161;
     height: 100%;
 }
 
-.c-card__content {
-    padding: 22px 16px 50px;
+.p-service__card--image {
+    width: 100%;
 }
 
-.c-card__bouquet--content {
+
+.p-service__card--content {
+    display: flex;
+    justify-content: center;
+    padding: 8px 0;
     @media screen and (min-width: 767px) {
-        padding: 0 0 24px 0;
+        padding: 21px 20px 22px;
+        justify-content: space-between;
     }
 }
 
-.c-card__title {
-    font-size: 20px;
-    padding-bottom: 24px;
+.p-service__card--title {
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: $text-color;
 }
 
-
-// shop card
-.p-direct-shop__card--image {
-    aspect-ratio: 260 / 174;
+.p-service__card--text {
+    display: none;
+    @media screen and (min-width: 767px) {
+        display: block;
+        font-size: 16px;
+        font-family: "Noto Serif JP";
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.1em;
+        text-align: right;
+        color: $title-color;
+    }
 }
 
-.p-direct-shop__card--title {
-    padding-bottom: 20px;
-}
-
-
-.p-direct-shop__card--text {
-    font-size: 14px;
-    line-height: 14px;
-}

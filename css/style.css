@@ -1,4 +1,3 @@
-@charset "UTF-8";
 /***
     The new CSS reset - version 1.11.3 (last updated 25.08.2024)
     GitHub page: https://github.com/elad2412/the-new-css-reset
@@ -119,7 +118,6 @@ html {
 
 body {
   font-family: "Noto Serif JP";
-  color: #fff;
 }
 
 a,
@@ -142,8 +140,11 @@ textarea:hover,
   cursor: pointer;
 }
 
-body {
-  background-color: #000;
+.p-parts__title {
+  font-size: 30px;
+  margin: 30px 0 50px;
+  text-align: center;
+  font-weight: bold;
 }
 
 .l-header__logo {
@@ -151,11 +152,206 @@ body {
   width: 23%;
   margin: 0 auto;
 }
+
+.l-header__nav {
+  position: fixed;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 50vh;
+  background-color: #fff;
+  z-index: 9998;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.l-header__nav.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.l-header__nav--list {
+  position: fixed;
+  width: 100%;
+  background-color: #fff;
+  border: 2px solid #64A2B3;
+  border-radius: 0;
+  margin: 0;
+  list-style: none;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 143px 137px 143px;
+}
+
+.l-header__nav--list.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.l-header__nav--item {
+  width: 100%;
+}
+
+.l-header__nav--item a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  font-family: "Noto Serif JP";
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.l-header__nav--item a:hover {
+  background-color: rgba(100, 162, 179, 0.1);
+}
+
+.js-hamburger {
+  opacity: 1;
+  display: block;
+}
+
 @media screen and (min-width: 768px) {
   .l-header__logo {
     padding: 32px 0 52px;
     width: 10%;
   }
+}
+@media screen and (min-width: 1024px) {
+  .l-header__nav {
+    position: static;
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    opacity: 1;
+    visibility: visible;
+    display: block;
+  }
+  .l-header__nav.open {
+    opacity: 1;
+    visibility: visible;
+  }
+  .l-header__nav--list {
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: auto;
+    max-width: none;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    opacity: 1;
+    visibility: visible;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
+    min-height: auto;
+  }
+  .l-header__nav--list.open {
+    opacity: 1;
+    visibility: visible;
+  }
+  .l-header__nav--list::before {
+    display: none;
+  }
+  .l-header__nav--item {
+    width: auto;
+    margin: 0;
+    border: none;
+  }
+  .l-header__nav--item a {
+    padding: 0;
+    text-decoration: none;
+    color: #000;
+    font-family: "Noto Serif JP";
+  }
+  .l-header__nav--item a:hover {
+    background-color: transparent;
+  }
+  .js-hamburger {
+    opacity: 0;
+    display: none;
+  }
+}
+.js-hamburger {
+  cursor: pointer;
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #64A2B3;
+  border: none;
+  padding: 0;
+}
+
+.js-hamburger span {
+  background-color: #fff;
+  border-radius: 2px;
+  display: block;
+  height: 3px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+  width: 30px;
+}
+
+.js-hamburger span::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  background-color: #fff;
+  border-radius: 2px;
+  display: block;
+  height: 3px;
+  width: 30px;
+  transition: all 0.4s ease;
+}
+
+.js-hamburger span::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  background-color: #fff;
+  border-radius: 2px;
+  display: block;
+  height: 3px;
+  width: 30px;
+  transition: all 0.4s ease;
+}
+
+.js-hamburger.is-active span {
+  background-color: transparent;
+}
+
+.js-hamburger.is-active span::before {
+  top: 0;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  left: 50%;
+}
+
+.js-hamburger.is-active span::after {
+  top: 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+  left: 50%;
 }
 
 .l-footer__copyright {
@@ -179,13 +375,11 @@ body {
 }
 
 .c-button {
-  width: 260px;
-  height: 45px;
-  border: 2px solid #fff;
+  width: 240px;
+  height: 54px;
+  border: 1px solid #64A2B3;
   display: flex;
   align-items: center;
-  justify-content: center;
-  border-radius: 50px;
   margin: 0 auto;
   position: relative;
   transition: all 0.5s ease-in-out;
@@ -201,21 +395,77 @@ body {
 
 .c-more-link__button {
   text-decoration: none;
-  font-family: Montserrat;
-  color: #fff;
-  position: absolute;
-  top: 0;
-  left: 0;
+  font-family: "Noto Serif JP";
+  color: #64A2B3;
   width: 100%;
-  height: 100%;
   display: flex;
   align-items: center;
-  justify-content: center;
+  letter-spacing: 0.11em;
+  padding: 21px 16px;
+  display: flex;
+  justify-content: space-between;
   letter-spacing: 0.11em;
 }
+.triangle {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 12px solid #64a2b3;
+  border-right: 0;
+}
+
+.p-about-us__button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 343px;
+  margin: 0 auto;
+  padding: 9px 0;
+  border: 1px solid #64A2B3;
+  background-color: #fff;
+  color: #64A2B3;
+  font-size: 1em;
+}
+@media screen and (min-width: 767px) {
+  .p-about-us__button {
+    width: 523px;
+    padding: 15px 0;
+  }
+}
+
+.p-about-us__button::after {
+  transform: rotate(45deg);
+  width: 8px;
+  height: 8px;
+  margin-left: 11px;
+  border-top: 1px solid #64A2B3;
+  border-right: 1px solid #64A2B3;
+  content: "";
+}
+@media screen and (min-width: 767px) {
+  .p-about-us__button::after {
+    margin-left: 17px;
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.c-about-us__link__button {
+  width: 82.5%;
+  text-align: center;
+  font-size: 16px;
+  font-family: "Noto Sans";
+  font-weight: 700;
+  line-height: normal;
+  text-align: center;
+  color: #64A2B3;
+}
+
 .c-section__title--wrapper {
   font-family: "Montserrat", sans-serif, serif;
-  color: #222222;
+  color: #64A2B3;
   display: flex;
   justify-content: center;
   margin: 0 auto 59px;
@@ -244,7 +494,7 @@ body {
   display: block;
   width: 100%;
   height: 1px;
-  background-color: #222222;
+  background-color: #64A2B3;
   margin-top: 0.5em;
 }
 
@@ -262,84 +512,54 @@ body {
   display: none;
 }
 
-.c-card {
-  display: flex;
-  flex-direction: column;
+.c-card.p-service__card--wrapper {
+  width: 91.5%;
 }
-@media screen and (min-width: 767px) {
-  .c-card {
-    flex-direction: row;
-  }
-}
-
-@media screen and (min-width: 767px) {
-  .c-card__bouquet--wrapper {
-    max-width: 920px;
-    margin: 0 auto;
-  }
-}
-
-@media screen and (min-width: 767px) {
-  .c-card__bouquet--list {
-    max-width: 920px;
-  }
-}
-
-.c-card__bouquet--item {
-  margin-bottom: 40px;
-}
-@media screen and (min-width: 767px) {
-  .c-card__bouquet--item {
-    display: flex;
-  }
-}
-
-.c-card__bouquet__content--wrapper {
-  display: flex;
-  flex-direction: column;
-}
-@media screen and (min-width: 767px) {
-  .c-card__bouquet__content--wrapper {
-    flex-direction: column;
-    max-width: 412px;
-    padding: 72px 0 58px 24px;
-  }
-}
-
-.c-card__image {
-  aspect-ratio: 375/228;
-}
-
-.c-card__image img {
+.c-card__image.p-service__card--image--inner {
+  aspect-ratio: 343/161;
   height: 100%;
 }
 
-.c-card__content {
-  padding: 22px 16px 50px;
+.p-service__card--image {
+  width: 100%;
 }
 
+.p-service__card--content {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
 @media screen and (min-width: 767px) {
-  .c-card__bouquet--content {
-    padding: 0 0 24px 0;
+  .p-service__card--content {
+    padding: 21px 20px 22px;
+    justify-content: space-between;
   }
 }
 
-.c-card__title {
-  font-size: 20px;
-  padding-bottom: 24px;
+.p-service__card--title {
+  font-size: 16px;
+  font-family: "Noto Serif JP";
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.1em;
+  text-align: center;
+  color: #262626;
 }
 
-.p-direct-shop__card--image {
-  aspect-ratio: 260/174;
+.p-service__card--text {
+  display: none;
 }
-
-.p-direct-shop__card--title {
-  padding-bottom: 20px;
-}
-
-.p-direct-shop__card--text {
-  font-size: 14px;
-  line-height: 14px;
+@media screen and (min-width: 767px) {
+  .p-service__card--text {
+    display: block;
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.1em;
+    text-align: right;
+    color: #64A2B3;
+  }
 }
 
 .p-main-visual {
@@ -442,154 +662,6 @@ body {
   }
 }
 
-@media screen and (max-width: 767px) {
-  .p-section__title--inner {
-    padding-left: 16px;
-  }
-}
-
-.p-gallery__contents {
-  display: grid;
-  /* 4列レイアウト */
-  grid-template-columns: repeat(4, 1fr);
-  /* gap: 縦 横 */
-  gap: 56px 28px;
-  max-width: 1100px;
-  margin: 48px auto 120px;
-}
-@media screen and (max-width: 767px) {
-  .p-gallery__contents {
-    grid-template-columns: repeat(2, 1fr);
-    display: grid;
-    margin: 0 auto;
-    gap: 9px;
-  }
-}
-
-@media screen and (max-width: 767px) {
-  .p-contents--wrapper {
-    padding: 0 14px 0 16px;
-  }
-}
-
-.p-gallery__contents--image {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  aspect-ratio: 254/170;
-}
-
-.p-gallery__contents--image:nth-child(even) {
-  margin-top: 28px;
-}
-
-.p-question__contents {
-  max-width: 1100px;
-  margin: 0 auto 120px;
-  padding: 81px 108px 0;
-}
-@media screen and (max-width: 767px) {
-  .p-question__contents {
-    padding: 0 13px 0 17px;
-    margin: 0;
-  }
-}
-
-.p-question__contents--item {
-  font-size: 18px;
-  line-height: 29px;
-  margin-bottom: 32px;
-  color: #000;
-}
-@media screen and (max-width: 767px) {
-  .p-question__contents--item {
-    font-size: 14px;
-  }
-}
-
-.p-question__contents--item:last-child {
-  margin: 0;
-}
-
-.p-question__contents--question,
-.p-question__contents--answer {
-  padding-left: 32px;
-  position: relative;
-}
-
-.p-question__contents--question::before {
-  position: absolute;
-  left: 0;
-  content: "Q.";
-}
-
-.p-question__contents--answer::before {
-  position: absolute;
-  left: 0;
-  content: "A.";
-}
-
-@media screen and (max-width: 767px) {
-  .p-contact {
-    margin-bottom: 71px;
-  }
-}
-
-.form-table {
-  margin: 0 auto;
-  max-width: 993px;
-  width: 100%;
-}
-
-@media screen and (max-width: 767px) {
-  .form-table tr {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-  }
-}
-
-.form-table th {
-  align-content: flex-start;
-  padding-top: 10px;
-}
-@media screen and (max-width: 767px) {
-  .form-table th {
-    padding: 0;
-  }
-}
-
-@media screen and (max-width: 767px) {
-  label {
-    font-size: 14px;
-  }
-}
-
-.form-table td {
-  padding: 10px;
-}
-@media screen and (max-width: 767px) {
-  .form-table td {
-    padding: 10px 0 25px;
-  }
-}
-
-.input,
-.textarea {
-  border-radius: 5px;
-  width: 100%;
-  min-width: 500px;
-  padding: 10px;
-}
-
-@media screen and (max-width: 768px) {
-  .select, .input, .textarea {
-    min-width: auto;
-    width: 100%;
-    font-size: 14px;
-  }
-}
 .p-concept {
   position: relative;
   background-image: url(../images/concept-bg.jpg);
@@ -715,7 +787,7 @@ body {
 }
 
 .p-bouquet__instagram--text {
-  color: #222222;
+  color: #64A2B3;
   padding-bottom: 32px;
   text-align: center;
   line-height: 19px;
@@ -726,7 +798,7 @@ body {
 }
 
 .p-bouquet__instagram--button {
-  background-color: #050507;
+  background-color: #364E55;
 }
 @media screen and (min-width: 767px) {
   .p-bouquet__instagram--button {
@@ -801,7 +873,7 @@ body {
 }
 
 .p-direct-shop__card--content {
-  color: #222222;
+  color: #64A2B3;
   text-align: center;
   padding-bottom: 24px;
 }
@@ -811,7 +883,7 @@ body {
 }
 
 .c-button.p-direct-shop__card--button {
-  background-color: #222222;
+  background-color: #64A2B3;
   width: 100%;
 }
 
