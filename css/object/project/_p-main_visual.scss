@@ -6,16 +6,22 @@
 
 .p-main-visual {
     width: 100%;
+    height: 812px;
     max-width: 375px;
-    margin: 0 auto;
+    // margin: 0 auto;
     position: relative;
     @media screen and (min-width: 767px) {
         max-width: 100%;
         overflow: hidden;
+        height: 960px;
     }
-    @media screen and (min-width: 768px) {
-        max-width: 100%;
-        overflow: hidden; // 画面幅からはみ出る分を隠す
+}
+
+.p-main-visual__image--item {
+    height: 812px;
+    background-color: rgba(0, 0, 0, 0.4000000059604645);
+    @media screen and (min-width: 767px) {
+        height: 960px;
     }
 }
 
@@ -27,12 +33,24 @@
 
 .p-main-visual__image--swiper {
     position: relative;
-    width: 100%;
+    width: 100vw;
     overflow: hidden;
-    @media screen and (min-width: 768px) {
+    @media screen and (min-width: 767px) {
         // PC表示：画像サイズ360/500
         overflow: hidden; // 画面幅からはみ出る分を隠す
     }
+}
+
+.p-main-visual__image--swiper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4000000059604645);
+    z-index: 1;
+    pointer-events: none;
 }
 
 // Swiper wrapper
@@ -51,23 +69,47 @@
 // 各スライド
 .p-main-visual__image--swiper .swiper-slide {
     flex-shrink: 0;
-    width: 100%;
+    width: 100vw;
     box-sizing: border-box;
     @media screen and (min-width: 768px) {
-        width: 360px;
+        width: 100vw;
     }
 }
 
 // 各画像のスタイル
 .p-main-visual__image--swiper .p-main-visual__image {
-    width: 100%;
-    height: auto;
+    width: 100vw;
+    height: 100%;
     display: block;
     object-fit: cover;
+    object-position: -310px;
     @media screen and (min-width: 768px) {
-        width: 360px;
-        height: 500px;
-        object-fit: cover;
+        // width: 100vw;
+        // height: 100%;
+        // display: block;
+        // object-fit: cover;
+        object-position: 0;
+    }
+}
+
+.p-main-visual__catchcopy {
+    position: absolute;
+    top: 46%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    writing-mode: vertical-rl;
+    font-size: 42px;
+    font-family: "Noto Serif JP";
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: 20px;
+    color: #fff;
+    z-index: 999;
+    @media screen and (min-width: 767px) {
+        font-size: 64px;
+        line-height: normal;
+        text-align: center;
+        color: #ffffff;
     }
 }
 
@@ -95,7 +137,30 @@
     }
 }
 
-.p-main-visual__nav--item {
-
+.p-main-visual__company-name {
+    font-size: clamp(84px, 42.11vw, 323px);
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    color: rgba(0, 0, 0, 12%);
+    position: absolute;
+    top: 42%;
+    @media screen and (min-width: 767px) {
+        top: 25%;
+        width: 100%;
+    }
 }
 
+.p-main-visual__catchcopy-text {
+    font-size: 24px;
+    font-family: "Padyakke Expanded One", serif;
+    font-weight: 400;
+    line-height: normal;
+    text-align: right;
+    color: #ffffff;
+    position: absolute;
+    top: 75%;
+    left: 14px;
+    z-index: 999;
+}

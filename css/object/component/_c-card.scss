@@ -5,14 +5,13 @@
 @use "../../global" as *;
 
 // bouquet card
-.c-card.p-service__card--wrapper {
+.c-card.p-service__card--list {
     width: 91.5%;
     @media screen and (min-width: 767px) {
-        
     }
 }
 
-.c-card__image.p-service__card--image--inner {
+.c-card__image.p-service__card--item {
     aspect-ratio: 343 / 161;
     height: 100%;
 }
@@ -20,7 +19,6 @@
 .p-service__card--image {
     width: 100%;
 }
-
 
 .p-service__card--content {
     display: flex;
@@ -55,4 +53,3 @@
         color: $title-color;
     }
 }
-

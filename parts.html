@@ -29,9 +29,9 @@
         <link rel="shortcut icon" href="./icons/favicon.ico" type="image/x-icon" />
         <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180x180.png" />
         <!-- font -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet" />
         <!-- css -->
         <link rel="stylesheet" href="./css/style.css" />
     </head>
@@ -49,38 +49,31 @@
 
         <!-- section title -->
         <div class="c-section__title--wrapper">
-            <h2 class="c-section__title">
-                CONCEPT
-            </h2>
+            <h2 class="c-section__title" data-en="SERVICE">サービス内容</h2>
         </div>
 
         <!-- card -->
-        <div class="c-card p-service__card--wrapper">
-            <div class="c-card__image p-service__card--image--inner">
-                <img class="p-service__card--image" src="./images/service-page01.jpg" alt="">
-            </div>
-            <div class="p-service__card--content">
-                <p class="p-service__card--title">建築事業</p>
-                <p class="p-service__card--text">Architecture</p>
-            </div>
-        </div>
+        <ul class="p-service__card--list">
+            <li class="c-card p-service__card--item">
+                <img class="p-service__card--image" src="./images/service-page01.jpg" alt="" />
+                <div class="p-service__card--content">
+                    <p class="p-service__card--title">建築事業</p>
+                    <p class="p-service__card--text">Architecture</p>
+                </div>
+            </li>
+        </ul>
 
-        <!-- shop card -->
-        <!-- <div class="c-card p-direct-shop__card--wrapper">
-            <div class="c-card__image p-direct-shop__card--image">
-                <img src="./images/direct-shop01.jpg" alt="ショップイメージ">
-            </div>
-            <div class="c-card__content p-direct-shop__card--content">
-                <h2 class="c-card__title p-direct-shop__card--title">
-                    新宿店
-                </h2>
-                <p class="c-card__text p-direct-shop__card--text">
-                    観葉植物も取り揃えております。
-                </p>
-            </div>
-            <div class="c-button p-direct-shop__card--button">
-                <a href="#" class="c-more-link__button p-direct-shop__card--button"> VIEW MORE </a>
-            </div>
-        </div> -->
+        <!-- blog card -->
+        <ul class="c-news--list">
+            <li class="c-news--item">
+                <a class="c-news--link" href="#">
+                    <div class="c-news--content">
+                        <time datetime="2023.10.30">2023.10.30</time>
+                        <p class="c-news--title">お知らせ</p>
+                    </div>
+                    <p class="c-news--text">K様の別邸を建設させていただきました。</p>
+                </a>
+            </li>
+        </ul>
     </body>
 </html>

@@ -6,40 +6,41 @@
 
 .c-button {
     width: 240px;
-    height: 54px;
+    height: 32px;
     border: 1px solid $border-color;
     display: flex;
     align-items: center;
+    padding: 10px 16px;
     margin: 0 auto;
     position: relative;
-    transition: all .5s ease-in-out;
+    transition: all 0.5s ease-in-out;
     @media screen and (min-width: 767px) {
-        
+        height: 54px;
+        margin: 0 0 0 auto;
     }
 }
 
-.c-card__bouquet--button:hover {
-    border-color: $black;
-    background-color: $white;
-}
-.c-card__bouquet--button a:hover {
-    color: $black;
-}
+// .c-card__bouquet--button:hover {
+//     border-color: $black;
+//     background-color: $white;
+// }
+// .c-card__bouquet--button a:hover {
+//     color: $black;
+// }
 
 .c-more-link__button {
     text-decoration: none;
-    font-family: 'Noto Serif JP';
-    color: #64A2B3;
+    font-family: "Noto Serif JP";
+    color: #64a2b3;
     width: 100%;
     display: flex;
     align-items: center;
     letter-spacing: 0.11em;
-    padding: 21px 16px;
+    // padding: 21px 16px;
     display: flex;
     justify-content: space-between;
     @include figma-letter-spacing(11);
     @media screen and (min-width: 767px) {
-        
     }
 }
 
@@ -53,14 +54,13 @@
     border-right: 0;
 }
 
-
 // about us button
 .p-about-us__button {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 343px;
-    margin:0 auto;
+    margin: 0 auto;
     padding: 9px 0;
     border: 1px solid $title-color;
     background-color: #fff;
@@ -97,6 +97,3 @@
     text-align: center;
     color: $title-color;
 }
-
-
-

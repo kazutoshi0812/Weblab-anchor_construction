@@ -10,7 +10,6 @@ html {
     font-size: 100%;
 }
 
-
 // フォント、カラー設定
 body {
     font-family: $font-text;
@@ -26,7 +25,7 @@ input,
 select,
 textarea,
 .c-button {
-    transition: .3s;
+    transition: 0.3s;
     &:hover {
         opacity: 0.7;
         cursor: pointer;
@@ -40,4 +39,6 @@ textarea,
     font-weight: bold;
 }
 
-
+.p-section {
+    padding: 0 1rem;
+}

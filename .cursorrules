@@ -1,0 +1,26 @@
+# SCSS コーディング規約
+
+## SCSS記法について
+- SCSSファイルを編集する際は、`&`（アンパサンド）とネスト（入れ子構造）を使用しないでください
+- すべてのセレクタはフラットに記述してください
+- 例：
+  ```scss
+  // ❌ 避けるべき記法
+  .parent {
+    color: red;
+    &:hover {
+      color: blue;
+    }
+  }
+  
+  // ✅ 推奨記法
+  .parent {
+    color: red;
+  }
+  .parent:hover {
+    color: blue;
+  }
+  ```
+
+
+

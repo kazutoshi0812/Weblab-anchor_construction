@@ -1,0 +1,60 @@
+// ============================================
+// Layout - news
+// ============================================
+
+@use "../../global" as *;
+
+.c-news--list {
+}
+
+.c-news--item {
+    margin-bottom: 24px;
+}
+.c-news--item:last-child {
+    margin-bottom: 40px;
+}
+
+.c-news--link {
+    @include figma-letter-spacing(10);
+    line-height: 2rem;
+    display: flex;
+    flex-direction: column;
+    @media screen and (min-width: 767px) {
+        flex-direction: row;
+    }
+}
+
+.c-news--content {
+    display: flex;
+    align-items: center;
+    line-height: 100%;
+    @media screen and (min-width: 767px) {
+    }
+}
+
+.c-news--content time {
+    @include figma-letter-spacing(26);
+}
+
+.c-news--title {
+    background-color: $background-news-color;
+    color: $white;
+    // padding: 0 21px;
+    margin-left: 23px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    width: 106px;
+    justify-content: center;
+    @media screen and (min-width: 767px) {
+        margin: 0 23px;
+    }
+}
+
+.c-news--title.p-news__recruit-info--title {
+    background-color: $background-info-color;
+}
+
+.c-news--title.p-news__other--title {
+    background-color: $background-other-color;
+}
