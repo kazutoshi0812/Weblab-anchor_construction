@@ -6,16 +6,27 @@
 
 .p-news {
     margin: 143px auto 64px;
+    @media screen and (min-width: 767px) {
+        margin-bottom: 80px;
+    }
 }
 
 .p-news__wrapper {
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 0 auto 40px;
 }
 
 .c-section__title--wrapper {
     margin-bottom: 32px;
+    @media screen and (min-width: 767px) {
+        margin: 0 0 40px;
+    }
 }
 
-.c-section__title {
+.p-news__title::after {
+    @media screen and (min-width: 767px) {
+        top: -20px;
+        right: 0;
+        font-size: 128px;
+    }
 }

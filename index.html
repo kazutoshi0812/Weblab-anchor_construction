@@ -36,6 +36,9 @@
         <link rel="stylesheet" href="./css/style.css" />
     </head>
     <body>
+        <!-- diagonal background -->
+        <div class="diagonal-bg"></div>
+
         <!-- header section -->
         <header class="l-header">
             <div class="l-header__container">
@@ -101,8 +104,8 @@
         <!-- news section -->
         <section class="p-section p-news">
             <div class="p-news__wrapper">
-                <div class="c-section__title--wrapper">
-                    <h2 class="c-section__title" data-en="NEWS">最新情報</h2>
+                <div class="c-section__title--wrapper p-news__title--wrapper">
+                    <h2 class="c-section__title p-news__title" data-en="NEWS">最新情報</h2>
                 </div>
                 <div class="p-news__content">
                     <ul class="c-news--list">
@@ -162,8 +165,8 @@
         <!-- service section -->
         <section class="p-section p-service">
             <div class="p-service__wrapper">
-                <div class="c-section__title--wrapper">
-                    <h2 class="c-section__title" data-en="SERVICE">サービス内容</h2>
+                <div class="c-section__title--wrapper p-service__title--wrapper">
+                    <h2 class="c-section__title p-service__title" data-en="SERVICE">サービス内容</h2>
                 </div>
                 <div class="p-service__card--wrapper">
                     <ul class="p-service__card--first-grid--list">
@@ -216,6 +219,44 @@
                             </a>
                         </li>
                     </ul>
+                </div>
+                <button class="c-button p-service__button">
+                    <a href="#" class="c-more-link__button p-service__more-link__button"> 事業紹介へ <span class="triangle"></span></a>
+                </button>
+            </div>
+        </section>
+
+        <!-- feature section -->
+        <section class="p-section p-feature">
+            <div class="p-feature__wrapper">
+                <div class="c-section__title--wrapper p-feature__title--wrapper">
+                    <h2 class="c-section__title p-feature__title" data-en="FEATURE">想い・願い</h2>
+                </div>
+                <div class="p-feature__content">
+                    <div class="p-feature__content--img">
+                        <img src="./images/feature01.jpg" alt="" />
+                        <img src="./images/feature02.jpg" alt="" />
+                    </div>
+                    <div class="p-feature__content--inner">
+                        <div class="p-feature__content--title--wrapper">
+                            <p class="p-feature__content--title">人と街をつなぎ、形にする。</p>
+                            <p class="p-feature__content--title">最後まで、ずっと、つなぎとめる。</p>
+                        </div>
+                        <div class="p-feature__content--text--wrapper">
+                            <p class="p-feature__content--text">
+                                わたしたちの考える建設は、ただの建物の建設ではありません。<br />
+                                ビジネスの流れ、人々の生活、そして社会のつながりを、あらゆる形でサポートする重要な役割を果たしています。
+                            </p>
+                            <p class="p-feature__content--text">
+                                建設業者としての役割を超えて、<br />
+                                お客さまの想いと形をたいせつし、形にすること。
+                            </p>
+                            <p class="p-feature__content--text">
+                                それは製品、ギフト、思い出…すべての『もの』に対する私たちの誠実な約束です。<br />
+                                わたしたちはその約束を守るために努力しており、みなさまのビジネスや生活を支え続けることを使命としております。
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>

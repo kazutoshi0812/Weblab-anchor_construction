@@ -6,13 +6,19 @@
 
 .l-header {
     position: fixed;
-    top: 800px;
-    // left: 5%;
-    // right: 5%;
-    width: 85%;
+    top: 753px;
+    width: 100%;
+    left: 0;
+    right: 0;
     background-color: $white;
     z-index: 1000;
-    // transition: all 0.3s ease;
+    padding: 4px 0 4px 16px;
+    @media screen and (min-width: 767px) {
+        top: -47px;
+        width: 85%;
+        // left: 7.5%;
+        padding: 0;
+    }
 }
 
 .l-header.is-fixed-top {
@@ -28,15 +34,15 @@
         text-align: center;
         align-items: center;
         justify-content: space-between;
-        // width: 85%;
-        // margin: 0 auto;
         border: 1px solid;
         padding: 25px 16px;
     }
 }
 
 .l-header__logo {
+    width: 85px;
     @media screen and (min-width: 767px) {
+        width: 150px;
     }
 }
 

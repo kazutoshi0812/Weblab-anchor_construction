@@ -4,8 +4,82 @@
 
 @use "../../global" as *;
 
+body {
+    position: relative;
+    overflow-x: clip; /* 横幅のはみ出しを非表示 */
+}
+
+/* セクション跨ぎ用 斜め背景 */
+.diagonal-bg {
+    position: absolute;
+    top: 1600px; /* ← 画像に合わせて少し上に調整 */
+    left: -280px;
+    width: 2063px;
+    height: 873px; /* ← feature まで届く高さに */
+    background-color: #64a2b3;
+    clip-path: polygon(12% 0, 100% 0, 100% -1%, 0% 100%);
+    transform: rotate(-12deg);
+    z-index: 0; /* -1 をやめて 0 に */
+    pointer-events: none; /* クリック阻害防止 */
+}
+
+// .diagonal-bg {
+//     position: absolute;
+
+//     /* SERVICE セクション基準に安定配置 */
+//     top: 120px; /* ← ここで縦位置を調整可能 */
+//     left: 50%;
+//     transform: translateX(-50%) rotate(-12deg);
+
+//     /* レスポンシブに追従する幅 */
+//     width: 130vw;
+//     max-width: 2200px;
+//     height: 520px;
+
+//     background-color: #64a2b3;
+
+//     /* 斜めカットを安定させる */
+//     clip-path: polygon(0 12%, 100% 0, 100% 100%, 0% 85%);
+
+//     z-index: 0;
+//     pointer-events: none;
+// }
+
+.p-service {
+    position: relative;
+    z-index: 1; /* 背景より前面 */
+    margin-bottom: 64px;
+
+    /* ✅ これを削除 */
+    /* overflow: hidden; */
+}
+
 .p-service__wrapper {
     max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.p-service__title--wrapper {
+    @media screen and (min-width: 767px) {
+        justify-content: flex-end;
+        padding: 32px 0;
+    }
+}
+
+.p-service__title {
+    @media screen and (min-width: 767px) {
+        text-align: right;
+        color: $white;
+    }
+}
+
+.p-service__title::after {
+    @media screen and (min-width: 767px) {
+        left: 0px;
+        right: auto;
+    }
 }
 
 .p-service__card--item {
@@ -18,6 +92,7 @@
 
 .p-service__card--title {
     font-size: 18px;
+    padding: 8px 0;
 }
 
 .p-service__card--text {
@@ -49,6 +124,7 @@
     height: 100%;
     object-fit: cover;
     transition: transform 0.6s;
+    display: block;
 }
 
 .p-service__card--image--wrapper:hover img {
@@ -66,4 +142,8 @@
     @media screen and (min-width: 767px) {
         padding: 20px 0 23px;
     }
+}
+
+.c-button.p-service__button {
+    margin: 40px auto;
 }

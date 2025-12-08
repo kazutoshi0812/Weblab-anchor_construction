@@ -40,29 +40,94 @@ $(function () {
 
 // ヘッダーのmain-visual追従
 $(function () {
-    $(window).on("scroll", function () {
-        const scrollTop = $(window).scrollTop();
-        const header = $(".l-header");
-        const initialTop = 913;
+    // main-visualの高さを取得する関数
+    function getMainVisualHeight() {
+        return $(".p-main-visual").outerHeight() || 0;
+    }
 
-        if (scrollTop >= initialTop) {
-            // スクロール位置が800px以上の場合、画面上部に固定
+    // 画面幅を取得する関数
+    function isMobileView() {
+        return $(window).width() < 767;
+    }
+
+    // 初期位置を設定
+    function setInitialHeaderPosition() {
+        const header = $(".l-header");
+        const mainVisualHeight = getMainVisualHeight();
+
+        if (isMobileView()) {
+            // SP表示：常に幅100%、main-visualの下-47px
             header.css({
-                top: "0",
+                top: mainVisualHeight - 47 + "px",
                 left: "0",
                 right: "0",
                 width: "100%",
             });
-            header.addClass("is-fixed-top");
         } else {
-            // スクロール位置が800px未満の場合、main-visualに追従
-            const newTop = initialTop - scrollTop;
+            // PC表示：幅85%、main-visualの下-47px
             header.css({
-                top: newTop + "px",
+                top: mainVisualHeight - 47 + "px",
                 left: "7.5%",
-                // right: "5%",
                 width: "85%",
             });
+        }
+    }
+
+    // 初期位置を設定
+    setInitialHeaderPosition();
+
+    // リサイズ時にも再計算
+    $(window).on("resize", function () {
+        setInitialHeaderPosition();
+    });
+
+    // スクロール時の処理
+    $(window).on("scroll", function () {
+        const scrollTop = $(window).scrollTop();
+        const header = $(".l-header");
+        const mainVisualHeight = getMainVisualHeight();
+        const initialTop = mainVisualHeight - 47;
+
+        if (scrollTop >= initialTop) {
+            // スクロール位置がmain-visualの高さ以上の場合、画面上部に固定
+            if (isMobileView()) {
+                // SP表示：常に幅100%
+                header.css({
+                    top: "0",
+                    left: "0",
+                    right: "0",
+                    width: "100%",
+                });
+            } else {
+                // PC表示：幅100%
+                header.css({
+                    top: "0",
+                    left: "0",
+                    right: "0",
+                    width: "100%",
+                });
+            }
+            header.addClass("is-fixed-top");
+        } else {
+            // スクロール位置がmain-visualの高さ未満の場合、main-visualに追従
+            const newTop = initialTop - scrollTop;
+
+            if (isMobileView()) {
+                // SP表示：常に幅100%
+                header.css({
+                    top: newTop + "px",
+                    left: "0",
+                    right: "0",
+                    width: "100%",
+                });
+            } else {
+                // PC表示：幅85%
+                header.css({
+                    top: newTop + "px",
+                    left: "7.5%",
+                    width: "85%",
+                });
+            }
             header.removeClass("is-fixed-top");
         }
     });

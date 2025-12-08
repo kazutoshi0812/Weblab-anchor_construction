@@ -154,10 +154,20 @@ textarea:hover,
 
 .l-header {
   position: fixed;
-  top: 800px;
-  width: 85%;
+  top: 753px;
+  width: 100%;
+  left: 0;
+  right: 0;
   background-color: #fff;
   z-index: 1000;
+  padding: 4px 0 4px 16px;
+}
+@media screen and (min-width: 767px) {
+  .l-header {
+    top: -47px;
+    width: 85%;
+    padding: 0;
+  }
 }
 
 .l-header.is-fixed-top {
@@ -175,6 +185,15 @@ textarea:hover,
     justify-content: space-between;
     border: 1px solid;
     padding: 25px 16px;
+  }
+}
+
+.l-header__logo {
+  width: 85px;
+}
+@media screen and (min-width: 767px) {
+  .l-header__logo {
+    width: 150px;
   }
 }
 
@@ -463,20 +482,13 @@ textarea:hover,
   font-weight: 700;
   line-height: 1;
   text-align: right;
-  color: #64a2b3;
-  opacity: 0.3;
+  color: rgba(184, 222, 222, 0.3019607843);
+  opacity: 1;
 }
-
 @media screen and (min-width: 767px) {
-  .p-section:nth-of-type(odd) .c-section__title--wrapper {
-    flex-direction: row-reverse;
-  }
-}
-
-@media screen and (min-width: 767px) {
-  .p-section:nth-of-type(odd) .c-section__title::after {
-    right: auto;
-    left: 0;
+  .c-section__title::after {
+    font-size: 128px;
+    top: -20px;
   }
 }
 
@@ -509,7 +521,6 @@ textarea:hover,
 .p-service__card--content {
   display: flex;
   justify-content: center;
-  padding: 8px 0;
 }
 @media screen and (min-width: 767px) {
   .p-service__card--content {
@@ -546,6 +557,11 @@ textarea:hover,
 
 .c-news--item {
   margin-bottom: 24px;
+}
+@media screen and (min-width: 767px) {
+  .c-news--item {
+    margin-bottom: 16px;
+  }
 }
 
 .c-news--item:last-child {
@@ -737,7 +753,7 @@ textarea:hover,
 }
 
 .p-main-visual__company-name {
-  font-size: clamp(84px, 42.11vw, 323px);
+  font-size: clamp(84px, 21vw, 323px);
   font-family: "Noto Serif JP";
   font-weight: 400;
   line-height: normal;
@@ -769,18 +785,87 @@ textarea:hover,
 .p-news {
   margin: 143px auto 64px;
 }
+@media screen and (min-width: 767px) {
+  .p-news {
+    margin-bottom: 80px;
+  }
+}
 
 .p-news__wrapper {
   max-width: 1000px;
-  margin: 0 auto;
+  margin: 0 auto 40px;
 }
 
 .c-section__title--wrapper {
   margin-bottom: 32px;
 }
+@media screen and (min-width: 767px) {
+  .c-section__title--wrapper {
+    margin: 0 0 40px;
+  }
+}
+
+@media screen and (min-width: 767px) {
+  .p-news__title::after {
+    top: -20px;
+    right: 0;
+    font-size: 128px;
+  }
+}
+
+body {
+  position: relative;
+  overflow-x: clip; /* 横幅のはみ出しを非表示 */
+}
+
+/* セクション跨ぎ用 斜め背景 */
+.diagonal-bg {
+  position: absolute;
+  top: 1600px; /* ← 画像に合わせて少し上に調整 */
+  left: -280px;
+  width: 2063px;
+  height: 873px; /* ← feature まで届く高さに */
+  background-color: #64a2b3;
+  clip-path: polygon(12% 0, 100% 0, 100% -1%, 0% 100%);
+  transform: rotate(-12deg);
+  z-index: 0; /* -1 をやめて 0 に */
+  pointer-events: none; /* クリック阻害防止 */
+}
+
+.p-service {
+  position: relative;
+  z-index: 1; /* 背景より前面 */
+  margin-bottom: 64px;
+  /* ✅ これを削除 */
+  /* overflow: hidden; */
+}
 
 .p-service__wrapper {
   max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+@media screen and (min-width: 767px) {
+  .p-service__title--wrapper {
+    justify-content: flex-end;
+    padding: 32px 0;
+  }
+}
+
+@media screen and (min-width: 767px) {
+  .p-service__title {
+    text-align: right;
+    color: #fff;
+  }
+}
+
+@media screen and (min-width: 767px) {
+  .p-service__title::after {
+    left: 0px;
+    right: auto;
+  }
 }
 
 .p-service__card--item {
@@ -793,6 +878,7 @@ textarea:hover,
 
 .p-service__card--title {
   font-size: 18px;
+  padding: 8px 0;
 }
 
 .p-service__card--text {
@@ -823,6 +909,7 @@ textarea:hover,
   height: 100%;
   object-fit: cover;
   transition: transform 0.6s;
+  display: block;
 }
 
 .p-service__card--image--wrapper:hover img {
@@ -841,4 +928,112 @@ textarea:hover,
   .p-service__card--second-grid--list .p-service__card--title {
     padding: 20px 0 23px;
   }
+}
+
+.c-button.p-service__button {
+  margin: 40px auto;
+}
+
+.p-feature {
+  position: relative;
+  background-image: linear-gradient(90deg, rgb(188, 214, 225) 0%, rgb(104, 176, 196) 50%);
+  margin-bottom: 64px;
+  max-width: 1320px;
+  margin-left: auto;
+}
+
+.p-feature::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(/images/feature-bg.svg);
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.c-section__title--wrapper.p-feature__title--wrapper {
+  padding-top: 30px;
+  margin: 0;
+}
+
+.p-feature__title {
+  color: #fff;
+}
+
+.p-feature__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 50px 0;
+}
+
+.p-feature__content--img {
+  display: flex;
+  width: 100%;
+}
+@media screen and (min-width: 767px) {
+  .p-feature__content--img {
+    width: 50%;
+  }
+}
+
+.p-feature__content--img img {
+  aspect-ratio: 171.5/182;
+  width: 50%;
+}
+
+.p-feature__content--inner {
+  width: 100%;
+  padding: 0;
+}
+@media screen and (min-width: 767px) {
+  .p-feature__content--inner {
+    width: 50%;
+    max-width: 550px;
+    padding: 0 30px 0 60px;
+  }
+}
+
+.p-feature__content--title--wrapper {
+  padding: 18px 0 40px;
+  width: 100%;
+  text-align: right;
+}
+
+.p-feature__content--title {
+  background-color: #fff;
+  display: inline-block;
+  font-size: 18px;
+  font-family: "Noto Sans";
+  font-weight: bold;
+  line-height: 1;
+  color: #64a2b3;
+  padding: 8px;
+}
+
+.p-feature__content--title:first-child {
+  margin-bottom: 8px;
+}
+
+.p-feature__content--text--wrapper {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.p-feature__content--text {
+  font-size: 14px;
+  font-family: "Noto Serif JP";
+  font-weight: 400;
+  line-height: 1.71;
+  text-align: left;
+  color: #ffffff;
+}
+
+.p-feature__content--text:nth-of-type(even) {
+  padding: 24px 0;
 }/*# sourceMappingURL=style.css.map */
