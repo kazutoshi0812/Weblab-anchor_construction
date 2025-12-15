@@ -55,7 +55,7 @@
 }
 
 // about us button
-.p-about-us__button {
+.p-about-us__item {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -72,13 +72,68 @@
     }
 }
 
-.p-about-us__button::after {
+.p-about-us__item::after {
     transform: rotate(45deg);
     width: 8px;
     height: 8px;
     margin-left: 11px;
     border-top: 1px solid $title-color;
     border-right: 1px solid $title-color;
+    content: "";
+    @media screen and (min-width: 767px) {
+        margin-left: 17px;
+        width: 14px;
+        height: 14px;
+    }
+}
+
+// sponsor button
+.c-button.p-sponsor__button {
+    padding: 14px 9px;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    @media screen and (min-width: 767px) {
+        height: 54px;
+        margin: 0 0 0 auto;
+    }
+}
+
+.c-more-link__button.p-sponsor__link__button {
+    justify-content: center;
+    color: #000;
+    @include figma-letter-spacing(11);
+    @media screen and (min-width: 767px) {
+    }
+}
+
+.p-sponsor__title--wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 343px;
+    margin: 0 auto;
+    padding: 9px 0;
+    border: 1px solid $title-color;
+    background-color: #fff;
+    color: $title-color;
+    font-size: 1em;
+    @media screen and (min-width: 767px) {
+        width: 523px;
+        padding: 15px 0;
+    }
+}
+
+.p-sponsor__button::after {
+    transform: rotate(45deg);
+    width: 14px;
+    height: 14px;
+    margin-left: 11px;
+    border-top: 1px solid #033931;
+    border-right: 1px solid #033931;
     content: "";
     @media screen and (min-width: 767px) {
         margin-left: 17px;
@@ -97,3 +152,5 @@
     text-align: center;
     color: $title-color;
 }
+
+// recruit button

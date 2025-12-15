@@ -1,0 +1,44 @@
+// ============================================
+// Project - about us
+// ============================================
+
+@use "../../../global" as *;
+
+.p-section.p-sponsor {
+    padding: 0;
+    @media screen and (min-width: 767px) {
+    }
+}
+
+.p-sponsor__wrapper {
+    background-color: $background-color;
+    padding: 10px 16px;
+    @media screen and (min-width: 767px) {
+        padding: 40px 0;
+    }
+}
+
+.c-button.p-sponsor__button {
+    @media screen and (min-width: 767px) {
+        width: 62%;
+        height: 60px;
+        margin-inline: auto;
+    }
+}
+
+.c-more-link__button.p-sponsor__link__button {
+    display: flex;
+    flex-direction: column;
+}
+
+.p-sponsor__wrapper {
+}
+
+.p-about-us__button {
+}
+
+.c-about-us__link__button {
+}
+
+.arrow {
+}

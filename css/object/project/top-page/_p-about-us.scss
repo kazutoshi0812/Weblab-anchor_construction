@@ -1,0 +1,112 @@
+// ============================================
+// Project - about us
+// ============================================
+
+@use "../../../global" as *;
+
+.p-section {
+}
+
+.p-about-us {
+    padding: 0;
+}
+
+.p-about-us__container {
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.p-about-us__wrapper {
+    padding: 0 1rem;
+}
+
+.c-section__title--wrapper {
+}
+
+.p-about-us__title--wrapper {
+}
+
+.c-section__title {
+}
+
+.p-about-us__title {
+    color: #64a2b3;
+}
+
+.p-about-us__contents--wrapper {
+    display: flex;
+    flex-direction: column;
+    @media screen and (min-width: 767px) {
+        flex-direction: row;
+    }
+}
+
+.p-about-us__inner {
+    padding: 16px;
+    background-image: url(../../../../images/about-us-bg01.jpg);
+    background-position: center top;
+    background-position-y: -40px;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: cover;
+    // background-size: 100% 100%;
+    @media screen and (min-width: 767px) {
+        padding: 16px 45px 102px 32px;
+        width: 50%;
+        background-size: 100% 100%;
+    }
+}
+
+.p-about-us__inner.p-about-us__inner--secondary {
+    padding: 16px;
+    background-image: url(../../../../images/about-us-bg02.jpg);
+    background-position: center top;
+    background-position-y: -40px;
+    background-size: cover;
+    // background-size: 100% 100%;
+    @media screen and (min-width: 767px) {
+        padding: 16px 45px 102px 32px;
+        background-size: 100% 100%;
+    }
+}
+
+// .p-about-us__inner {
+//     padding: 0 0 10px 4px;
+// }
+
+.p-about-us__inner--title {
+    font-size: 24px;
+    font-family: "Noto Serif JP";
+    font-weight: 700;
+    // line-height: 1;
+    text-align: left;
+    color: $white;
+    padding: 0 0 10px 4px;
+}
+
+.p-about-us__content--inner {
+}
+
+.p-about-us__item {
+    width: 100%;
+    background-color: $white;
+}
+
+.p-about-us__item:nth-child(2) {
+    margin: 8px 0;
+    @media screen and (min-width: 767px) {
+        margin: 16px 0;
+    }
+}
+
+.p-about-us__item.c-more-link__button {
+    font-size: 16px;
+    font-family: "Noto Sans";
+    font-weight: 700;
+    line-height: normal;
+    text-align: center;
+    color: #64a2b3;
+}
+
+.triangle {
+}

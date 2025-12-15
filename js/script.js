@@ -54,6 +54,7 @@ $(function () {
     function setInitialHeaderPosition() {
         const header = $(".l-header");
         const mainVisualHeight = getMainVisualHeight();
+        const isSubPage = header.hasClass("l-header--sub-page");
 
         if (isMobileView()) {
             // SP表示：常に幅100%、main-visualの下-47px
@@ -62,14 +63,29 @@ $(function () {
                 left: "0",
                 right: "0",
                 width: "100%",
+                transform: "none",
             });
         } else {
-            // PC表示：幅85%、main-visualの下-47px
-            header.css({
-                top: mainVisualHeight - 47 + "px",
-                left: "7.5%",
-                width: "85%",
-            });
+            // PC表示
+            if (isSubPage) {
+                // サブページ：幅85%、中央配置
+                header.css({
+                    top: mainVisualHeight - 47 + "px",
+                    left: "50%",
+                    right: "auto",
+                    width: "85%",
+                    transform: "translateX(-50%)",
+                    marginLeft: "0",
+                    marginRight: "0",
+                });
+            } else {
+                // トップページ：幅85%、main-visualの下-47px
+                header.css({
+                    top: mainVisualHeight - 47 + "px",
+                    left: "7.5%",
+                    width: "85%",
+                });
+            }
         }
     }
 
@@ -87,6 +103,7 @@ $(function () {
         const header = $(".l-header");
         const mainVisualHeight = getMainVisualHeight();
         const initialTop = mainVisualHeight - 47;
+        const isSubPage = header.hasClass("l-header--sub-page");
 
         if (scrollTop >= initialTop) {
             // スクロール位置がmain-visualの高さ以上の場合、画面上部に固定
@@ -97,15 +114,30 @@ $(function () {
                     left: "0",
                     right: "0",
                     width: "100%",
+                    transform: "none",
                 });
             } else {
-                // PC表示：幅100%
-                header.css({
-                    top: "0",
-                    left: "0",
-                    right: "0",
-                    width: "100%",
-                });
+                // PC表示
+                if (isSubPage) {
+                    // サブページ：幅85%、中央配置
+                    header.css({
+                        top: "0",
+                        left: "50%",
+                        right: "auto",
+                        width: "85%",
+                        transform: "translateX(-50%)",
+                        marginLeft: "0",
+                        marginRight: "0",
+                    });
+                } else {
+                    // トップページ：幅100%
+                    header.css({
+                        top: "0",
+                        left: "0",
+                        right: "0",
+                        width: "100%",
+                    });
+                }
             }
             header.addClass("is-fixed-top");
         } else {
@@ -119,14 +151,29 @@ $(function () {
                     left: "0",
                     right: "0",
                     width: "100%",
+                    transform: "none",
                 });
             } else {
-                // PC表示：幅85%
-                header.css({
-                    top: newTop + "px",
-                    left: "7.5%",
-                    width: "85%",
-                });
+                // PC表示
+                if (isSubPage) {
+                    // サブページ：幅85%、中央配置
+                    header.css({
+                        top: newTop + "px",
+                        left: "50%",
+                        right: "auto",
+                        width: "85%",
+                        transform: "translateX(-50%)",
+                        marginLeft: "0",
+                        marginRight: "0",
+                    });
+                } else {
+                    // トップページ：幅85%
+                    header.css({
+                        top: newTop + "px",
+                        left: "7.5%",
+                        width: "85%",
+                    });
+                }
             }
             header.removeClass("is-fixed-top");
         }

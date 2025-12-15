@@ -2,7 +2,7 @@
 // Project - service
 // ============================================
 
-@use "../../global" as *;
+@use "../../../global" as *;
 
 body {
     position: relative;
@@ -21,29 +21,8 @@ body {
     transform: rotate(-12deg);
     z-index: 0; /* -1 をやめて 0 に */
     pointer-events: none; /* クリック阻害防止 */
+    display: none;
 }
-
-// .diagonal-bg {
-//     position: absolute;
-
-//     /* SERVICE セクション基準に安定配置 */
-//     top: 120px; /* ← ここで縦位置を調整可能 */
-//     left: 50%;
-//     transform: translateX(-50%) rotate(-12deg);
-
-//     /* レスポンシブに追従する幅 */
-//     width: 130vw;
-//     max-width: 2200px;
-//     height: 520px;
-
-//     background-color: #64a2b3;
-
-//     /* 斜めカットを安定させる */
-//     clip-path: polygon(0 12%, 100% 0, 100% 100%, 0% 85%);
-
-//     z-index: 0;
-//     pointer-events: none;
-// }
 
 .p-service {
     position: relative;
@@ -61,21 +40,24 @@ body {
     z-index: 1;
 }
 
-.p-service__title--wrapper {
+.p-service__title--wrapper,
+.p-about-us__title--wrapper {
     @media screen and (min-width: 767px) {
         justify-content: flex-end;
         padding: 32px 0;
     }
 }
 
-.p-service__title {
+.p-service__title,
+.p-about-us__title {
     @media screen and (min-width: 767px) {
         text-align: right;
         color: $white;
     }
 }
 
-.p-service__title::after {
+.p-service__title::after,
+.p-about-us__title::after {
     @media screen and (min-width: 767px) {
         left: 0px;
         right: auto;

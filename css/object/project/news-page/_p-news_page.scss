@@ -1,0 +1,47 @@
+// ============================================
+// Component - news page
+// ============================================
+
+@use "../../../global" as *;
+
+.p-news-page__wrapper {
+    height: 140px;
+    background-color: #68b0c4;
+    position: relative;
+    align-items: center;
+    @media screen and (min-width: 767px) {
+        height: 378px;
+    }
+}
+
+.c-section__title--wrapper.p-news-page__title--wrapper {
+    margin: 0;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    @media screen and (min-width: 767px) {
+    }
+}
+
+.c-section__title.p-news-page__title {
+    color: $white;
+    @media screen and (min-width: 767px) {
+    }
+}
+
+.c-section__title.p-news-page__title::after {
+    right: -50%;
+    @media screen and (min-width: 767px) {
+        right: -100%;
+        top: -80px;
+    }
+}
+
+.p-news-page__content {
+    padding: 40px 16px 0;
+    max-width: 760px;
+    @media screen and (min-width: 767px) {
+        padding: 48px 0 80px 220px;
+    }
+}
