@@ -1,0 +1,71 @@
+// ============================================
+// Component - sub-page title
+// ============================================
+
+@use "../../global" as *;
+
+.c-sub-page-title__wrapper {
+    height: 140px;
+    background-color: #68b0c4;
+    position: relative;
+    align-items: center;
+}
+
+@media screen and (min-width: 767px) {
+    .c-sub-page-title__wrapper {
+        height: 378px;
+    }
+}
+
+.c-sub-page-title__title--wrapper {
+    margin: 0;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.c-sub-page-title__title {
+    color: $white;
+}
+
+.c-sub-page-title__title::after {
+    right: -50%;
+}
+
+@media screen and (min-width: 767px) {
+    .c-sub-page-title__title::after {
+        right: -100%;
+        top: -80px;
+    }
+}
+
+.c-sub-page-title__breadcrumb--list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.c-sub-page-title__breadcrumb--item {
+    color: $white;
+    font-size: 14px;
+}
+
+@media screen and (min-width: 767px) {
+    .c-sub-page-title__breadcrumb--item {
+        font-size: 16px;
+    }
+}
+
+.c-sub-page-title__breadcrumb--item a {
+    text-decoration: none;
+    color: inherit;
+}
+
+@media screen and (min-width: 767px) {
+    .c-sub-page-title__breadcrumb--item span {
+        color: $white;
+    }
+}

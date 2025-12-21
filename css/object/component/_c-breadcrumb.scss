@@ -7,35 +7,11 @@
 .breadcrumb {
     padding: 8px 0 8px 16px;
     background-color: #a6ccda;
-    @media screen and (min-width: 767px) {
+}
+
+@media screen and (min-width: 767px) {
+    .breadcrumb {
         padding: 18px 0 18px 120px;
-    }
-}
-
-.p-news-page__breadcrumb--list {
-    display: flex;
-    flex-wrap: wrap;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.p-news-page__breadcrumb--item {
-    color: $white;
-    font-size: 14px;
-    @media screen and (min-width: 767px) {
-        font-size: 16px;
-    }
-}
-
-.p-news-page__breadcrumb--item a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.p-news-page__breadcrumb--item span {
-    @media screen and (min-width: 767px) {
-        color: $white;
     }
 }
 

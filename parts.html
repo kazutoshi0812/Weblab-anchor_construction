@@ -37,6 +37,22 @@
     </head>
     <body>
         <h1 class="p-parts__title">パーツページ</h1>
+
+        <!-- breadcrumb -->
+        <div class="c-sub-page-title__wrapper">
+            <div class="c-section__title--wrapper c-sub-page-title__title--wrapper">
+                <h2 class="c-section__title c-sub-page-title__title" data-en="NEWS">最新情報</h2>
+            </div>
+        </div>
+        <div class="c-sub-page-title__breadcrumb--wrapper">
+            <nav aria-label="Breadcrumb" class="breadcrumb">
+                <ul class="c-sub-page-title__breadcrumb--list">
+                    <li class="c-sub-page-title__breadcrumb--item"><a href="./index.html">TOP</a></li>
+                    <li class="c-sub-page-title__breadcrumb--item"><a href="./news.html">NEWS</a></li>
+                </ul>
+            </nav>
+        </div>
+
         <!-- button -->
         <button class="c-button">
             <a href="#" class="c-more-link__button"> 事業紹介へ <span class="triangle"></span></a>
@@ -60,13 +76,30 @@
             <h2 class="c-section__title" data-en="SERVICE">サービス内容</h2>
         </div>
 
-        <!-- card -->
+        <!-- top page card -->
         <ul class="p-service__card--list">
             <li class="c-card p-service__card--item">
                 <img class="p-service__card--image" src="./images/service-page01.jpg" alt="" />
                 <div class="p-service__card--content">
                     <p class="p-service__card--title">建築事業</p>
                     <p class="p-service__card--text">Architecture</p>
+                </div>
+            </li>
+        </ul>
+
+        <!-- service page card -->
+        <ul class="p-service-page__card--list">
+            <li class="c-card">
+                <div class="c-card__image">
+                    <img src="./images/service-page01.jpg" alt="" />
+                </div>
+                <div class="c-card__content">
+                    <p class="c-card__title-en">Architecture</p>
+                    <p class="c-card__title">建築事業</p>
+                    <p class="c-card__text">
+                        堅実な設計と施工で、<br />
+                        理想の住まいを形にします。
+                    </p>
                 </div>
             </li>
         </ul>

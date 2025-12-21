@@ -76,7 +76,7 @@
 .l-header__logo img {
     display: block;
     height: 32px;
-    object-fit: contain;
+    width: 100%;
 }
 
 @media screen and (min-width: 767px) {
@@ -108,7 +108,7 @@
 
 .l-header__nav--item a {
     text-decoration: none;
-    color: $black;
+    color: $text-color;
     @media screen and (min-width: 767px) {
         display: block;
     }

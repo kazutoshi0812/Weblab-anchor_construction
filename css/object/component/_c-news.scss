@@ -4,9 +4,6 @@
 
 @use "../../global" as *;
 
-.c-news--list {
-}
-
 .c-news--item {
     margin-bottom: 24px;
     @media screen and (min-width: 767px) {
@@ -42,7 +39,6 @@
 .c-news--title {
     background-color: $background-news-color;
     color: $white;
-    // padding: 0 21px;
     margin-left: 23px;
     height: 25px;
     display: flex;
@@ -51,6 +47,12 @@
     justify-content: center;
     @media screen and (min-width: 767px) {
         margin: 0 23px;
+    }
+}
+
+.c-news--item:nth-child(3) .c-news--text {
+    @media screen and (min-width: 767px) {
+        letter-spacing: 1.4px;
     }
 }
 

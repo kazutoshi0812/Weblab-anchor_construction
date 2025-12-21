@@ -7,11 +7,6 @@
     position: relative;
 }
 
-// .c-section__title--wrapper:nth-child(even) {
-//     margin: 0;
-//     padding-top: 30px;
-// }
-
 .c-section__title {
     font-size: 24px;
     font-family: "Noto Serif JP";
@@ -23,10 +18,6 @@
         font-size: 32px;
     }
 }
-
-// .c-section__title:nth-child(even) {
-//     color: $white;
-// }
 
 .c-section__title::after {
     content: attr(data-en);

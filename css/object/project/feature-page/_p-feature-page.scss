@@ -1,0 +1,72 @@
+// ============================================
+// Project - Feature Page (FEATUREページ専用スタイル)
+// ============================================
+
+@use "../../../global" as *;
+
+.p-sub-page-contents.p-feature-page__contents {
+    background: linear-gradient(90deg, #bcd6e1 0%, #68b0c4 100%);
+}
+
+.p-sub-page-contents__wrapper.p-feature-page__contents--wrapper {
+    @media screen and (min-width: 767px) {
+        padding: 40px 0;
+    }
+}
+
+.p-feature-page__card--list .c-card:nth-child(odd) .c-card__image.p-feature-page__card--image {
+    @media screen and (min-width: 767px) {
+        margin-right: 40px;
+    }
+}
+.p-feature-page__card--list .c-card:nth-child(even) .c-card__image.p-feature-page__card--image {
+    @media screen and (min-width: 767px) {
+        margin-left: 40px;
+    }
+}
+
+// FEATUREページ専用のカードリスト
+.p-feature-page__card--content {
+    max-width: 460px;
+}
+
+.p-feature-page__card--title {
+    font-size: 24px;
+    font-family: "Noto Sans";
+    line-height: 100%;
+    text-align: left;
+    color: #64a2b3;
+    background-color: #fff;
+    display: inline-block;
+    margin: 24px 0 16px;
+    padding: 8px;
+    @media screen and (min-width: 767px) {
+        padding: 15px 16px;
+    }
+}
+
+.p-feature-page__card--text {
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: 2;
+    text-align: left;
+    color: #ffffff;
+}
+
+.p-feature-page__card--list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    @media screen and (min-width: 767px) {
+        max-width: 1000px;
+        margin-inline: auto;
+    }
+}
+
+// FEATUREページ専用のカードアイテム（偶数番目のアイテムは画像とテキストの配置を逆にする）
+.p-feature-page__card--list .c-card:nth-child(even) {
+    @media screen and (min-width: 767px) {
+        flex-direction: row-reverse;
+    }
+}

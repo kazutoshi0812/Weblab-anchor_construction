@@ -4,8 +4,9 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="format-detection" content="telephone=no" />
+        <meta name="robots" content="noindex" />
         <!-- meta情報 -->
-        <title>株式会社アンカー建設</title>
+        <title>NEWS（最新情報）｜株式会社アンカー建設</title>
         <meta name="description" content="株式会社アンカー建設は、安心・安全・高品質な施工をお届けする建設会社です。住宅、商業施設、公共施設まで幅広く対応。未来を築く建設をお任せください。" />
         <meta name="keywords" content="建設会社, 建設, 施工, 高品質, 安全, 住宅建設, 商業施設, 公共施設, アンカー建設, 工事, 建設プロジェクト" />
         <!-- ogp -->
@@ -53,10 +54,10 @@
                             <a href="./news.html">最新情報</a>
                         </li>
                         <li class="l-header__nav--item">
-                            <a href="#">サービス内容</a>
+                            <a href="./service.html">サービス内容</a>
                         </li>
                         <li class="l-header__nav--item">
-                            <a href="#">想い・願い</a>
+                            <a href="./feature.html">想い・願い</a>
                         </li>
                         <li class="l-header__nav--item">
                             <a href="#">会社案内</a>
@@ -71,24 +72,26 @@
             </div>
         </header>
 
-        <!-- news page section -->
+        <!-- sub page title section -->
         <section class="p-news-page">
-            <div class="p-news-page__wrapper">
-                <div class="c-section__title--wrapper p-news-page__title--wrapper">
-                    <h2 class="c-section__title p-news-page__title" data-en="NEWS">最新情報</h2>
+            <div class="c-sub-page-title__wrapper">
+                <div class="c-section__title--wrapper c-sub-page-title__title--wrapper">
+                    <h2 class="c-section__title c-sub-page-title__title" data-en="NEWS">最新情報</h2>
                 </div>
             </div>
-            <div class="p-news-page__breadcrumb--wrapper">
+            <div class="c-sub-page-title__breadcrumb--wrapper">
                 <nav aria-label="Breadcrumb" class="breadcrumb">
-                    <ul class="p-news-page__breadcrumb--list">
-                        <li class="p-news-page__breadcrumb--item"><a href="./index.html">TOP</a></li>
-                        <li class="p-news-page__breadcrumb--item"><a href="./news.html">NEWS</a></li>
+                    <ul class="c-sub-page-title__breadcrumb--list">
+                        <li class="c-sub-page-title__breadcrumb--item"><a href="./index.html">TOP</a></li>
+                        <li class="c-sub-page-title__breadcrumb--item"><a href="./news.html">NEWS</a></li>
                     </ul>
                 </nav>
             </div>
+        </section>
 
-            <!-- news list -->
-            <div class="p-news-page__content">
+        <!-- news list -->
+        <section class="p-news-page">
+            <div class="p-news-page__wrapper">
                 <ul class="c-news--list">
                     <li class="c-news--item">
                         <a class="c-news--link" href="#">
@@ -236,24 +239,24 @@
                     </li>
                 </ul>
             </div>
-
-            <!-- pagination -->
-            <div class="p-news-page__pagination--wrapper">
-                <nav class="c-pagination" aria-label="pagination">
-                    <ul class="c-pagination__list">
-                        <li class="c-pagination__item">
-                            <a href="#" class="c-pagination__link" aria-current="page"> 1 </a>
-                        </li>
-                        <li class="c-pagination__item">
-                            <a href="#" class="c-pagination__link"> 2 </a>
-                        </li>
-                        <li class="c-pagination__item">
-                            <a href="#" class="c-pagination__link"> 3 </a>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
         </section>
+
+        <!-- pagination -->
+        <div class="p-news-page__pagination--wrapper">
+            <nav class="c-pagination" aria-label="pagination">
+                <ul class="c-pagination__list">
+                    <li class="c-pagination__item">
+                        <a href="#" class="c-pagination__link" aria-current="page"> 1 </a>
+                    </li>
+                    <li class="c-pagination__item">
+                        <a href="#" class="c-pagination__link"> 2 </a>
+                    </li>
+                    <li class="c-pagination__item">
+                        <a href="#" class="c-pagination__link"> 3 </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
 
         <!-- sponsor section -->
         <section class="p-section p-sponsor">
