@@ -20,6 +20,7 @@
 
 .c-button.p-sponsor__button {
     @media screen and (min-width: 767px) {
+        max-width: 600px;
         width: 62%;
         height: 60px;
         margin-inline: auto;

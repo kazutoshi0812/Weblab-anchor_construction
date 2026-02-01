@@ -1,0 +1,121 @@
+// ============================================
+// Project - commitment
+// ============================================
+
+@use "../../../global" as *;
+
+.p-section {
+}
+
+.p-commitment {
+}
+
+.p-commitment__wrapper {
+    @media screen and (min-width: 767px) {
+        max-width: 1000px;
+        margin-inline: auto;
+    }
+}
+
+.p-commitment__inner {
+}
+
+.p-title__inner {
+    margin-bottom: 32px;
+}
+
+.p-commitment__contents {
+    margin-bottom: 40px;
+    padding: 0 16px;
+    @media screen and (min-width: 767px) {
+        padding: 0;
+        max-width: 1000px;
+        margin-inline: auto;
+        margin-bottom: 80px;
+    }
+}
+
+.p-commitment__content--wrapper {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #64a2b3;
+    @media screen and (min-width: 767px) {
+        flex-direction: row;
+    }
+}
+
+.p-commitment__content--wrapper:nth-child(2) {
+    margin: 24px 0;
+}
+
+.p-commitment__content--title {
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    text-align: left;
+    color: #64a2b3;
+}
+
+.p-commitment__content--text {
+    font-size: 14px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: 1.43;
+    text-align: left;
+    color: #262626;
+    // border-bottom: 1px solid #64a2b3;
+    padding-bottom: 16px;
+    @media screen and (min-width: 767px) {
+        padding-left: 88px;
+        width: 75%;
+    }
+}
+
+.p-commitment__content--wrapper:nth-child(2) .p-commitment__content--text {
+    @media screen and (min-width: 767px) {
+        padding-left: 40px;
+    }
+}
+
+// promise
+.p-promise_inner--wrapper {
+    padding: 0 16px 24px;
+}
+
+.p-promise__text {
+    padding: 0 16px;
+    font-size: 14px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: 1.43;
+    text-align: left;
+    color: #262626;
+    @media screen and (min-width: 767px) {
+        text-align: center;
+    }
+}
+
+.p-promise__image--wrapper {
+    padding: 0 16px;
+    margin: 24px 0 0;
+}
+
+.p-promise__image--list {
+    display: flex;
+    gap: 16px;
+    @media screen and (min-width: 767px) {
+        justify-content: center;
+        max-width: 1000px;
+        margin-inline: auto;
+        gap: 50px;
+    }
+}
+
+.p-promise__image--item {
+}
+
+.p-promise__image {
+    display: block;
+    height: 100%;
+}

@@ -7,7 +7,6 @@
 .l-header {
     position: fixed;
     top: 753px;
-    width: 100%;
     left: 0;
     right: 0;
     background-color: $white;
@@ -21,7 +20,6 @@
 }
 
 .l-header.l-header--sub-page {
-    width: 100%;
     left: 0;
     right: 0;
     transform: none;
@@ -43,18 +41,18 @@
 .l-header.l-header--sub-page.is-fixed-top {
     left: 0;
     right: 0;
-    width: 100%;
     transform: none;
+    width: 100%;
     @media screen and (min-width: 767px) {
-        left: 50%;
-        right: auto;
-        width: 85%;
-        transform: translateX(-50%);
+        left: 0;
+        right: 0;
+        width: 100%;
+        transform: none;
     }
 }
 
 .l-header__container {
-    width: 100%;
+    // width: 100vw;
     background-color: $white;
     display: flex;
     align-items: center;
@@ -119,7 +117,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
+    right: 0;
     height: 50vh;
     background-color: $white;
     z-index: 9998;
@@ -139,6 +137,7 @@
         transform: none;
         padding: 0;
         z-index: auto;
+        right: auto;
     }
 }
 

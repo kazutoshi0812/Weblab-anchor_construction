@@ -1,0 +1,122 @@
+// ============================================
+// Project - about-us page
+// ============================================
+
+@use "../../../global" as *;
+
+.p-about-us-page__contents--wrapper {
+    @media screen and (min-width: 767px) {
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-top: 80px;
+    }
+}
+
+.p-about-us-page .c-sub-page-title__title::after {
+    white-space: nowrap;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@media screen and (min-width: 767px) {
+    .p-about-us-page .c-sub-page-title__title::after {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+.p-sub-page-contents {
+}
+
+.p-feature-page__contents {
+}
+
+.p-about-us-page__catch-copy--wrapper {
+}
+
+.p-about-us-page__catch-copy {
+    padding: 40px 16px 24px;
+    font-size: 24px;
+    font-family: "Noto Serif JP";
+    font-weight: 700;
+    line-height: normal;
+    text-align: left;
+    color: #64a1b3;
+    @media screen and (min-width: 767px) {
+        padding: 0 0 64px 0;
+    }
+}
+
+.p-about-us-page__catch-copy > br {
+    @media screen and (min-width: 767px) {
+        display: none;
+    }
+}
+
+.p-about-us-page__contents {
+    overflow: hidden;
+}
+
+.p-about-us-page__contents > .p-about-us-page__contents--title {
+    font-size: 18px;
+    font-family: "Noto Serif JP";
+    font-weight: 700;
+    line-height: normal;
+    text-align: left;
+    color: #4d6a72;
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 18px;
+    display: inline-block;
+    @media screen and (min-width: 767px) {
+        font-size: 24px;
+        padding-left: 32px;
+        margin-bottom: 40px;
+    }
+}
+
+.p-about-us-page__contents--title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 16px;
+    border: 1px solid #4d6a72;
+    @media screen and (min-width: 767px) {
+        width: 24px;
+    }
+}
+
+.p-about-us-page__contents--title::after {
+    content: "";
+    position: absolute;
+    left: 100%;
+    right: 0;
+    top: 50%;
+    width: 100%;
+    margin-left: 8px;
+    border: 1px solid #4d6a72;
+    @media screen and (min-width: 767px) {
+        content: "";
+        position: absolute;
+        right: 0;
+        top: 50%;
+        width: 896px;
+        border: 1px solid #4d6a72;
+    }
+}
+
+.p-about-us-page__contents--text {
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: left;
+    color: #262626;
+    padding: 0 16px 40px;
+    @media screen and (min-width: 767px) {
+        padding: 0 0 64px 32px;
+    }
+}

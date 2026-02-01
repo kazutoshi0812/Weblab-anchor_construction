@@ -1,0 +1,58 @@
+// ============================================
+// Project - 404 page
+// ============================================
+
+@use "../../../global" as *;
+
+.p-404-page {
+    @media screen and (min-width: 767px) {
+        margin-top: 100px;
+    }
+}
+
+.p-not-found__inner {
+    padding-inline: 16px;
+    max-width: 725px;
+    margin: 95px auto;
+    @media screen and (min-width: 767px) {
+        margin: 195px auto;
+        padding-inline: 0;
+    }
+}
+
+.p-not-found__title {
+    font-size: clamp(32px, 8vw, 64px);
+    font-family: "Noto Serif JP";
+    text-align: center;
+    padding: 8px 0;
+    font-weight: 400;
+    line-height: 1;
+    color: #ffffff;
+    background-color: #64a1b3;
+    max-width: 720px;
+    @media screen and (min-width: 767px) {
+        width: 720px;
+        /* text-align: center; */
+        padding: 25px 128px 24px 142px;
+        /* margin-inline: auto; */
+    }
+}
+
+.p-not-found__text {
+    margin: 36px 0;
+    font-size: 16px;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.1em;
+    text-align: left;
+    color: #64a1b3;
+    @media screen and (min-width: 767px) {
+        margin: 36px 0 96px;
+    }
+}
+
+.c-button.p-not-found__button {
+    margin: 0 auto;
+    padding: 24px 16px;
+}

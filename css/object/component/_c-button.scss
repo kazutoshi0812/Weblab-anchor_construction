@@ -33,6 +33,7 @@
     justify-content: space-between;
     @include figma-letter-spacing(11);
     @media screen and (min-width: 767px) {
+        white-space: nowrap;
     }
 }
 
@@ -53,14 +54,14 @@
     align-items: center;
     width: 343px;
     margin: 0 auto;
-    padding: 9px 0;
+    // padding: 9px 0;
     border: 1px solid $title-color;
     background-color: #fff;
     color: $title-color;
     font-size: 1em;
     @media screen and (min-width: 767px) {
         width: 523px;
-        padding: 15px 0;
+        // padding: 15px 0;
     }
 }
 
@@ -143,4 +144,8 @@
     line-height: normal;
     text-align: center;
     color: $title-color;
+    cursor: pointer;
+    padding: 16px;
+    width: 100%;
+    position: relative;
 }

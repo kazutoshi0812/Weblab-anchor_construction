@@ -1,3 +1,7 @@
+// ============================================
+//Component - section title
+// ============================================
+
 @use "../../global" as *;
 
 .c-section__title--wrapper {
@@ -14,6 +18,7 @@
     line-height: 24px;
     text-align: left;
     color: #64a2b3;
+    white-space: nowrap;
     @media screen and (min-width: 767px) {
         font-size: 32px;
     }
@@ -31,9 +36,11 @@
     text-align: right;
     color: #b8dede4d;
     opacity: 1;
+    white-space: nowrap;
     @media screen and (min-width: 767px) {
         font-size: 128px;
         top: -20px;
+        white-space: normal;
     }
 }
 
@@ -52,4 +59,42 @@
 // online section
 .c-section__title.p-online-shop__title::after {
     display: none;
+}
+
+// about us page
+.c-contents__title {
+    font-size: 18px;
+    font-family: "Noto Serif JP";
+    font-weight: 700;
+    line-height: normal;
+    text-align: center;
+    color: #4d6a72;
+    padding-bottom: 16px;
+    position: relative;
+    white-space: nowrap;
+    @media screen and (min-width: 767px) {
+        padding-bottom: 24px;
+        margin-bottom: 40px;
+    }
+}
+
+.c-contents__title.p-commitment__title {
+    @media screen and (min-width: 767px) {
+        margin-bottom: 64px;
+    }
+}
+
+.c-contents__title.p-greeting__title {
+    @media screen and (min-width: 767px) {
+        margin-bottom: 56px;
+    }
+}
+
+.c-contents__title::after {
+    content: "";
+    position: absolute;
+    left: calc(50% - 32px);
+    bottom: 0;
+    width: 64px;
+    border: 5px solid #4d6a72;
 }

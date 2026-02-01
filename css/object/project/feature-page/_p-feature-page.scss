@@ -70,3 +70,44 @@
         flex-direction: row-reverse;
     }
 }
+
+// 初期状態：非表示
+.c-card--fadein {
+    opacity: 0;
+}
+
+// 左からフェードイン（偶数番目用）
+.c-card--fadein.fadein-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity 6s ease, transform 6s ease;
+    will-change: opacity, transform;
+}
+
+.c-card--fadein.fadein-left.fadeIn {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+// 右からフェードイン（奇数番目用）
+.c-card--fadein.fadein-right {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity 6s ease, transform 6s ease;
+    will-change: opacity, transform;
+}
+
+.c-card--fadein.fadein-right.fadeIn {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+// アニメーション無効化設定
+@media (prefers-reduced-motion: reduce) {
+    .c-card--fadein.fadein-left,
+    .c-card--fadein.fadein-right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

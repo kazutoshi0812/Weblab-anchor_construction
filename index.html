@@ -32,13 +32,13 @@
         <!-- font -->
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Zen+Antique+Soft&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Padyakke+Expanded+One&family=Zen+Antique+Soft&display=swap" rel="stylesheet" />
         <!-- css -->
         <link rel="stylesheet" href="./css/style.css" />
     </head>
     <body>
         <!-- diagonal background -->
-        <div class="diagonal-bg"></div>
+        <!-- <div class="diagonal-bg"></div> -->
 
         <!-- header section -->
         <header class="l-header">
@@ -60,7 +60,7 @@
                             <a href="./feature.html" target="_blank">想い・願い</a>
                         </li>
                         <li class="l-header__nav--item">
-                            <a href="#" target="_blank">会社案内</a>
+                            <a href="./about-us.html" target="_blank">会社案内</a>
                         </li>
                     </ul>
                 </nav>
@@ -76,16 +76,16 @@
         <section class="p-main-visual">
             <div class="p-main-visual__wrapper">
                 <div class="p-main-visual__image p-main-visual__image--swiper">
-                    <ul class="p-main-visual__image--list">
-                        <li class="p-main-visual__image--item">
-                            <video class="p-main-visual__image" src="./video/Video1.mp4" alt="白い紫陽花の画像"></video>
+                    <ul class="p-main-visual__image--list swiper-wrapper">
+                        <li class="p-main-visual__image--item swiper-slide">
+                            <video id="video-first" class="p-main-visual__image" src="./video/Video1.mp4" autoplay muted playsinline webkit-playsinline preload="auto" aria-label="作業員の動画"></video>
                         </li>
-                        <!-- <li class="p-main-visual__image--item">
-                            <video class="p-main-visual__image" src="./video/Video2.mp4" alt="オステオスペルマムの画像"></video>
+                        <li class="p-main-visual__image--item swiper-slide">
+                            <video id="video-second" class="p-main-visual__image" src="./video/Video2.mp4" muted playsinline webkit-playsinline preload="auto" aria-label="建設現場の様子の動画"></video>
                         </li>
-                        <li class="p-main-visual__image--item">
-                            <video class="p-main-visual__image" src="./video/Video3.mp4" alt="ガーベラの画像"></video>
-                        </li> -->
+                        <li class="p-main-visual__image--item swiper-slide">
+                            <video id="video-third" class="p-main-visual__image" src="./video/Video3.mp4" muted playsinline webkit-playsinline preload="auto" aria-label="建設現場の様子の動画2"></video>
+                        </li>
                     </ul>
                 </div>
                 <h2 class="p-main-visual__catchcopy">
@@ -100,10 +100,14 @@
                     SINCE 1943
                 </p>
             </div>
+
+            <div class="scroll_down" id="type02">
+                <a href="#">scroll</a>
+            </div>
         </section>
 
         <!-- news section -->
-        <section class="p-section p-news">
+        <section class="p-section p-news" id="news">
             <div class="p-news__wrapper">
                 <div class="c-section__title--wrapper p-news__title--wrapper">
                     <h2 class="c-section__title p-news__title" data-en="NEWS">最新情報</h2>
@@ -239,7 +243,7 @@
                         <img src="./images/feature02.jpg" alt="" />
                     </div>
                     <div class="p-feature__content--inner">
-                        <div class="p-feature__content--title--wrapper">
+                        <div class="p-feature__content--title--wrapper js-fadein-left">
                             <p class="p-feature__content--title">人と街をつなぎ、形にする。</p>
                             <p class="p-feature__content--title">最後まで、ずっと、つなぎとめる。</p>
                         </div>

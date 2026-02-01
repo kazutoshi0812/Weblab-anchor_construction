@@ -9,28 +9,36 @@ body {
     overflow-x: clip; /* 横幅のはみ出しを非表示 */
 }
 
-/* セクション跨ぎ用 斜め背景 */
-.diagonal-bg {
-    position: absolute;
-    top: 1600px; /* ← 画像に合わせて少し上に調整 */
-    left: -280px;
-    width: 2063px;
-    height: 873px; /* ← feature まで届く高さに */
-    background-color: #64a2b3;
-    clip-path: polygon(12% 0, 100% 0, 100% -1%, 0% 100%);
-    transform: rotate(-12deg);
-    z-index: 0; /* -1 をやめて 0 に */
-    pointer-events: none; /* クリック阻害防止 */
-    display: none;
-}
+// .p-section .p-service {
+//     position: relative;
+//     z-index: 1; /* 背景より前面 */
+//     margin-bottom: 64px;
+
+//     /* ✅ これを削除 */
+//     overflow: hidden;
+// }
+
+// .p-section .p-service::before {
+//     clip-path: polygon(0 23%, 100% 0, 100% 22%, 0 87%);
+//     background-color: #64a2b3;
+//     width: 2063px;
+//     height: 874px;
+//     border: 1px solid #000000;
+//     transform: matrix(0.98, -0.21, 0.21, 0.98, -418.01, 1809.32);
+// }
 
 .p-service {
     position: relative;
-    z-index: 1; /* 背景より前面 */
-    margin-bottom: 64px;
+}
 
-    /* ✅ これを削除 */
-    /* overflow: hidden; */
+.p-service::before {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: $background-news-color;
+    clip-path: polygon(0 27%, 100% 0, 100% 17%, 0 100%);
 }
 
 .p-service__wrapper {
@@ -107,6 +115,7 @@ body {
     object-fit: cover;
     transition: transform 0.6s;
     display: block;
+    aspect-ratio: 343/161;
 }
 
 .p-service__card--image--wrapper:hover img {
@@ -114,10 +123,14 @@ body {
 }
 
 .p-service__card--first-grid--list img {
-    aspect-ratio: 590/275;
+    @media screen and (min-width: 767px) {
+        aspect-ratio: 590/275;
+    }
 }
 .p-service__card--second-grid--list img {
-    aspect-ratio: 385/275;
+    @media screen and (min-width: 767px) {
+        aspect-ratio: 385/275;
+    }
 }
 
 .p-service__card--second-grid--list .p-service__card--title {
