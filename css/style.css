@@ -2161,7 +2161,6 @@ textarea:hover,
   background-image: url(../../../../images/about-us-bg02.jpg);
   background-position: center top;
   background-position-y: -2.5rem;
-  background-size: cover;
 }
 @media screen and (min-width: 767px) {
   .p-about-us__inner.p-about-us__inner--secondary {
