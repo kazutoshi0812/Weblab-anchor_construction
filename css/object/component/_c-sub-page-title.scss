@@ -5,15 +5,15 @@
 @use "../../global" as *;
 
 .c-sub-page-title__wrapper {
-    height: 140px;
-    background-color: #68b0c4;
+    height: 8.75rem;
+    background-color: $color-title-secondary;
     position: relative;
     align-items: center;
 }
 
 @media screen and (min-width: 767px) {
     .c-sub-page-title__wrapper {
-        height: 378px;
+        height: 23.625rem;
     }
 }
 
@@ -26,7 +26,8 @@
 }
 
 .c-sub-page-title__title {
-    color: $white;
+    color: $color-white;
+    padding: 0;
 }
 
 .c-sub-page-title__title::after {
@@ -36,7 +37,7 @@
 @media screen and (min-width: 767px) {
     .c-sub-page-title__title::after {
         right: -100%;
-        top: -80px;
+        top: -5rem;
     }
 }
 
@@ -49,13 +50,13 @@
 }
 
 .c-sub-page-title__breadcrumb--item {
-    color: $white;
-    font-size: 14px;
+    color: $color-white;
+    font-size: 0.875rem;
 }
 
 @media screen and (min-width: 767px) {
     .c-sub-page-title__breadcrumb--item {
-        font-size: 16px;
+        font-size: 1rem;
     }
 }
 
@@ -66,14 +67,6 @@
 
 @media screen and (min-width: 767px) {
     .c-sub-page-title__breadcrumb--item span {
-        color: $white;
+        color: $color-white;
     }
 }
-
-// about-us page
-// .c-section__title--wrapper.p-about-us-page__title--wrapper {
-//     @media screen and (min-width: 767px) {
-//         width: 100%;
-//         display: block;
-//     }
-// }

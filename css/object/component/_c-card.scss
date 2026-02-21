@@ -24,32 +24,32 @@
     display: flex;
     justify-content: center;
     @media screen and (min-width: 767px) {
-        padding: 21px 20px 22px;
+        padding: 1.3125rem 1.25rem 1.375rem;
         justify-content: space-between;
     }
 }
 
 .p-service__card--title {
-    font-size: 16px;
+    font-size: 1rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     line-height: normal;
     letter-spacing: 0.1em;
     text-align: center;
-    color: $text-color;
+    color: $color-text;
 }
 
 .p-service__card--text {
     display: none;
     @media screen and (min-width: 767px) {
         display: block;
-        font-size: 16px;
+        font-size: 1rem;
         font-family: "Noto Serif JP";
         font-weight: 400;
         line-height: normal;
         letter-spacing: 0.1em;
         text-align: right;
-        color: $title-color;
+        color: $color-title;
     }
 }
 
@@ -57,15 +57,9 @@
 .c-card {
     display: flex;
     flex-direction: column;
-    margin-bottom: 24px;
     @media screen and (min-width: 767px) {
         flex-direction: row;
-        margin-bottom: 40px;
     }
-}
-
-.c-card:last-child {
-    // margin: 0;
 }
 
 .c-card__image {
@@ -88,9 +82,9 @@
     line-height: 100%;
     letter-spacing: 0.1em;
     text-align: center;
-    color: $text-color;
-    padding: 24px 0;
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.25);
+    color: $color-text;
+    padding: 1.5rem 0;
+    box-shadow: 0.25rem 0.25rem 0.625rem rgba(0, 0, 0, 0.25);
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -101,22 +95,22 @@
 }
 
 .c-card__title-en {
-    font-size: 14px;
-    color: $title-color;
+    font-size: 0.875rem;
+    color: $color-title;
 }
 
 .c-card__title {
-    font-size: 16px;
-    color: $text-color;
-    margin: 16px 0;
+    font-size: 1rem;
+    color: $color-text;
+    margin: 1rem 0;
 }
 
 .c-card__text {
-    font-size: 14px;
+    font-size: 0.875rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     line-height: normal;
     letter-spacing: 0.1em;
     text-align: center;
-    color: $text-color;
+    color: $color-text;
 }

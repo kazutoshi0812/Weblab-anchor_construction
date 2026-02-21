@@ -5,10 +5,9 @@
 @use "../../../global" as *;
 
 .p-news-page__wrapper {
-    padding: 40px 16px 0;
-    max-width: 760px;
-    @media screen and (min-width: 767px) {
-        // padding: 48px 0 80px 220px;
+    padding: 2.5rem 1rem 0;
+    max-width: 47.5rem;
+    @media screen and (min-width: 1201px) {
         margin: 3rem 0 5rem 13.75rem;
         padding: 0;
     }

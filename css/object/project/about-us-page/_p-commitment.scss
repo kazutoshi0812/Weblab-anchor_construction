@@ -4,53 +4,44 @@
 
 @use "../../../global" as *;
 
-.p-section {
-}
-
-.p-commitment {
-}
-
 .p-commitment__wrapper {
     @media screen and (min-width: 767px) {
-        max-width: 1000px;
+        max-width: 62.5rem;
         margin-inline: auto;
     }
 }
 
-.p-commitment__inner {
-}
-
 .p-title__inner {
-    margin-bottom: 32px;
+    margin-bottom: 2rem;
 }
 
 .p-commitment__contents {
-    margin-bottom: 40px;
-    padding: 0 16px;
+    margin-bottom: 2.5rem;
+    padding: 0 1rem;
     @media screen and (min-width: 767px) {
         padding: 0;
-        max-width: 1000px;
+        max-width: 62.5rem;
         margin-inline: auto;
-        margin-bottom: 80px;
+        margin-bottom: 5rem;
     }
 }
 
 .p-commitment__content--wrapper {
     display: flex;
     flex-direction: column;
-    border-bottom: 1px solid #64a2b3;
+    border-bottom: 0.0625rem solid #64a2b3;
     @media screen and (min-width: 767px) {
         flex-direction: row;
     }
 }
 
 .p-commitment__content--wrapper:nth-child(2) {
-    margin: 24px 0;
+    margin: 1.5rem 0;
 }
 
 .p-commitment__content--title {
-    margin: 0 0 16px;
-    font-size: 16px;
+    margin: 0 0 1rem;
+    font-size: 1rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     text-align: left;
@@ -58,34 +49,33 @@
 }
 
 .p-commitment__content--text {
-    font-size: 14px;
+    font-size: 0.875rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     line-height: 1.43;
     text-align: left;
     color: #262626;
-    // border-bottom: 1px solid #64a2b3;
-    padding-bottom: 16px;
+    padding-bottom: 1rem;
     @media screen and (min-width: 767px) {
-        padding-left: 88px;
+        padding-left: 5.5rem;
         width: 75%;
     }
 }
 
 .p-commitment__content--wrapper:nth-child(2) .p-commitment__content--text {
     @media screen and (min-width: 767px) {
-        padding-left: 40px;
+        padding-left: 2.5rem;
     }
 }
 
 // promise
 .p-promise_inner--wrapper {
-    padding: 0 16px 24px;
+    padding: 0 1rem 1.5rem;
 }
 
 .p-promise__text {
-    padding: 0 16px;
-    font-size: 14px;
+    padding: 0 1rem;
+    font-size: 0.875rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     line-height: 1.43;
@@ -97,22 +87,19 @@
 }
 
 .p-promise__image--wrapper {
-    padding: 0 16px;
-    margin: 24px 0 0;
+    padding: 0 1rem;
+    margin: 1.5rem 0 0;
 }
 
 .p-promise__image--list {
     display: flex;
-    gap: 16px;
+    gap: 1rem;
     @media screen and (min-width: 767px) {
         justify-content: center;
-        max-width: 1000px;
+        max-width: 62.5rem;
         margin-inline: auto;
-        gap: 50px;
+        gap: 3.125rem;
     }
-}
-
-.p-promise__image--item {
 }
 
 .p-promise__image {

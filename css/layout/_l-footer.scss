@@ -7,12 +7,12 @@
 .l-footer__address--wrapper {
     display: flex;
     flex-direction: column;
-    border-bottom: 1px solid #fff;
+    border-bottom: 0.0625rem solid #fff;
     @media screen and (min-width: 767px) {
         flex-direction: row;
         justify-content: space-between;
-        border-bottom: 1px solid #fff;
-        padding-bottom: 40px;
+        border-bottom: 0.0625rem solid #fff;
+        padding-bottom: 2.5rem;
     }
 }
 
@@ -21,12 +21,12 @@
 }
 
 .l-footer__container {
-    max-width: 900px;
+    max-width: 56.25rem;
     color: #fff;
-    padding: 8px 16px 16px;
+    padding: 0.5rem 1rem 1rem;
     @media screen and (min-width: 767px) {
         margin-inline: auto;
-        padding: 40px 0;
+        padding: 2.5rem 1rem;
     }
 }
 
@@ -40,8 +40,7 @@
 .l-footer__address {
     display: flex;
     flex-direction: column;
-    padding-bottom: 32px;
-    // border-bottom: 1px solid $white;
+    padding-bottom: 2rem;
     @media screen and (min-width: 767px) {
         flex-direction: row;
         padding: 0;
@@ -52,17 +51,17 @@
 }
 
 .l-footer__address--text {
-    font-size: 14px, 2vw, 16px;
+    font-size: 0.875rem, 2vw, 1rem;
     font-family: "Zen Antique Soft";
     font-weight: 400;
     line-height: normal;
     text-align: left;
-    color: $white;
+    color: $color-white;
     @media screen and (min-width: 767px) {
     }
 }
 .l-footer__address--text:last-child {
-    padding-top: 8px;
+    padding-top: 0.5rem;
     @media screen and (min-width: 767px) {
         padding: 0;
     }
@@ -78,24 +77,25 @@
     display: none;
     @media screen and (min-width: 767px) {
         display: flex;
-        padding: 40px 0;
-        border-bottom: 1px solid #fff;
+        padding: 2.5rem 0;
+        border-bottom: 0.0625rem solid #fff;
+        justify-content: center;
     }
 }
 
 .l-footer__nav {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 60px;
+    gap: 3.75rem;
     @media screen and (min-width: 767px) {
     }
 }
 
 /* 見出し */
 .l-footer__heading {
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 600;
-    margin-bottom: 20px;
+    margin-bottom: 1.25rem;
 }
 
 /* リスト */
@@ -106,14 +106,14 @@
 }
 
 .l-footer__list li {
-    margin-bottom: 14px;
+    margin-bottom: 0.875rem;
 }
 
 /* リンク */
 .l-footer__list a {
     color: #fff;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 0.9375rem;
     line-height: 1.6;
     transition: opacity 0.3s ease;
 }
@@ -126,7 +126,7 @@
 @media screen and (max-width: 1024px) {
     .l-footer__nav {
         grid-template-columns: repeat(2, 1fr);
-        row-gap: 60px;
+        row-gap: 3.75rem;
     }
 }
 
@@ -134,18 +134,18 @@
 @media screen and (max-width: 600px) {
     .l-footer__nav {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 2.5rem;
     }
 }
 
 .l-footer__policy--wrapper {
-    padding-top: 32px;
+    padding-top: 2rem;
 }
 
 .l-footer__policy--list {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 1rem;
     @media screen and (min-width: 767px) {
         flex-direction: row;
     }
@@ -153,56 +153,93 @@
 
 .l-footer__recruit--inner {
     @media screen and (min-width: 767px) {
-        max-width: 180px;
+        width: 11.25rem;
     }
 }
 
-.c-button.l-footer__recruit--button,
-.c-button.l-footer__sns {
+.l-footer__recruit--button {
+    @media screen and (min-width: 767px) {
+        background: #fff;
+        color: $color-background-secondary;
+        width: 100%;
+        height: 2.5rem;
+        display: flex;
+        padding: 1rem 0;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.l-footer__recruit--button,
+.l-footer__sns {
     @media screen and (min-width: 767px) {
         width: 100%;
     }
 }
 
-.l-footer__recruit--list {
+.l-footer__sns {
+    text-align: center;
+    @media screen and (min-width: 767px) {
+        text-align: center;
+        border: 0.125rem solid #ffffff;
+        padding: 0;
+        height: 2.5rem;
+    }
+}
+
+.l-footer__sns--link {
+    justify-content: center;
+    font-size: 1rem;
+    font-family: "Noto Serif JP";
+    font-weight: 400;
+    line-height: 0;
+    color: #fff;
+    align-items: center;
+    height: 100%;
+    display: flex;
+}
+
+.l-footer__recruit-button-list {
     @media screen and (min-width: 767px) {
         display: flex;
-        gap: 10px;
-        padding: 10px 0;
+        gap: 0.625rem;
+        padding: 0.625rem 0;
     }
 }
 
-.l-footer__recruit--item {
+.l-footer__recruit-button-item {
     @media screen and (min-width: 767px) {
         padding: 0;
+        background-color: $color-white;
+        border: none;
+        height: 2.5rem;
+        width: calc((100% - 0.625rem) / 2);
     }
 }
 
-.l-footer__recruit--link {
+.l-footer__recruit-button-item .l-footer__recruit-button--link {
     @media screen and (min-width: 767px) {
-        font-size: 12px;
+        font-size: 0.75rem;
         font-family: "Noto Serif JP";
         font-weight: 400;
-        line-height: normal;
         text-align: left;
         color: #4d6a72;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-left: 0.3125rem;
     }
 }
 
 .l-footer__copyright {
-    font-size: 12px;
+    font-size: 0.75rem;
     text-align: left;
     display: block;
-    padding: 40px 0 16px;
-    line-height: 16px;
+    padding: 2.5rem 0 1rem;
+    line-height: 1rem;
     @media screen and (min-width: 767px) {
-        font-size: 14px;
+        font-size: 0.875rem;
         @include figma-letter-spacing(11);
-    }
-}
-
-.c-more-link__button.l-footer__recruit--button {
-    @media screen and (min-width: 767px) {
-        justify-content: center;
     }
 }

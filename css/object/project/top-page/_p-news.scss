@@ -5,28 +5,45 @@
 @use "../../../global" as *;
 
 .p-news {
-    margin: 143px auto 64px;
+    margin: 8.9375rem auto 4rem;
     @media screen and (min-width: 767px) {
-        margin-bottom: 80px;
+        margin-bottom: 5rem;
     }
 }
 
 .p-news__wrapper {
-    max-width: 1000px;
-    margin: 0 auto 40px;
+    max-width: 62.5rem;
+    margin: 0 auto 2.5rem;
 }
 
 .c-section__title--wrapper {
-    margin-bottom: 32px;
+    margin-bottom: 2rem;
     @media screen and (min-width: 767px) {
-        margin: 0 0 40px;
+        margin: 0 0 2.5rem;
     }
 }
 
 .p-news__title::after {
     @media screen and (min-width: 767px) {
-        top: -20px;
+        top: -1.25rem;
         right: 0;
-        font-size: 128px;
+        font-size: 8rem;
+    }
+}
+
+.p-news__button--wrapper {
+    display: flex;
+    justify-content: center;
+    max-width: 62.5rem;
+    @media screen and (min-width: 767px) {
+        justify-content: right;
+    }
+}
+
+.c-more-link__button.p-service__more-link__button {
+    height: 2rem;
+    @media screen and (min-width: 767px) {
+        margin: 0 6.25rem 2.5rem 0;
+        height: 3.375rem;
     }
 }

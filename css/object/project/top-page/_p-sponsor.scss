@@ -11,23 +11,42 @@
 }
 
 .p-sponsor__wrapper {
-    background-color: $background-color;
-    padding: 10px 16px;
+    background-color: $color-background;
+    padding: 0.625rem 1rem;
     @media screen and (min-width: 767px) {
-        padding: 40px 0;
+        padding: 2.5rem 0;
     }
 }
 
-.c-button.p-sponsor__button {
+.p-sponsor-link--button {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: $color-white;
+    color: $color-background;
+    justify-content: center;
+    text-align: center;
     @media screen and (min-width: 767px) {
-        max-width: 600px;
+        max-width: 37.5rem;
         width: 62%;
-        height: 60px;
+        height: 3.75rem;
         margin-inline: auto;
     }
 }
 
-.c-more-link__button.p-sponsor__link__button {
-    display: flex;
-    flex-direction: column;
+.p-sponsor-link--button::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    transform: rotate(45deg);
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.6875rem;
+    border-top: 0.0625rem solid #033931;
+    border-right: 0.0625rem solid #033931;
+    @media screen and (min-width: 767px) {
+        margin-right: 1.0625rem;
+        width: 0.875rem;
+        height: 0.875rem;
+    }
 }

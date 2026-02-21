@@ -7,19 +7,41 @@ $font-title: "Montserrat";
 $font-text: "Noto Serif JP";
 $font-subtext: "Padyakke Expanded One";
 
-// 色指定
-$black: #000;
-$white: #fff;
-$title-color: #64a2b3;
-$title-secondly-color: #68b0c4;
-$text-color: #262626;
-$background-color: #364e55;
-$background-card: #f7f7f7;
-$background-secondly-color: #4d6a72;
-$border-color: #64a2b3;
-$background-news-color: #64a2b3;
-$background-info-color: #b2e063;
-$background-other-color: #a0a0a0;
+// ========================================
+// Color Tokens (Base)
+// ========================================
+$color-black: #000;
+$color-white: #fff;
+
+$color-primary: #64a2b3;
+$color-primary-light: #68b0c4;
+$color-accent: #b2e063;
+$color-gray-500: #a0a0a0;
+$color-text-default: #262626;
+
+$color-bg-dark: #364e55;
+$color-bg-dark-secondary: #4d6a72;
+$color-bg-card: #f7f7f7;
+
+// ========================================
+// Semantic Colors (Usage)
+// ========================================
+$color-title: $color-primary;
+$color-title-secondary: $color-primary-light;
+$color-text: $color-text-default;
+
+$color-background: $color-bg-dark;
+$color-background-secondary: $color-bg-dark-secondary;
+$color-background-card: $color-bg-card;
+
+$color-border: $color-primary;
+
+$color-badge-news: $color-primary;
+$color-badge-info: $color-accent;
+$color-badge-other: $color-gray-500;
+
+
+
 
 // ブレークポイント
 // ブレイクポイント
@@ -32,13 +54,13 @@ $breakpoints: (
 
 // line-height
 @mixin l_height($pixels, $height) {
-    font-size: $pixels * 1px;
+    font-size: $pixels * 0.0625rem;
     line-height: $height / $pixels;
 }
 
 // Figma (%) 対応版 f_around
 @mixin f_around($pixels, $height: false, $weight: false, $spacing: false) {
-    font-size: $pixels * 1px;
+    font-size: $pixels * 0.0625rem;
 
     @if $weight {
         font-weight: $weight;

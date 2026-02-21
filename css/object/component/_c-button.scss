@@ -5,17 +5,17 @@
 @use "../../global" as *;
 
 .c-button {
-    width: 240px;
-    height: 32px;
-    border: 1px solid $border-color;
+    width: 15rem;
+    height: 2rem;
+    border: 0.0625rem solid $color-border;
     display: flex;
     align-items: center;
-    padding: 10px 16px;
+    padding: 0.625rem 1rem;
     margin: 0 auto;
     position: relative;
     transition: all 0.5s ease-in-out;
     @media screen and (min-width: 767px) {
-        height: 54px;
+        height: 3.375rem;
         margin: 0 0 0 auto;
     }
 }
@@ -23,17 +23,21 @@
 .c-more-link__button {
     text-decoration: none;
     font-family: "Noto Serif JP";
-    color: #64a2b3;
-    width: 100%;
+    color: $color-title;
     display: flex;
     align-items: center;
-    letter-spacing: 0.11em;
-    // padding: 21px 16px;
     display: flex;
     justify-content: space-between;
+    width: 15rem;
+    line-height: 0%;
+    border: 0.0625rem solid $color-title;
+    padding: 0.625rem 1rem;
+    height: 2rem;
     @include figma-letter-spacing(11);
     @media screen and (min-width: 767px) {
         white-space: nowrap;
+        height: 3.375rem;
+        padding: 1.3125rem 1rem;
     }
 }
 
@@ -41,9 +45,9 @@
     width: 0;
     height: 0;
     border-style: solid;
-    border-top: 8px solid transparent;
-    border-bottom: 8px solid transparent;
-    border-left: 12px solid #64a2b3;
+    border-top: 0.5rem solid transparent;
+    border-bottom: 0.5rem solid transparent;
+    border-left: 0.75rem solid $color-title;
     border-right: 0;
 }
 
@@ -52,45 +56,43 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 343px;
+    width: 21.4375rem;
     margin: 0 auto;
-    // padding: 9px 0;
-    border: 1px solid $title-color;
-    background-color: #fff;
-    color: $title-color;
+    border: 0.0625rem solid $color-title;
+    background-color: $color-white;
+    color: $color-title;
     font-size: 1em;
     @media screen and (min-width: 767px) {
-        width: 523px;
-        // padding: 15px 0;
+        width: 32.6875rem;
     }
 }
 
 .p-about-us__item::after {
     transform: rotate(45deg);
-    width: 8px;
-    height: 8px;
-    margin-left: 11px;
-    border-top: 1px solid $title-color;
-    border-right: 1px solid $title-color;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.6875rem;
+    border-top: 0.0625rem solid $color-title;
+    border-right: 0.0625rem solid $color-title;
     content: "";
     @media screen and (min-width: 767px) {
-        margin-left: 17px;
-        width: 14px;
-        height: 14px;
+        margin-right: 1.0625rem;
+        width: 0.875rem;
+        height: 0.875rem;
     }
 }
 
 // sponsor button
 .c-button.p-sponsor__button {
-    padding: 14px 9px;
+    padding: 0.875rem 0.9375rem;
     width: 100%;
     height: auto;
     text-align: center;
     align-items: center;
     justify-content: center;
-    background-color: #fff;
+    background-color: $color-white;
     @media screen and (min-width: 767px) {
-        height: 54px;
+        height: 3.375rem;
         margin: 0 0 0 auto;
     }
 }
@@ -107,45 +109,45 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 343px;
+    width: 21.4375rem;
     margin: 0 auto;
-    padding: 9px 0;
-    border: 1px solid $title-color;
-    background-color: #fff;
-    color: $title-color;
+    padding: 0.5625rem 0;
+    border: 0.0625rem solid $color-title;
+    background-color: $color-white;
+    color: $color-title;
     font-size: 1em;
     @media screen and (min-width: 767px) {
-        width: 523px;
-        padding: 15px 0;
+        width: 32.6875rem;
+        padding: 0.9375rem 0;
     }
 }
 
 .p-sponsor__button::after {
     transform: rotate(45deg);
-    width: 14px;
-    height: 14px;
-    margin-left: 11px;
-    border-top: 1px solid #033931;
-    border-right: 1px solid #033931;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-left: 0.6875rem;
+    border-top: 0.0625rem solid #033931;
+    border-right: 0.0625rem solid #033931;
     content: "";
     @media screen and (min-width: 767px) {
-        margin-left: 17px;
-        width: 14px;
-        height: 14px;
+        margin-left: 1.0625rem;
+        width: 0.875rem;
+        height: 0.875rem;
     }
 }
 
 .c-about-us__link__button {
     width: 82.5%;
     text-align: center;
-    font-size: 16px;
+    font-size: 1rem;
     font-family: "Noto Sans";
     font-weight: 700;
     line-height: normal;
     text-align: center;
-    color: $title-color;
+    color: $color-title;
     cursor: pointer;
-    padding: 16px;
+    padding: 1rem;
     width: 100%;
     position: relative;
 }

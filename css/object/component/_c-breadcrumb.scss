@@ -5,13 +5,13 @@
 @use "../../global" as *;
 
 .breadcrumb {
-    padding: 8px 0 8px 16px;
+    padding: 0.5rem 0 0.5rem 1rem;
     background-color: #a6ccda;
 }
 
 @media screen and (min-width: 767px) {
     .breadcrumb {
-        padding: 18px 0 18px 120px;
+        padding: 1.125rem 0 1.125rem 7.5rem;
     }
 }
 

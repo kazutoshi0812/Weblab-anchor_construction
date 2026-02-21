@@ -6,41 +6,39 @@
 
 .p-404-page {
     @media screen and (min-width: 767px) {
-        margin-top: 100px;
+        margin-top: 6.25rem;
     }
 }
 
 .p-not-found__inner {
-    padding-inline: 16px;
-    max-width: 725px;
-    margin: 95px auto;
+    padding-inline: 1rem;
+    max-width: 45.3125rem;
+    margin: 3.5rem auto;
     @media screen and (min-width: 767px) {
-        margin: 195px auto;
+        margin: 12.1875rem auto;
         padding-inline: 0;
     }
 }
 
 .p-not-found__title {
-    font-size: clamp(32px, 8vw, 64px);
+    font-size: clamp(2rem, 8vw, 4rem);
     font-family: "Noto Serif JP";
     text-align: center;
-    padding: 8px 0;
+    padding: 0.5rem 0;
     font-weight: 400;
     line-height: 1;
     color: #ffffff;
     background-color: #64a1b3;
-    max-width: 720px;
+    max-width: 45rem;
     @media screen and (min-width: 767px) {
-        width: 720px;
-        /* text-align: center; */
-        padding: 25px 128px 24px 142px;
-        /* margin-inline: auto; */
+        width: 45rem;
+        padding: 1.5625rem 8rem 1.5rem 8.875rem;
     }
 }
 
 .p-not-found__text {
-    margin: 36px 0;
-    font-size: 16px;
+    margin: 2.25rem 0;
+    font-size: 1rem;
     font-family: "Noto Serif JP";
     font-weight: 400;
     line-height: normal;
@@ -48,11 +46,15 @@
     text-align: left;
     color: #64a1b3;
     @media screen and (min-width: 767px) {
-        margin: 36px 0 96px;
+        margin: 2.25rem 0 6rem;
     }
 }
 
-.c-button.p-not-found__button {
-    margin: 0 auto;
-    padding: 24px 16px;
+.p-not-found__button--wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.c-more-link__button.not-found-page-button {
+    padding: 1.5rem 1rem;
 }

@@ -10,7 +10,7 @@
     padding: 0;
     margin: 0;
     @media screen and (min-width: 767px) {
-        max-width: 1000px;
+        max-width: 62.5rem;
         margin-inline: auto;
     }
 }
@@ -30,7 +30,7 @@
 // 左からフェードイン（偶数番目用）
 .c-card--fadein.fadein-left {
     opacity: 0;
-    transform: translateX(-100px);
+    transform: translateX(-6.25rem);
     transition: opacity 6s ease, transform 6s ease;
     will-change: opacity, transform;
 }
@@ -43,7 +43,7 @@
 // 右からフェードイン（奇数番目用）
 .c-card--fadein.fadein-right {
     opacity: 0;
-    transform: translateX(100px);
+    transform: translateX(6.25rem);
     transition: opacity 6s ease, transform 6s ease;
     will-change: opacity, transform;
 }
